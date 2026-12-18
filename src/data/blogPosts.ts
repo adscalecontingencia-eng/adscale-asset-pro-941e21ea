@@ -1793,7 +1793,7 @@ Veja também: [como recuperar conta de anúncio bloqueada](/blog/recuperar-conta
     slug: "disparo-via-api-whatsapp-cloud-bm-verificada-guia-completo",
     title: "Disparo via API no WhatsApp Cloud: guia completo de BM, tiers e qualidade do número",
     description:
-      "Como funciona o disparo via API oficial do WhatsApp Cloud, quais BMs verificadas são compatíveis, tiers de mensageria (250, 1k, 10k, 100k) e como evitar queda de qualidade do número.",
+      "Como funciona o disparo via API do WhatsApp Cloud, quais BMs verificadas usar, tiers de mensageria (250 a 100k) e qualidade do número.",
     keywords: [
       "disparo via api whatsapp",
       "whatsapp cloud api",
@@ -1811,6 +1811,7 @@ Veja também: [como recuperar conta de anúncio bloqueada](/blog/recuperar-conta
     category: "Meio de funil",
     readingTime: "10 min",
     publishedAt: "2026-05-07",
+    updatedAt: "2026-12-18",
     ogImage: "/og/og-default.jpg",
     content: `
 Operações sérias de mensageria não rodam mais em chip pessoal nem em automações não oficiais. O caminho profissional, recomendado pelo próprio Meta na [documentação do WhatsApp Business Platform](https://developers.facebook.com/docs/whatsapp/cloud-api), é o **disparo via API** usando a **WhatsApp Cloud API** vinculada a uma BM verificada.
@@ -1896,6 +1897,8 @@ Boas práticas direto da [documentação de Marketing Messages](https://develope
 ## Próximos passos
 
 Se você já tem a operação desenhada e precisa de uma **BM verificada compatível com disparo via API** — seja **BM 250 Disparos**, **BM 1.000 Disparos** ou **BM 10.000 Disparos** — fale com o time da AD Scale para receber a estrutura pronta com handover técnico completo.
+
+Conheça as opções de [BM para WhatsApp Cloud API](/whatsapp-cloud-api). Se a mesma operação também anuncia no Meta Ads em volume maior, veja como funciona a [BM ilimitada](/bm-ilimitada), estrutura voltada a investimento em anúncios e separada da camada de disparo.
 
 Veja também: [O que é Business Manager Verificada no Meta](/blog/o-que-e-business-manager-verificada-meta) e [como o Trust Score do Meta afeta sua operação](/blog/trust-score-meta-ads-como-funciona).
 `,
@@ -2439,12 +2442,12 @@ Em saúde, exiba CRM/CRO/CRP do responsável técnico tanto no criativo (rodapé
     slug: "qualidade-conta-anuncio-meta-como-medir",
     title: "Qualidade da Conta no Meta Ads: como verificar problemas e restrições",
     description:
-      "Veja como verificar a qualidade da conta no Meta Ads, identificar restrições e entender alertas relacionados a contas de anúncios, páginas e ativos.",
+      "Qualidade da conta Meta Ads: como acessar o Account Quality, verificar restrições e entender alertas de contas, páginas e ativos. Guia passo a passo.",
     keywords: ["account quality meta", "qualidade conta anuncio facebook", "qualidade da conta facebook", "qualidade da conta meta", "violacoes facebook ads", "ad account quality"],
     category: "Topo de funil",
     readingTime: "8 min",
     publishedAt: "2026-05-14",
-    updatedAt: "2026-10-15",
+    updatedAt: "2026-12-18",
     ctaTitle: "Infraestrutura para operações de Meta Ads",
     ctaDescription: "A AD Scale fornece estruturas e ativos de contingência para operações de Meta Ads — não gerenciamos campanhas nem prometemos recuperar contas.",
     ctaLabel: "Falar com a equipe sobre infraestrutura",
@@ -2586,6 +2589,10 @@ Para uma revisão completa, use o [checklist de auditoria da BM](/blog/checklist
 :::
 
 Problemas de conta também mostram por que operações de maior volume precisam reduzir a dependência de um único ativo. [Conhecer estrutura de contingência](/contingencia)
+
+:::callout type=info title="Estruturas que compõem a operação"
+O diagnóstico da Qualidade da Conta mostra o estado de cada ativo. Para entender os ativos em si, veja o que é uma [BM Facebook verificada](/bm-verificada), as opções de [perfis Facebook](/perfis-facebook) usados como administradores e como funciona a [BM ilimitada](/bm-ilimitada). Nenhuma dessas estruturas impede restrições: todas continuam sujeitas às políticas e análises da Meta.
+:::
 
 ## Perguntas frequentes
 
@@ -2803,11 +2810,12 @@ Antes de qualquer migração, faça **backup dos IDs** (pixel, conta, página, c
     slug: "tipos-de-bm-meta-nova-antiga-verificada-ilimitada",
     title: "Tipos de BM no Meta: nova, antiga, verificada e ilimitada (comparativo 2026)",
     description:
-      "Diferenças práticas entre BM nova, BM aged, BM verificada e BM ilimitada — o que muda em limite de gasto, Trust Score, risco de bloqueio e preço de mercado.",
+      "Diferenças entre BM nova, BM aged, BM verificada e BM ilimitada: limite de gasto, histórico, verificação e preço. Compare antes de comprar.",
     keywords: ["tipos de bm", "bm nova vs bm verificada", "bm ilimitada", "bm aged", "comprar bm comparativo"],
     category: "Topo de funil",
     readingTime: "7 min",
     publishedAt: "2026-05-16",
+    updatedAt: "2026-12-18",
     ogImage: "/og/og-tipos-bm.jpg",
     content: `
 :::tldr
@@ -2815,6 +2823,8 @@ BM **nova** tem limite baixo e Trust Score zero. BM **aged** ganha tempo de vida
 :::
 
 Quando você lê "comprar BM" no mercado, são pelo menos quatro produtos diferentes embaixo do mesmo nome. Saber qual encaixa na sua operação evita comprar caro o que não precisa — ou barato o que vai te travar amanhã.
+
+Este é um guia comparativo e educativo: ele explica o que diferencia cada tipo de BM. Os valores citados são referências de mercado e variam de uma estrutura para outra. Para consultar disponibilidade, veja as páginas de [BM Facebook verificada](/bm-verificada) e de [BM ilimitada](/bm-ilimitada).
 
 ## Comparativo direto
 
@@ -2846,9 +2856,11 @@ CNPJ aprovado no fluxo oficial. Libera tudo: domain verification automática, CA
 - **Prós**: limite alto desde o dia 1, base para [WhatsApp API](/blog/disparo-via-api-whatsapp-cloud-bm-verificada-guia-completo).
 - **Contras**: requer fornecedor sério ([como escolher](/blog/como-escolher-fornecedor-bm-verificada)).
 
+Para ver o que a verificação inclui, para quem é indicada e como funciona a entrega, consulte a página de [BM verificada](/bm-verificada).
+
 ## BM ilimitada
 
-Verificada **e** com spending limit removido pelo Meta (geralmente após histórico de gasto + CNPJ robusto). Padrão para operações que rodam R$ 50 mil/dia ou mais.
+Verificada **e** com spending limit removido pelo Meta (geralmente após histórico de gasto + CNPJ robusto). Padrão para operações que rodam R$ 50 mil/dia ou mais. Veja como essa estrutura é composta na página de [BM ilimitada](/bm-ilimitada).
 
 :::callout type=tip
 "Ilimitada" não significa "imortal". Mesmo BM sem cap pode ser bloqueada por violação. Quem opera nesse patamar mantém **2 a 3 BMs ilimitadas em paralelo** como contingência.
@@ -4949,12 +4961,13 @@ Resultado típico: gestor sobe ticket médio em **35-50%** com a mesma carga ope
   },
   {
     slug: "case-agencia-trafego-zerou-bloqueios-3-camadas-bm",
-    title: "Case: agência zerou bloqueios em 6 meses migrando para estrutura de 3 camadas",
-    description: "Agência com 23 clientes ativos passou de 4-6 bloqueios/mês para zero downtime em 6 meses adotando estrutura de 3 camadas de BM e protocolos padronizados.",
-    keywords: ['case agencia trafego', 'zerar bloqueio meta ads', 'case 3 camadas bm', 'agencia meta ads sem bloqueio'],
+    title: "Case: agência reduziu interrupções operacionais em 6 meses migrando para estrutura de 3 camadas",
+    description: "Agência com 23 clientes ativos reduziu o impacto de bloqueios na operação em 6 meses adotando estrutura de 3 camadas de BM e protocolos padronizados.",
+    keywords: ['case agencia trafego', 'reduzir bloqueio meta ads', 'case 3 camadas bm', 'agencia meta ads contingencia'],
     category: "Fundo de funil",
     readingTime: "8 min",
     publishedAt: "2026-05-29",
+    updatedAt: "2026-12-18",
     ogImage: "/og/og-case-agencia.jpg",
     ctaTitle: "Agência: quer rodar o mesmo protocolo nos seus clientes?",
     ctaDescription: "Programa enterprise Adscale para agências: BMs em quantidade, perfis aged, contingência padronizada e SLA de substituição. Conta quantos clientes você atende e enviamos a proposta.",
@@ -4962,7 +4975,7 @@ Resultado típico: gestor sobe ticket médio em **35-50%** com a mesma carga ope
     ctaLabel: "Quero proposta enterprise",
     content: `
 :::tldr
-Agência com 23 clientes, **4-6 bloqueios/mês**, perdendo R$ 80-120k de fee por churn anual. Após migração para **estrutura padronizada de 3 camadas** e protocolos escritos: **zero downtime relevante** em 6 meses, +R$ 240k em retention.
+Agência com 23 clientes, **4-6 bloqueios/mês**, perdendo R$ 80-120k de fee por churn anual. Após migração para **estrutura padronizada de 3 camadas** e protocolos escritos: **menos interrupções com impacto relevante** em 6 meses, +R$ 240k em retention. Os bloqueios continuaram acontecendo; o que mudou foi o tempo de resposta.
 :::
 
 > ⚠️ **Case específico — não representa resultado típico.** Os números (clientes, downtime, MRR) referem-se a esta agência. Resultados dependem de carteira, nicho dos clientes, equipe e gestão. A AD Scale não garante reprodução destes números.
@@ -5221,12 +5234,13 @@ Combina velocidade (principal) com economia (reserva/standby).
   },
   {
     slug: "case-nicho-sensivel-emagrecimento-90-dias-sem-ban",
-    title: "Case: produto de emagrecimento rodou 90 dias sem ban com setup específico",
-    description: "Como um produto de emagrecimento (nicho sensível) rodou 90 dias consecutivos no Meta Ads sem ban usando criativos compliance, BM dedicada e revisão prévia.",
-    keywords: ['case nicho sensivel meta ads', 'emagrecimento facebook ads sem ban', 'case nicho cinza meta', 'rodar nicho sensivel meta'],
+    title: "Case: produto de emagrecimento manteve operação estável por 90 dias com setup específico",
+    description: "Como um produto de emagrecimento (nicho sensível) manteve a operação estável por 90 dias no Meta Ads com criativos dentro da política e BM dedicada.",
+    keywords: ['case nicho sensivel meta ads', 'emagrecimento facebook ads compliance', 'case nicho cinza meta', 'rodar nicho sensivel meta'],
     category: "Fundo de funil",
     readingTime: "8 min",
     publishedAt: "2026-05-30",
+    updatedAt: "2026-12-18",
     ogImage: "/og/og-case-nicho-sensivel.jpg",
     ctaTitle: "Opera nicho sensível? Pede análise de viabilidade",
     ctaDescription: "Mande prints da landing e 2 criativos. Em 30 min retornamos com análise de risco, setup recomendado e se faz sentido rodar com Adscale ou ajustar antes.",
@@ -5234,7 +5248,7 @@ Combina velocidade (principal) com economia (reserva/standby).
     ctaLabel: "Pedir análise gratuita",
     content: `
 :::tldr
-Produto de emagrecimento rodou **90 dias consecutivos sem ban** investindo R$ 18k/dia. O segredo não foi "burlar" — foi criativo dentro da política + BM dedicada + revisão prévia + Trust Score alto. Quem força jeitinho cai em 14 dias.
+Produto de emagrecimento manteve a operação **estável por 90 dias consecutivos** investindo R$ 18k/dia. O segredo não foi "burlar" — foi criativo dentro da política + BM dedicada + revisão prévia + Trust Score alto. Quem força jeitinho cai em 14 dias.
 :::
 
 ## O contexto
@@ -5242,7 +5256,7 @@ Produto de emagrecimento rodou **90 dias consecutivos sem ban** investindo R$ 18
 - Produto: cápsula natural para emagrecimento, registro Anvisa.
 - Nicho [oficialmente sensível](/blog/nichos-sensiveis-meta-ads-quais-sao) (saúde + promessas).
 - Histórico do cliente: 4 BMs queimadas em 6 meses antes da Adscale.
-- Meta: rodar 90 dias sem ban gastando R$ 15-20k/dia.
+- Meta: manter a operação estável por 90 dias gastando R$ 15-20k/dia.
 
 ## O diagnóstico das BMs queimadas
 
@@ -5279,13 +5293,13 @@ Não era falta de BM boa. Era falta de **compliance criativo**.
 - Limite diário de 4 criativos novos/semana (evita pico de aprovação).
 - Pause automático se Account Quality cair de "normal".
 
-[Quero rodar nicho sensivel com setup específico](wa:Opero%20nicho%20sensivel%20e%20quero%20rodar%2090%20dias%20sem%20ban%20com%20setup%20Adscale.)
+[Quero rodar nicho sensivel com setup específico](wa:Opero%20nicho%20sensivel%20e%20quero%20entender%20o%20setup%20de%20estrutura%20da%20Adscale.)
 
 ## Resultado em 90 dias
 
 | Métrica | Valor |
 |---|---|
-| Dias rodando | 90 (zero downtime) |
+| Dias rodando | 90 (operação estável) |
 | Gasto total | R$ 1,52 milhão |
 | ROAS médio | 3,8x |
 | Reprovações de anúncio | 12 (todas reformuladas) |

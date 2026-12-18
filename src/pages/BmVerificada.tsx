@@ -1,12 +1,18 @@
 import CommercialLanding from "@/components/CommercialLanding";
+import content from "@/data/bmVerificada.json";
+
+// Title, description, H1, seções e FAQ vêm de src/data/bmVerificada.json — a mesma
+// fonte lida por scripts/prerender.mjs (SPA = HTML inicial).
 
 const BmVerificada = () => (
   <CommercialLanding
     seo={{
-      title: "Comprar BM Verificada Meta Ads: BM API Oficial e BM de Disparo | AD Scale",
-      description:
-        "BM verificada Meta com selo azul, BM API oficial, BM de disparo (BM 250 disparos e BM 2k disparo) e governança de ativos para anunciar no meta em escala.",
+      title: content.seo.title,
+      description: content.seo.description,
       keywords: [
+        "comprar bm facebook verificada",
+        "bm facebook verificada",
+        "bm facebook",
         "comprar bm verificada",
         "bm verificada",
         "bm verificada facebook",
@@ -33,11 +39,12 @@ const BmVerificada = () => (
       ],
       canonical: "/bm-verificada",
     }}
-    eyebrow="BM Verificada · BM API Oficial · BM de Disparo"
-    h1="Comprar BM Verificada Meta Ads com selo azul, BM API oficial e BM de disparo"
-    subheadline="Business Managers com verificação documental ativa, BM API oficial habilitada, faixas de disparo (BM 250 e BM 2k) e governança configurada para operação profissional de Meta Ads sem ruído."
+    eyebrow={content.eyebrow}
+    h1={content.h1}
+    subheadline={content.subheadline}
+    sections={content.sections}
     bullets={[
-      "BM verificada Meta com selo azul e verificação documental ativa",
+      "BM Facebook verificada, com verificação de negócio concluída",
       "BM API oficial habilitada para integrações e disparo API oficial",
       "Faixas de BM de disparo: BM 250 disparos e BM 2k disparo",
       "Domínio verificado, Pixel e Conversions API (CAPI) prontos",
@@ -61,34 +68,15 @@ const BmVerificada = () => (
           "Estoque rotativo com reposição priorizada para clientes recorrentes e operações em escala.",
       },
     ]}
-    faqs={[
-      {
-        question: "O que é uma BM verificada no Facebook e Meta?",
-        answer:
-          "É uma Business Manager que passou pelo processo de verificação documental do Meta, comprovando a empresa por trás da conta. Esse status melhora limites, estabilidade e elegibilidade para certos recursos.",
-      },
-      {
-        question: "Comprar BM verificada é seguro?",
-        answer:
-          "Quando feita por curadoria 1 a 1, com handover técnico correto, verificação de histórico e suporte pós-entrega, é uma prática consolidada em operações profissionais de Meta Ads.",
-      },
-      {
-        question: "A BM Verificada vem com selo azul?",
-        answer:
-          "Quando o ativo possui o selo, isso é informado antes da entrega. Nem toda BM verificada tem selo azul, pois são processos distintos no Meta.",
-      },
-      {
-        question: "Posso usar minha BM verificada para múltiplos clientes?",
-        answer:
-          "Sim. A BM permite criar várias contas de anúncio e adicionar usuários com diferentes permissões, ideal para agências e gestores de tráfego.",
-      },
-    ]}
+    faqs={content.faqs}
     relatedPosts={[
       { slug: "o-que-e-business-manager-verificada-meta", label: "O que é Business Manager verificada no Meta" },
       { slug: "como-escolher-fornecedor-bm-verificada", label: "Como escolher um fornecedor de BM verificada" },
       { slug: "trust-score-meta-ads-como-funciona", label: "Trust Score Meta Ads: como funciona" },
     ]}
     internalLinks={[
+      { href: "/business-manager", label: "Business Manager: tipos de BM" },
+      { href: "/bm-ilimitada", label: "BM ilimitada" },
       { href: "/contingencia-meta-ads", label: "Estrutura de contingência Meta Ads" },
       { href: "/consultoria-meta-ads", label: "Consultoria Meta Ads para alto volume" },
       { href: "/perfis-facebook", label: "Perfis Facebook para operações de Meta Ads" },
@@ -101,7 +89,7 @@ const BmVerificada = () => (
         operation: "E-commerce de moda",
         quote: "Migramos toda a operação para BMs verificadas da AD Scale. Saímos de bloqueios semanais para 60+ dias rodando estável no Facebook Ads.",
         metric: "60+",
-        metricLabel: "dias sem bloqueio",
+        metricLabel: "dias de operação estável",
         volume: "R$ 90k/dia",
       },
       {
@@ -136,7 +124,7 @@ const BmVerificada = () => (
         title: "Lançamento de R$ 1M sem instabilidade",
         scenario: "Lançamento de curso com janela de 7 dias e meta de R$ 1M em vendas — qualquer bloqueio comprometeria o ROI.",
         action: "Estrutura com BM Verificada principal + 2 BMs reservas verificadas, todas com selo azul e histórico de gasto coerente.",
-        result: "Lançamento entregou R$ 1,3M com zero bloqueio em 7 dias e CAC 22% abaixo do projetado.",
+        result: "Lançamento entregou R$ 1,3M sem interrupção da operação nos 7 dias e CAC 22% abaixo do projetado.",
       },
     ]}
     ctaPrimary="Quero uma BM Verificada"

@@ -47,7 +47,9 @@ export const blogSeoTitles: Record<string, string> = {
 
   // ===== Rodada 1 — títulos solicitados pelo cliente =====
   "qualidade-conta-anuncio-meta-como-medir":
-    "Qualidade da Conta Meta Ads: Como Verificar o Account Quality",
+    "Qualidade da Conta Meta Ads: Como Verificar (Guia)",
+  "tipos-de-bm-meta-nova-antiga-verificada-ilimitada":
+    "Tipos de BM: Nova, Antiga, Verificada e Ilimitada",
   "estrutura-campanha-cbo-abo-quando-usar":
     "CBO x ABO no Meta Ads: Diferenças e Quando Usar (2026)",
   "autenticacao-2-fatores-conta-facebook-ads":

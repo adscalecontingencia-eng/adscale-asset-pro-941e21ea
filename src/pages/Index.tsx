@@ -52,7 +52,7 @@ const Index = () => {
     <div className="min-h-screen bg-background overflow-x-hidden w-full max-w-[100vw]">
       <SEO
         title="Contingência Meta Ads para Alto Volume | AD Scale"
-        description="Estrutura de contingência Meta Ads para anunciantes, agências e operações de tráfego que precisam de BMs, perfis, páginas, domínios e suporte estratégico."
+        description="Perfis Facebook, Business Managers, Páginas, contas de anúncios e estruturas para operações profissionais de Meta Ads. Consulte disponibilidade."
         keywords={[
           "contingência meta ads",
           "contingência facebook ads",

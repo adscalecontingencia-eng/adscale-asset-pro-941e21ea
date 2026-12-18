@@ -303,6 +303,10 @@ for (const chunk of landingSource.split(/const \w+: ProductLandingData = \{/).sl
 }
 console.log(`[prerender] Parsed ${Object.keys(landings).length} landings comerciais`);
 
+// Landings cujo FAQ visível também sai como JSON-LD FAQPage no HTML inicial
+// (mesmas perguntas e respostas de src/data/landings.tsx, que o React já publica).
+const LANDING_FAQ_SCHEMA = new Set(["perfis-facebook", "bm-ilimitada", "paginas-facebook", "business-manager"]);
+
 const RELATED_LANDINGS = {
   "business-manager": ["/bm-verificada", "/bm-ilimitada", "/perfis-facebook", "/paginas-facebook", "/aluguel-de-contas-meta-ads", "/pixel-capi"],
   "bm-ilimitada": ["/business-manager", "/bm-verificada", "/aquecimento-contas", "/aluguel-de-contas-meta-ads", "/pixel-capi"],
@@ -395,24 +399,30 @@ function landingBodyHtml(slug) {
 
 // Páginas editoriais/institucionais que não vêm de landings.tsx nem de pilares.
 // O corpo abaixo é o equivalente semântico do que o React renderiza.
+// /bm-verificada: title, description, H1, seções e FAQ vêm de src/data/bmVerificada.json,
+// o mesmo arquivo que src/pages/BmVerificada.tsx renderiza.
+const bmVerificada = JSON.parse(readFileSync(resolve("src/data/bmVerificada.json"), "utf8"));
+const mdInline = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => `<a href="${SITE_URL}${href}">${label}</a>`);
+const sectionsHtml = (sections) =>
+  sections
+    .map(
+      (sec) =>
+        `<h2>${esc(sec.h2)}</h2>` +
+        (sec.paragraphs || []).map((x) => `<p>${mdInline(x)}</p>`).join("") +
+        (sec.bullets?.length ? `<ul>${sec.bullets.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : "") +
+        (sec.after || []).map((x) => `<p>${mdInline(x)}</p>`).join(""),
+    )
+    .join("\n");
+
 const MANUAL_BODIES = {
   "/bm-verificada": `
-<p>Business Manager verificada para operações de Meta Ads e WhatsApp Cloud API: estrutura com verificação de negócio concluída junto à Meta, utilizada por operações que precisam de limites maiores e de acesso a recursos que exigem verificação. Disponibilidade e características são confirmadas caso a caso.</p>
-<h2>O que é uma BM verificada</h2>
-<p>É uma Business Manager que passou pela verificação de negócio da Meta, com documentação empresarial validada. A verificação é um requisito para determinados recursos da plataforma, como parte das integrações oficiais do WhatsApp, e costuma estar associada a limites de gasto mais altos.</p>
-<h2>Quando a verificação faz diferença</h2>
-<ul>
-  <li>Operações que precisam de cap de gasto mais alto desde o início.</li>
-  <li>Estruturas que vão operar integrações oficiais do WhatsApp (WABA / Cloud API).</li>
-  <li>Times que trabalham com várias contas de anúncios e precisam de organização de permissões.</li>
-  <li>Operações que já sofreram restrições e estão reconstruindo a estrutura.</li>
-</ul>
-<h2>O que a verificação não garante</h2>
-<p>Verificação não é imunidade. Contas verificadas continuam sujeitas a revisão, restrição e desativação conforme as políticas da Meta. Nenhuma empresa independente pode garantir aprovação de anúncios ou ausência de bloqueio.</p>
+<p>${esc(bmVerificada.subheadline)}</p>
+${sectionsHtml(bmVerificada.sections)}
 <h2>Estruturas relacionadas</h2>
 <ul>
-  <li>${link("/business-manager", "Business Manager: tipos disponíveis")}</li>
+  <li>${link("/business-manager", "Business Manager: tipos de BM")}</li>
   <li>${link("/bm-ilimitada", "BM ilimitada")}</li>
+  <li>${link("/perfis-facebook", "Perfis Facebook para operações de Meta Ads")}</li>
   <li>${link("/whatsapp-cloud-api", "BM para WhatsApp Cloud API")}</li>
   <li>${link("/dominios-verificados", "Domínios verificados")}</li>
   <li>${link("/recuperacao-bm", "Recuperação de BM bloqueada")}</li>
@@ -661,9 +671,15 @@ const staticPages = [
   },
   {
     path: "/bm-verificada",
-    title: "BM Verificada para Meta Ads e WhatsApp API | AD Scale",
-    description: "Compre BM Verificada com Trust Score alto, domínio verificado e suporte para disparo via WhatsApp Cloud API. Curadoria 1 a 1.",
-    keywords: ["comprar bm verificada", "bm verificada facebook", "bm para disparo via api", "bm verificada meta"],
+    title: bmVerificada.seo.title,
+    h1: bmVerificada.h1,
+    description: bmVerificada.seo.description,
+    keywords: ["comprar bm facebook verificada", "bm facebook verificada", "comprar bm verificada", "bm verificada facebook", "bm verificada meta"],
+    breadcrumb: [
+      { name: "Início", path: "/" },
+      { name: "BM Facebook verificada", path: "/bm-verificada" },
+    ],
+    faqs: bmVerificada.faqs.map((f) => ({ q: f.question, a: f.answer })),
   },
   {
     path: "/contingencia-meta-ads",
@@ -703,15 +719,15 @@ const staticPages = [
   },
   {
     path: "/bm-ilimitada",
-    title: "BM Ilimitada Facebook Ads | Sem Cap de Gasto",
-    description: "BM Ilimitada para Meta Ads: Business Manager sem limite de gasto, com Trust Score alto, ideal para escalar acima de 1k/10k USD por dia.",
+    title: "BM Ilimitada Facebook Ads e BM de Disparo | AD Scale",
+    description: "BM Ilimitada para Meta Ads e BM de disparo: estrutura com perfil verificado, domínio verificado e curadoria 1 a 1. Consulte disponibilidade.",
     keywords: ["bm ilimitada", "bm sem limite", "bm desbloqueada", "bm com limite alto", "bm 250 dólares"],
   },
   {
     path: "/perfis-facebook",
-    title: "Comprar Perfil Facebook para Anúncios | AD Scale",
+    title: "Comprar Conta e Perfil Facebook para Ads | AD Scale",
     h1: "Comprar Perfil Facebook para Anúncios",
-    description: "Perfis Facebook para anúncios e estruturas de Meta Ads. Compare opções de perfis, entenda as diferenças e consulte disponibilidade na AD Scale.",
+    description: "Comprar conta Facebook e perfis para anúncios: perfis antigos e aged para compor sua estrutura de Meta Ads. Consulte disponibilidade na AD Scale.",
     keywords: ["comprar perfil facebook", "comprar perfil facebook para anúncios", "perfil facebook para anúncios", "perfis facebook", "perfil facebook meta ads", "perfil administrador"],
     bodyHtml: `
       <p>Perfis Facebook para compor estruturas profissionais de Meta Ads, Business Managers, páginas e contas de anúncios. Consulte as opções disponíveis conforme a necessidade da sua operação. Todos os ativos permanecem sujeitos às políticas e análises da plataforma.</p>
@@ -1256,11 +1272,14 @@ for (const page of staticPages) {
   ];
   const breadcrumbs = breadcrumbLd(crumbItems);
   const graph = [webPageLd({ canonical, title: page.title, description: page.description }), breadcrumbs];
-  if (page.faqs?.length) {
+  // FAQ já presente no corpo (landings.tsx) → só o schema; page.faqs → schema + bloco visível.
+  const landingFaqs = LANDING_FAQ_SCHEMA.has(page.path.slice(1)) ? landings[page.path.slice(1)]?.faqs : null;
+  const schemaFaqs = page.faqs?.length ? page.faqs : landingFaqs;
+  if (schemaFaqs?.length) {
     graph.push({
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      mainEntity: page.faqs.map((f) => ({
+      mainEntity: schemaFaqs.map((f) => ({
         "@type": "Question",
         name: f.q,
         acceptedAnswer: { "@type": "Answer", text: f.a },
@@ -1330,7 +1349,7 @@ copyFileSync(resolve(DIST, "index.html"), resolve(DIST, "404.html"));
   const canonical = `${SITE_URL}/`;
   const title = "Contingência Meta Ads para Alto Volume | AD Scale";
   const description =
-    "Perfis Facebook, Business Managers, Páginas, Contas de Anúncios e estruturas para operações profissionais de Meta Ads. Consulte disponibilidade com nossa equipe.";
+    "Perfis Facebook, Business Managers, Páginas, contas de anúncios e estruturas para operações profissionais de Meta Ads. Consulte disponibilidade.";
   const faqs = [
     { q: "O que a AD•SCALE oferece?", a: "Infraestrutura e contingência para operações de Meta Ads: Perfis Facebook, Business Managers, Páginas, Contas de Anúncios por acesso gerenciado, combos e estruturas, além de BMs voltadas para integrações oficiais do WhatsApp." },
     { q: "Qual a diferença entre Perfil Facebook e Business Manager?", a: "O perfil é o usuário que administra ativos e recebe permissões. A Business Manager é o ambiente empresarial que organiza páginas, contas de anúncios, permissões e outros ativos." },
@@ -1358,7 +1377,7 @@ copyFileSync(resolve(DIST, "index.html"), resolve(DIST, "404.html"));
     <p>A AD•SCALE fornece Perfis Facebook, Business Managers, Páginas, Contas de Anúncios e estruturas para operações profissionais de Meta Ads.</p>
     <ul>
       <li><a href="${SITE_URL}/perfis-facebook">Perfis Facebook</a> — usuários que administram ativos e compõem estruturas.</li>
-      <li><a href="${SITE_URL}/business-manager">Business Managers</a> — ambiente que organiza páginas, contas de anúncios e permissões.</li>
+      <li><a href="${SITE_URL}/business-manager">Business Managers</a> — ambiente que organiza páginas, contas de anúncios e permissões. Entre os tipos de BM, veja a <a href="${SITE_URL}/bm-verificada">BM verificada</a> e a <a href="${SITE_URL}/bm-ilimitada">BM ilimitada</a>.</li>
       <li><a href="${SITE_URL}/paginas-facebook">Páginas Facebook</a> — ativo público vinculado às campanhas.</li>
       <li><a href="${SITE_URL}/aluguel-de-contas-meta-ads">Contas de Anúncios gerenciadas</a> — acesso gerenciado para times que operam as próprias campanhas.</li>
       <li><a href="${SITE_URL}/whatsapp-cloud-api">BM para API Oficial</a> — estruturas voltadas a integrações oficiais do WhatsApp.</li>

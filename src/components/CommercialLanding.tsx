@@ -24,6 +24,27 @@ export interface UseCase {
   segment: string;
 }
 
+export interface ContentSection {
+  h2: string;
+  paragraphs?: string[];
+  bullets?: string[];
+  /** Parágrafos exibidos depois da lista. */
+  after?: string[];
+}
+
+/** Converte `[rótulo](/rota)` em links internos; o restante fica como texto. */
+const renderInline = (text: string) =>
+  text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    return m ? (
+      <Link key={i} to={m[2]} className="text-primary hover:underline">
+        {m[1]}
+      </Link>
+    ) : (
+      part
+    );
+  });
+
 export interface CommercialLandingProps {
   seo: {
     title: string;
@@ -37,6 +58,8 @@ export interface CommercialLandingProps {
   bullets: string[];
   benefits: { title: string; description: string }[];
   faqs: { question: string; answer: string }[];
+  /** Seções de conteúdo (H2 + texto) exibidas entre os benefícios e os depoimentos. */
+  sections?: ContentSection[];
   relatedPosts: { slug: string; label: string }[];
   internalLinks: { href: string; label: string }[];
   testimonials?: Testimonial[];
@@ -52,6 +75,7 @@ const CommercialLanding = ({
   bullets,
   benefits,
   faqs,
+  sections,
   relatedPosts,
   internalLinks,
   testimonials,
@@ -148,6 +172,30 @@ const CommercialLanding = ({
             ))}
           </div>
         </section>
+
+        {sections && sections.length > 0 && (
+          <section className="container max-w-3xl px-4 mt-20 space-y-12">
+            {sections.map((s) => (
+              <div key={s.h2}>
+                <h2 className="font-display text-2xl md:text-3xl font-bold mb-4">{s.h2}</h2>
+                <div className="space-y-4 text-muted-foreground leading-relaxed">
+                  {s.paragraphs?.map((p) => <p key={p}>{renderInline(p)}</p>)}
+                  {s.bullets && (
+                    <ul className="space-y-2">
+                      {s.bullets.map((b) => (
+                        <li key={b} className="flex items-start gap-2 text-foreground/90">
+                          <Check className="w-4 h-4 text-primary mt-1 shrink-0" />
+                          <span>{renderInline(b)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {s.after?.map((p) => <p key={p}>{renderInline(p)}</p>)}
+                </div>
+              </div>
+            ))}
+          </section>
+        )}
 
         {testimonials && testimonials.length > 0 && (
           <section className="container max-w-6xl px-4 mt-20" aria-labelledby="depoimentos-heading">

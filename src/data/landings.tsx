@@ -98,24 +98,24 @@ const businessManager: ProductLandingData = {
     canonical: "/business-manager",
   },
   hero: {
-    eyebrow: "BUSINESS MANAGER PARA QUEM ESCALA NO META",
+    eyebrow: "BUSINESS MANAGER: VISÃO GERAL E TIPOS DE BM",
     badgeText: "BM nova, antiga, verificada e ilimitada",
     trustItems: trustDefault,
   },
   assets: {
-    badge: "🛡️ TIPOS DE BM DISPONÍVEIS",
+    badge: "🛡️ COMPARATIVO DE TIPOS DE BM",
     heading: (
       <>
         Cada BM com um propósito. <span className="text-gradient">Combinadas, sustentam o seu volume.</span>
       </>
     ),
     intro:
-      "Trabalhamos quatro categorias de Business Manager. Você não precisa escolher uma — em estrutura de contingência, elas se complementam.",
+      "Visão geral dos quatro tipos de Business Manager — nova, antiga, verificada e ilimitada — para comparar o que muda em histórico, verificação e limite de gasto. Você não precisa escolher uma só: em estrutura de contingência, elas se complementam.",
     items: [
-      mk(BadgeCheck, "VERIFIED", "BM Verificada", "Selo oficial do Meta, cap de gasto alto desde D0 e prioridade no leilão. A base para escalar com previsibilidade.", [
-        "Verificação documental ativa",
-        "Cap alto desde o primeiro real",
-        "Resistência a review automática",
+      mk(BadgeCheck, "VERIFIED", "BM Verificada", "Business Manager com verificação de negócio concluída junto à Meta, requisito de parte das integrações oficiais, como a WhatsApp Cloud API. Tem página própria, com o que a verificação inclui e como funciona a entrega.", [
+        "Verificação de negócio concluída",
+        "Usada em integrações oficiais do WhatsApp",
+        "Continua sujeita às políticas da Meta",
       ]),
       mk(Building2, "ANTIGOS", "BM Antiga", "Anos de histórico de gastos limpo. Resiste a auditoria e brilha em nichos sensíveis onde BM nova não dura.", [
         "Idade comprovável no Meta",
@@ -190,8 +190,17 @@ const businessManager: ProductLandingData = {
     "preco-bm-verificada-2026-quanto-custa",
   ],
   crossLinks: {
-    heading: "Perfis Facebook e a estrutura da BM",
+    heading: "Tipos de BM, guias e estrutura da Business Manager",
     blocks: [
+      {
+        h2: "Comparativo de tipos de BM: quando avaliar a verificada",
+        text: "Esta página é a visão geral de Business Manager. Se a sua operação precisa de uma estrutura com verificação de negócio concluída — por exemplo, para integrações oficiais do WhatsApp —, a página dedicada explica o que a verificação inclui, para quem é indicada e como funcionam entrega, acesso e suporte.",
+        links: [
+          { href: "/bm-verificada", label: "BM Facebook verificada" },
+          { href: "/bm-ilimitada", label: "BM ilimitada" },
+          { href: "/blog/tipos-de-bm-meta-nova-antiga-verificada-ilimitada", label: "comparativo entre os tipos de BM" },
+        ],
+      },
       {
         h2: "Guias educacionais sobre Business Manager",
         text: "O pilar de Business Manager reúne os materiais sobre verificação, tipos de BM, permissões de equipe e organização das contas de anúncio dentro da estrutura.",
@@ -219,9 +228,9 @@ const businessManager: ProductLandingData = {
 const bmIlimitada: ProductLandingData = {
   slug: "bm-ilimitada",
   seo: {
-    title: "BM Ilimitada Facebook Ads | Sem Cap de Gasto",
+    title: "BM Ilimitada Facebook Ads e BM de Disparo | AD Scale",
     description:
-      "BM Ilimitada para Meta Ads: Business Manager sem limite de gasto, com Trust Score alto, ideal para escalar acima de 1k/10k USD por dia.",
+      "BM Ilimitada para Meta Ads e BM de disparo: estrutura com perfil verificado, domínio verificado e curadoria 1 a 1. Consulte disponibilidade.",
     keywords: [
       "bm ilimitada",
       "bm sem limite",
@@ -352,9 +361,9 @@ const bmIlimitada: ProductLandingData = {
 const perfisFacebook: ProductLandingData = {
   slug: "perfis-facebook",
   seo: {
-    title: "Comprar Perfil Facebook para Anúncios | AD Scale",
+    title: "Comprar Conta e Perfil Facebook para Ads | AD Scale",
     description:
-      "Perfis Facebook para anúncios e estruturas de Meta Ads. Compare opções de perfis, entenda as diferenças e consulte disponibilidade na AD Scale.",
+      "Comprar conta Facebook e perfis para anúncios: perfis antigos e aged para compor sua estrutura de Meta Ads. Consulte disponibilidade na AD Scale.",
     keywords: [
       "comprar perfil facebook",
       "comprar perfil facebook para anúncios",

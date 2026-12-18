@@ -11,6 +11,7 @@ O HTML estático **não pode** ter conteúdo escrito à mão paralelo ao do Reac
 | Pilares | `src/data/blogPillars.ts` | descrição longa, lista de artigos, recursos, próximo passo |
 | Índice do blog | pilares + posts | inventário completo com links |
 | Landings comerciais | `src/data/landings.tsx` | subheadline, intro, cada ativo como H2 + bullets, cross-links, FAQ, CTA |
+| `/bm-verificada` | `src/data/bmVerificada.json` | title, description, H1, seções e FAQ (visível + JSON-LD FAQPage) lidos do mesmo JSON pelo React e pelo prerender |
 | Páginas com layout próprio (React puro) | `MANUAL_BODIES` em `scripts/prerender.mjs` | equivalente **semântico** da página (mesmos H2 e mesma mensagem) |
 
 Regra: só use `MANUAL_BODIES` quando a página não vier de um arquivo de dados.
@@ -19,6 +20,10 @@ prerenderizado sai automaticamente e nada precisa ser duplicado.
 
 Componentes visuais (calculadoras, carrosséis, formulários) não são replicados
 no HTML estático; o prerender gera o equivalente semântico em texto e links.
+
+FAQPage: as landings listadas em `LANDING_FAQ_SCHEMA` (`scripts/prerender.mjs`) publicam no
+HTML inicial o JSON-LD FAQPage com as mesmas perguntas e respostas do FAQ visível de
+`src/data/landings.tsx`.
 
 ## 2. Portões automáticos
 

@@ -43,7 +43,9 @@ const TechnicalContent = () => (
             é o usuário que administra ativos e recebe permissões. A{" "}
             <Link to="/business-manager" className="text-primary hover:underline">Business Manager</Link>{" "}
             é o ambiente empresarial que centraliza páginas, contas de anúncios, pixels, domínios
-            e acessos de equipe. A{" "}
+            e acessos de equipe. Entre os tipos de BM, veja a{" "}
+            <Link to="/bm-verificada" className="text-primary hover:underline">BM verificada</Link> e a{" "}
+            <Link to="/bm-ilimitada" className="text-primary hover:underline">BM ilimitada</Link>. A{" "}
             <Link to="/paginas-facebook" className="text-primary hover:underline">página</Link> é o
             ativo público vinculado às campanhas. A conta de anúncios é onde campanhas e
             investimento são gerenciados. São elementos distintos, com funções distintas dentro da
