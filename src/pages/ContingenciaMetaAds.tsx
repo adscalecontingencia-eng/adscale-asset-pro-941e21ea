@@ -1,132 +1,74 @@
 import CommercialLanding from "@/components/CommercialLanding";
+import content from "@/data/contingenciaMetaAds.json";
+
+// Title, description, H1, seções e FAQ vêm de src/data/contingenciaMetaAds.json — a mesma
+// fonte lida por scripts/prerender.mjs (SPA = HTML inicial).
 
 const ContingenciaMetaAds = () => (
   <CommercialLanding
     seo={{
-      title: "Contingência Meta Ads para Alto Volume | AD Scale",
-      description:
-        "Estrutura de contingência para Meta Ads e Facebook Ads: BMs reservas, perfis antigos, páginas antigas e fluxo de recuperação para evitar bloqueios.",
+      title: content.seo.title,
+      description: content.seo.description,
       keywords: [
         "contingência meta ads",
         "contingência facebook ads",
         "estrutura de contingência facebook",
         "estrutura de contingência meta",
-        "como evitar bloqueio facebook ads",
+        "ativos de reserva meta ads",
+        "ativos reserva facebook ads",
+        "runbook contingência meta ads",
+        "mapeamento de ativos meta ads",
         "bloqueio conta de anúncio facebook",
         "bloqueio bm facebook",
-        "recuperar conta de anúncio meta",
         "operação de alto volume meta ads",
-        "ativos reserva facebook ads",
-        "backup de bm facebook",
-        "plano b conta de anúncio meta",
       ],
       canonical: "/contingencia-meta-ads",
     }}
-    eyebrow="Contingência"
-    h1="Estrutura de contingência para Meta Ads e Facebook Ads"
-    subheadline="Pacotes de ativos reserva — BMs verificadas, perfis antigos, páginas antigas e fluxo de recuperação — para que bloqueios não interrompam seu faturamento."
+    eyebrow={content.eyebrow}
+    h1={content.h1}
+    subheadline={content.subheadline}
+    sections={content.sections}
     bullets={[
-      "BMs reservas em standby com Trust Score alto",
-      "Perfis antigos (administradores antigos) prontos para uso",
-      "Páginas com histórico real e engajamento",
-      "Plano de rotação para reduzir risco de bloqueio em série",
-      "Compatível com gestores de tráfego e agências",
-      "Mesmo padrão para Facebook Ads e Meta Ads",
+      "Mapeamento dos ativos que a operação já usa",
+      "Camadas: perfis, BMs, páginas, domínios e contas de anúncios",
+      "Organização de acessos e permissões da equipe",
+      "Documentação e runbook de retomada",
+      "Orientação para seguir o processo oficial de análise da Meta",
+      "Sem promessa de aprovação ou de ausência de restrições",
     ]}
     benefits={[
       {
-        title: "Continuidade operacional",
+        title: "Menos dependência de um único ativo",
         description:
-          "Quando uma conta cai, outra entra. Reduz tempo de inatividade e perda de aprendizado de campanhas em escala.",
+          "A operação passa a ter alternativas organizadas quando um perfil, uma BM, uma página ou uma conta fica indisponível.",
       },
       {
-        title: "Padrão técnico consistente",
+        title: "Acessos e papéis definidos",
         description:
-          "Trust Score alto, fingerprint coerente e separação correta entre ativos para minimizar gatilhos de revisão.",
+          "Cada pessoa com o próprio perfil e a permissão adequada à função, com revisão quando a equipe muda.",
       },
       {
-        title: "Suporte estratégico",
+        title: "Retomada documentada",
         description:
-          "Orientação sobre quando ativar a contingência, como migrar pixel/CAPI e como preservar histórico de pagamento.",
+          "Um runbook descreve quem decide, quais são os passos e como registrar o ocorrido, em vez de improvisar.",
       },
     ]}
-    faqs={[
-      {
-        question: "O que é contingência no Meta Ads e Facebook Ads?",
-        answer:
-          "É o conjunto de ativos reserva (BMs, perfis, páginas) e processos para manter campanhas no ar mesmo quando contas principais sofrem bloqueio ou revisão.",
-      },
-      {
-        question: "Quantas BMs reservas eu preciso?",
-        answer:
-          "Depende do volume mensal e da agressividade da operação. Para contas escalando acima de R$ 100 mil/mês, é comum manter de 2 a 5 BMs reservas com diferentes perfis administradores.",
-      },
-      {
-        question: "Contingência evita 100% dos bloqueios?",
-        answer:
-          "Não. Contingência reduz o impacto e o tempo de parada. Bloqueio é parte do ciclo do Meta — o que muda é a velocidade de recuperação e a continuidade do faturamento.",
-      },
-      {
-        question: "A contingência funciona para Facebook Ads e Instagram Ads?",
-        answer:
-          "Sim. Como ambos rodam dentro do ecossistema Meta, a mesma estrutura de BMs, perfis e páginas atende campanhas em Facebook, Instagram, Messenger e Audience Network.",
-      },
-    ]}
+    faqs={content.faqs}
     relatedPosts={[
       { slug: "arquitetura-contingencia-meta-ads-operacao-alto-volume", label: "Arquitetura de contingência para alto volume" },
-      { slug: "bloqueio-conta-anuncio-meta-como-evitar", label: "Bloqueio de conta de anúncio: como evitar" },
-      { slug: "warm-up-conta-anuncio-meta-passo-a-passo", label: "Warm-up de conta de anúncio passo a passo" },
+      { slug: "estrategia-3-camadas-bm-meta-ads-contingencia", label: "Estratégia de 3 camadas de BM" },
+      { slug: "dia-do-bloqueio-runbook-emergencia-meta-ads", label: "Runbook do dia do bloqueio" },
     ]}
     internalLinks={[
-      { href: "/bm-verificada", label: "Comprar BM Verificada" },
-      { href: "/consultoria-meta-ads", label: "Consultoria Meta Ads" },
+      { href: "/perfis-facebook", label: "Perfis Facebook para anúncios" },
+      { href: "/bm-verificada", label: "Comprar BM Facebook verificada" },
+      { href: "/bm-ilimitada", label: "BM ilimitada" },
+      { href: "/aluguel-de-contas-meta-ads", label: "Aluguel de contas Meta Ads por acesso gerenciado" },
+      { href: "/business-manager", label: "O que é Business Manager" },
+      { href: "/paginas-facebook", label: "Páginas Facebook" },
+      { href: "/recuperacao-bm", label: "Recuperação de BM" },
     ]}
-    testimonials={[
-      {
-        name: "Marcelo R.",
-        role: "Head de Mídia",
-        operation: "Educação online",
-        quote: "Antes da estrutura de contingência, cada bloqueio custava 3 dias de operação parada. Hoje migramos em menos de 2 horas e o faturamento nem percebe.",
-        metric: "<2h",
-        metricLabel: "tempo de recuperação",
-        volume: "R$ 280k/dia",
-      },
-      {
-        name: "Gustavo T.",
-        role: "Operação Drop Premium",
-        operation: "Nicho de luxo",
-        quote: "Os perfis antigos + páginas antigas reduziram drasticamente o gatilho de revisão. Em 45 dias, zero bloqueios mesmo escalando agressivo no Facebook Ads.",
-        metric: "0",
-        metricLabel: "bloqueios em 45 dias",
-        volume: "R$ 150k/dia",
-      },
-      {
-        name: "Larissa F.",
-        role: "Diretora de Mídia",
-        operation: "Marketplace de serviços",
-        quote: "A arquitetura que montaram para nós com BMs reservas em standby virou nosso seguro. Bloqueio agora é incidente operacional, não crise.",
-        metric: "5x",
-        metricLabel: "menos parada operacional",
-        volume: "R$ 200k/dia",
-      },
-    ]}
-    useCases={[
-      {
-        segment: "Alto volume",
-        title: "DTC de suplementos eliminou perdas por bloqueio",
-        scenario: "Operação com R$ 200k/dia perdia em média R$ 600k/mês em receita por bloqueios consecutivos da BM principal.",
-        action: "Implantação de 3 BMs reservas verificadas com perfis antigos distintos, rotação semanal e CAPI espelhado em todas.",
-        result: "Perda mensal por bloqueio caiu para menos de R$ 40k em 60 dias, com escala mantida.",
-      },
-      {
-        segment: "Lançamento",
-        title: "Produtora reduziu risco em lançamento crítico",
-        scenario: "Lançamento de R$ 3M previsto para 10 dias, com BM única e histórico de revisão recente — risco alto de queda no pico.",
-        action: "Montagem de pacote de contingência com 2 BMs reservas, perfis antigos dedicados e plano de chaveamento em 1h.",
-        result: "Lançamento entregou R$ 3,4M com 1 bloqueio rapidamente contornado, sem perda de janela.",
-      },
-    ]}
-    ctaPrimary="Montar minha contingência"
+    ctaPrimary="Consultar estrutura de contingência"
   />
 );
 

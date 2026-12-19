@@ -1,0 +1,106 @@
+{
+  "seo": {
+    "title": "Contingência Meta Ads: Estrutura e Ativos de Reserva",
+    "description": "Como organizar uma estrutura de contingência para Meta Ads: mapeamento de ativos, camadas, acessos e plano de retomada. Consulte as opções na AD Scale."
+  },
+  "eyebrow": "Contingência Meta Ads",
+  "h1": "Estrutura de contingência para Meta Ads e Facebook Ads",
+  "subheadline": "Contingência em Meta Ads é a prática de manter ativos de reserva e processos documentados para que a operação não dependa de um único ponto. Esta página explica como mapear os ativos, organizar as camadas da estrutura, definir acessos e preparar a retomada — e o que a contingência não garante.",
+  "sections": [
+    {
+      "h2": "Por que organizar uma estrutura de contingência",
+      "paragraphs": [
+        "Perfis, Business Managers, páginas e contas de anúncios podem passar por análise, restrição ou desativação pela Meta, e o tempo de resposta da plataforma não é previsível. Quando toda a operação está concentrada em um único ativo, qualquer indisponibilidade interrompe o trabalho inteiro.",
+        "A contingência não reduz a probabilidade de uma análise. Ela organiza a operação para que a equipe saiba o que existe, quem tem acesso e qual é o próximo passo quando um ativo fica indisponível."
+      ]
+    },
+    {
+      "h2": "Mapeamento de ativos: o primeiro passo",
+      "paragraphs": [
+        "Antes de adicionar qualquer ativo de reserva, registre o que a operação já usa."
+      ],
+      "bullets": [
+        "Quais perfis têm papel de administrador e em quais estruturas.",
+        "Quais Business Managers existem e quais ativos cada uma possui ou apenas recebe por compartilhamento.",
+        "Quais páginas, domínios e pixels estão ligados a cada conta de anúncios.",
+        "Quais formas de pagamento estão cadastradas e quem responde por elas.",
+        "Quais pontos não têm alternativa — por exemplo, uma BM com um único administrador."
+      ],
+      "after": [
+        "O mapa mostra onde a operação depende de um ponto só. É a partir dele que se decide o que precisa de reserva."
+      ]
+    },
+    {
+      "h2": "Camadas de uma estrutura de contingência",
+      "bullets": [
+        "Perfis: mais de um perfil administrador por estrutura, cada um com autenticação em dois fatores. Veja as opções de [perfis Facebook para anúncios](/perfis-facebook).",
+        "Business Managers: estruturas empresariais com função definida dentro da operação. Conforme a necessidade, pode fazer sentido uma [BM Facebook verificada](/bm-verificada) ou uma [BM ilimitada](/bm-ilimitada).",
+        "Páginas: [páginas Facebook](/paginas-facebook) coerentes com a marca e com a oferta anunciada.",
+        "Domínios: [domínios verificados](/dominios-verificados) e eventos de conversão planejados para cada estrutura.",
+        "Contas de anúncios: próprias ou por [aluguel de contas Meta Ads por acesso gerenciado](/aluguel-de-contas-meta-ads)."
+      ],
+      "after": [
+        "A quantidade de ativos em cada camada depende do tamanho e do modelo da operação. Não existe um número que sirva para todos os casos."
+      ]
+    },
+    {
+      "h2": "Organização de acessos e permissões",
+      "paragraphs": [
+        "Uma estrutura de reserva só ajuda se as pessoas certas conseguirem acessá-la."
+      ],
+      "bullets": [
+        "Cada pessoa usa o próprio perfil, sem compartilhamento de login.",
+        "Os papéis são atribuídos pela função: administrar, anunciar ou analisar.",
+        "A autenticação em dois fatores fica ativada em todos os perfis com acesso.",
+        "Os acessos são revisados quando alguém muda de função ou sai da equipe."
+      ],
+      "after": [
+        "O guia [o que é Business Manager](/business-manager) explica como perfis, permissões e ativos se relacionam."
+      ]
+    },
+    {
+      "h2": "Documentação e runbook de retomada",
+      "paragraphs": [
+        "O runbook é o documento que descreve o que fazer quando um ativo fica indisponível. Ele evita decisões improvisadas em um momento de pressão."
+      ],
+      "bullets": [
+        "Inventário atualizado dos ativos e dos responsáveis por cada um.",
+        "Quem decide acionar a estrutura de reserva e em que situação.",
+        "Passos da retomada: acessos, página, pixel, domínio e forma de pagamento.",
+        "Registro do ocorrido: data, ativo afetado, motivo informado pela Meta e providências tomadas."
+      ],
+      "after": [
+        "Veja um modelo no [runbook do dia do bloqueio](/blog/dia-do-bloqueio-runbook-emergencia-meta-ads)."
+      ]
+    },
+    {
+      "h2": "O que fazer quando um ativo é restrito",
+      "paragraphs": [
+        "O primeiro passo é ler a notificação e identificar o motivo informado na Qualidade da Conta. Em seguida, siga o processo oficial da Meta: solicite a análise pelos canais da plataforma, envie as informações pedidas e aguarde a resposta.",
+        "Enquanto isso, corrija a causa apontada — anúncio, página de destino, forma de pagamento ou acesso. Ativos de reserva servem para manter a operação organizada; não servem para continuar veiculando o que foi restrito por violação de política.",
+        "Para reorganizar a estrutura depois de uma restrição, veja a página de [recuperação de BM](/recuperacao-bm) e o guia de [segurança e bloqueios no Meta Ads](/blog/pilar/seguranca-e-bloqueios)."
+      ]
+    },
+    {
+      "h2": "O que a contingência não garante",
+      "bullets": [
+        "Não garante aprovação de anúncios.",
+        "Não impede análise, restrição ou desativação de perfis, páginas, BMs ou contas de anúncios.",
+        "Não substitui o cumprimento das políticas de publicidade da Meta.",
+        "Não garante desempenho de campanha nem resultado financeiro."
+      ],
+      "after": [
+        "A AD Scale fornece infraestrutura e ativos; a gestão das campanhas permanece com o cliente. Somos uma empresa independente, sem vínculo oficial com a Meta."
+      ]
+    }
+  ],
+  "faqs": [
+    { "question": "O que é contingência no Meta Ads e no Facebook Ads?", "answer": "É a organização de ativos de reserva — perfis, Business Managers, páginas, domínios e contas de anúncios — e de processos documentados para que a operação não dependa de um único ponto quando um ativo fica indisponível." },
+    { "question": "A contingência evita bloqueios ou restrições?", "answer": "Não. Qualquer ativo pode ser analisado, restringido ou desativado pela Meta. A contingência organiza a operação para a retomada; ela não altera as políticas da plataforma nem a chance de uma análise." },
+    { "question": "Quais ativos fazem parte de uma estrutura de contingência?", "answer": "Normalmente perfis administradores, Business Managers, páginas, domínios e contas de anúncios, além da documentação de acessos e do plano de retomada." },
+    { "question": "Quantos ativos de reserva eu preciso?", "answer": "Depende do tamanho e do modelo da operação. Não existe um número único: o mapeamento dos ativos mostra onde há dependência de um ponto só e o que precisa de alternativa." },
+    { "question": "O que fazer quando um ativo é restrito?", "answer": "Identifique o motivo informado na Qualidade da Conta e siga o processo oficial de análise da Meta. Ativos de reserva não devem ser usados para continuar veiculando o que foi restrito por violação de política." },
+    { "question": "A contingência vale para Facebook Ads e Instagram Ads?", "answer": "Sim. Os anúncios do Facebook e do Instagram são gerenciados na mesma estrutura da Meta, com os mesmos perfis, Business Managers, páginas e contas de anúncios." },
+    { "question": "A AD Scale gerencia as campanhas ou tem vínculo com a Meta?", "answer": "Não. A AD Scale fornece infraestrutura e ativos; a gestão das campanhas permanece com o cliente. É uma empresa independente, sem vínculo oficial com a Meta." }
+  ]
+}

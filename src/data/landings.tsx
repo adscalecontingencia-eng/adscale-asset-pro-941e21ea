@@ -15,6 +15,8 @@ import {
 } from "lucide-react";
 import type { AssetItem } from "@/components/AssetsSection";
 import type { FAQItem } from "@/components/FAQSection";
+import type { ContentSection } from "@/components/CommercialLanding";
+import businessManagerGuide from "@/data/businessManagerGuide.json";
 
 export interface ProductLandingData {
   slug: string;
@@ -33,6 +35,8 @@ export interface ProductLandingData {
     subheadlineMobile?: string;
     trustItems?: { value: string; label: string }[];
   };
+  /** Seções educacionais (H2 + texto) exibidas logo após o topo; mesma fonte do prerender. */
+  guide?: { h1: string; sections: ContentSection[] };
   assets: {
     badge: string;
     heading: ReactNode;
@@ -83,121 +87,137 @@ const mk = (
 const businessManager: ProductLandingData = {
   slug: "business-manager",
   seo: {
-    title: "Business Manager Facebook Ads | AD Scale",
+    title: "O que é Business Manager no Facebook? Como Estruturar",
     description:
-      "Compre Business Manager (BM) para Meta e Facebook Ads: BMs novas, antigas, verificadas e ilimitadas com Trust Score alto e curadoria 1 a 1.",
+      "Entenda o que é o Business Manager (BM) no Facebook, como ele organiza perfis, páginas e contas de anúncios e como estruturar permissões na sua operação.",
     keywords: [
+      "o que é business manager",
       "business manager facebook",
-      "comprar business manager",
-      "bm facebook ads",
-      "bm nova",
-      "bm aged",
-      "bm ilimitada",
+      "como estruturar business manager",
+      "gerenciador de negócios facebook",
       "business manager meta",
+      "tipos de bm",
+      "permissões business manager",
     ],
     canonical: "/business-manager",
   },
   hero: {
-    eyebrow: "BUSINESS MANAGER: VISÃO GERAL E TIPOS DE BM",
-    badgeText: "BM nova, antiga, verificada e ilimitada",
-    trustItems: trustDefault,
+    eyebrow: "GUIA: BUSINESS MANAGER NO FACEBOOK",
+    badgeText: "Conceito, estrutura e tipos de BM",
+    headline: businessManagerGuide.h1,
+    headlineMobile: businessManagerGuide.h1,
+    subheadline:
+      "Guia sobre a Business Manager (BM) do Facebook: o que ela é, como se diferencia de perfil, página e conta de anúncios, como organizar administradores, permissões de equipe e ativos vinculados, e um resumo dos tipos de BM.",
+    subheadlineMobile:
+      "O que é a Business Manager, como organizar perfis, permissões e ativos, e os tipos de BM.",
+    trustItems: [
+      { value: "Guia", label: "Conceito e estrutura" },
+      { value: "4 tipos", label: "de BM comparados" },
+      { value: "FAQ", label: "Dúvidas frequentes" },
+    ],
   },
+  guide: businessManagerGuide,
   assets: {
-    badge: "🛡️ COMPARATIVO DE TIPOS DE BM",
+    badge: "COMPARATIVO DE TIPOS DE BM",
     heading: (
       <>
-        Cada BM com um propósito. <span className="text-gradient">Combinadas, sustentam o seu volume.</span>
+        Tipos de BM: <span className="text-gradient">o que muda em cada um</span>
       </>
     ),
     intro:
-      "Visão geral dos quatro tipos de Business Manager — nova, antiga, verificada e ilimitada — para comparar o que muda em histórico, verificação e limite de gasto. Você não precisa escolher uma só: em estrutura de contingência, elas se complementam.",
+      "Resumo dos quatro tipos de Business Manager citados no mercado — nova, antiga, verificada e ilimitada — para comparar o que muda em histórico, verificação e limite de gasto. Uma operação pode combinar mais de um tipo.",
     items: [
-      mk(BadgeCheck, "VERIFIED", "BM Verificada", "Business Manager com verificação de negócio concluída junto à Meta, requisito de parte das integrações oficiais, como a WhatsApp Cloud API. Tem página própria, com o que a verificação inclui e como funciona a entrega.", [
+      mk(BadgeCheck, "VERIFICADA", "BM verificada", "Business Manager com verificação de negócio concluída junto à Meta, requisito de parte das integrações oficiais, como a WhatsApp Cloud API. Tem página própria, com o que a verificação inclui e como funciona a entrega.", [
         "Verificação de negócio concluída",
         "Usada em integrações oficiais do WhatsApp",
         "Continua sujeita às políticas da Meta",
       ]),
-      mk(Building2, "ANTIGOS", "BM Antiga", "Anos de histórico de gastos limpo. Resiste a auditoria e brilha em nichos sensíveis onde BM nova não dura.", [
-        "Idade comprovável no Meta",
-        "Histórico de gastos consistente",
-        "Estável em vertical pesada",
+      mk(Building2, "ANTIGA", "BM antiga", "Business Manager com tempo de existência e histórico anterior de uso. O histórico é uma característica do ativo, não uma garantia de estabilidade ou de resultado.", [
+        "Tempo de existência na plataforma",
+        "Histórico anterior de utilização",
+        "Continua sujeita às políticas da Meta",
       ]),
-      mk(Layers, "UNLIMITED", "BM Ilimitada", "BM sem limite de gasto pré-definido — para escalar acima de 250/1k/10k USD/dia sem ficar travado em cap.", [
-        "Sem trava de cap diário",
-        "Ideal para operações 6+ dígitos/mês",
-        "Combinada com perfil antigos",
+      mk(Layers, "ILIMITADA", "BM ilimitada", "Termo de mercado para a estrutura cuja conta de anúncios não tem limite de gasto diário pré-definido. Costuma ser avaliada por operações de maior volume.", [
+        "Sem limite de gasto diário pré-definido",
+        "Avaliada por operações de maior volume",
+        "Limites podem ser revistos pela Meta",
       ]),
-      mk(Globe, "FRESH", "BM Nova validada", "BMs recém-criadas, validadas no fingerprint, prontas para warm-up estruturado em operações que precisam de ativos descartáveis.", [
-        "Fingerprint limpo",
-        "Pronta para warm-up",
-        "Camada de contingência",
+      mk(Globe, "NOVA", "BM nova", "Business Manager criada recentemente, sem histórico de uso. Serve como ponto de partida para quem está organizando a estrutura do zero.", [
+        "Sem histórico anterior",
+        "Ponto de partida da estrutura",
+        "Exige configuração de acessos e ativos",
       ]),
     ],
-    footerLine: "BM certa, vinculação certa, warm-up certo. Cotação sob consulta.",
+    footerLine: "Disponibilidade e características de cada estrutura são confirmadas na consulta.",
   },
   faq: {
     heading: (
       <>
-        Tudo sobre <span className="text-gradient">Business Manager</span>
+        Dúvidas sobre <span className="text-gradient">Business Manager</span>
       </>
     ),
     items: [
       {
+        question: "O que é Business Manager no Facebook?",
+        answer:
+          "É o ambiente empresarial da Meta que reúne páginas, contas de anúncios, pixels e domínios de uma empresa e controla quem tem acesso a cada ativo. Também é chamado de Gerenciador de Negócios ou, nas telas mais recentes, de portfólio empresarial.",
+      },
+      {
+        question: "Qual a diferença entre Business Manager e conta de anúncios?",
+        answer:
+          "A Business Manager é a estrutura que organiza ativos e permissões. A conta de anúncios é um dos ativos dentro dela: é onde as campanhas são criadas e onde ficam a forma de pagamento e o histórico de veiculação.",
+      },
+      {
+        question: "Preciso de um perfil pessoal para usar a Business Manager?",
+        answer:
+          "Sim. O acesso à BM é feito por perfis do Facebook, que recebem papéis dentro da estrutura. O perfil identifica a pessoa; os ativos pertencem à Business Manager.",
+      },
+      {
+        question: "Quantos administradores uma Business Manager deve ter?",
+        answer:
+          "Não há um número único. O recomendado é ter mais de um administrador, cada um com perfil próprio e autenticação em dois fatores, para que a estrutura não dependa de uma única pessoa.",
+      },
+      {
         question: "Qual a diferença entre BM nova, antiga, verificada e ilimitada?",
         answer:
-          "BM nova é recém-criada e precisa de warm-up. BM antiga tem histórico de gastos e idade — resiste a auditoria. BM verificada passou pela validação documental do Meta — cap alto e prioridade. BM ilimitada não tem cap de gasto travado. Em estrutura madura, todas convivem.",
+          "São rótulos de mercado. BM nova foi criada recentemente; BM antiga tem tempo de existência e histórico de uso; BM verificada concluiu a verificação de negócio da Meta; BM ilimitada é a estrutura cuja conta de anúncios não tem limite de gasto diário pré-definido.",
       },
       {
-        question: "Como vocês comprovam que a BM é real e tem o Trust Score que dizem?",
+        question: "Uma BM verificada ou antiga pode ser restringida?",
         answer:
-          "Walkthrough ao vivo no Meta antes da entrega: timestamp interno, histórico de gastos exportável e fingerprint validado. Nada de print editado.",
+          "Sim. Qualquer Business Manager continua sujeita às políticas e às análises da Meta e pode ser revisada, restringida ou desativada, independentemente do tipo.",
       },
       {
-        question: "BM ilimitada existe mesmo? Não é só marketing?",
+        question: "A AD Scale tem vínculo oficial com a Meta?",
         answer:
-          "Existe. São BMs sem cap de gasto pré-definido pela Meta, normalmente vinculadas a perfis verificados e com histórico financeiro robusto. Não é truque, é estrutura — e a Meta pode revisar se o ativo for mal usado.",
-      },
-      {
-        question: "Posso vincular minha conta de anúncio existente em uma BM nova?",
-        answer:
-          "Pode, mas existe técnica certa. Vinculação errada queima ativo de R$ 20k em horas. No handover a gente faz isso junto com você.",
-      },
-      {
-        question: "Vocês entregam BM exclusiva ou compartilhada?",
-        answer:
-          "Sempre exclusiva. Compartilhada dispara fingerprint cruzado e queima as duas pontas.",
-      },
-      {
-        question: "Qual o tempo médio de entrega de uma BM?",
-        answer:
-          "BM nova validada e BM verificada: até 24h após o briefing. BM antiga e BM ilimitada: 48 a 72h, porque a curadoria é mais rigorosa.",
+          "Não. A AD Scale é uma empresa independente e não possui vínculo oficial com a Meta.",
       },
     ],
   },
   cta: {
     heading: (
       <>
-        Sua próxima Business Manager <span className="text-gradient italic">não pode ser sorteada.</span>
+        Precisa de uma Business Manager <span className="text-gradient italic">para a sua operação?</span>
       </>
     ),
     description:
-      "Briefing 1 a 1 para entender seu volume, vertical e histórico — e indicar a combinação certa de BM antes de qualquer entrega.",
-    ctaLabel: "QUERO MINHA BM",
+      "Explique o seu cenário pelo WhatsApp para entender qual tipo de estrutura faz sentido e consultar a disponibilidade.",
+    ctaLabel: "CONSULTAR OPÇÕES DE BM",
   },
   featuredGuideSlugs: [
     "o-que-e-business-manager-verificada-meta",
-    "arquitetura-contingencia-meta-ads-operacao-alto-volume",
-    "preco-bm-verificada-2026-quanto-custa",
+    "estrutura-bm-conta-pixel-pagina-relacao",
+    "permissoes-equipe-bm-papeis-acesso-correto",
   ],
   crossLinks: {
     heading: "Tipos de BM, guias e estrutura da Business Manager",
     blocks: [
       {
-        h2: "Comparativo de tipos de BM: quando avaliar a verificada",
-        text: "Esta página é a visão geral de Business Manager. Se a sua operação precisa de uma estrutura com verificação de negócio concluída — por exemplo, para integrações oficiais do WhatsApp —, a página dedicada explica o que a verificação inclui, para quem é indicada e como funcionam entrega, acesso e suporte.",
+        h2: "Quando avaliar uma BM verificada ou ilimitada",
+        text: "Este guia explica o conceito e a organização da Business Manager. Se a sua operação precisa de uma estrutura com verificação de negócio concluída — por exemplo, para integrações oficiais do WhatsApp —, a página dedicada explica o que a verificação inclui, para quem é indicada e como funcionam entrega, acesso e suporte.",
         links: [
-          { href: "/bm-verificada", label: "BM Facebook verificada" },
-          { href: "/bm-ilimitada", label: "BM ilimitada" },
+          { href: "/bm-verificada", label: "comprar BM Facebook verificada" },
+          { href: "/bm-ilimitada", label: "BM ilimitada para operações de alto volume" },
           { href: "/blog/tipos-de-bm-meta-nova-antiga-verificada-ilimitada", label: "comparativo entre os tipos de BM" },
         ],
       },

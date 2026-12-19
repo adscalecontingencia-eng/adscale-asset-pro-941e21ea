@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Aluguel de Contas Meta Ads sem Mensalidade: Comissão de 5%",
+    "description": "Acesso gerenciado a contas de agência Meta Ads, sem mensalidade fixa: comissão inicial de 5% sobre o investimento e crédito de US$ 240. Consulte condições."
+  },
+  "h1": "Aluguel de Contas Meta Ads por acesso gerenciado, sem mensalidade fixa",
+  "h1Highlight": "acesso gerenciado",
+  "sections": [
+    {
+      "h2": "Como começar: da análise da operação ao acompanhamento",
+      "paragraphs": [
+        "O início segue quatro etapas, sempre nesta ordem."
+      ],
+      "bullets": [
+        "Análise da operação: você descreve o modelo de negócio, o investimento previsto em anúncios e a quantidade de contas de que precisa. A equipe avalia se o acesso gerenciado faz sentido para o cenário.",
+        "Condições: a comissão inicial de 5% sobre o investimento, o crédito operacional de US$ 240 e as demais regras são apresentados antes do início e formalizados em contrato.",
+        "Acesso: depois da formalização, o seu time recebe acesso às contas de agência dentro da estrutura administrada pela AD Scale, com onboarding assistido.",
+        "Acompanhamento: investimento, comissão e saldo do crédito são acompanhados pelo painel, relatório ou canal definido no onboarding."
+      ],
+      "after": [
+        "A análise pode concluir que outro formato atende melhor a operação. Disponibilidade e condições são confirmadas caso a caso."
+      ]
+    },
+    {
+      "h2": "O que continua sendo responsabilidade do cliente",
+      "paragraphs": [
+        "O acesso gerenciado cobre a estrutura. A operação de mídia continua com o seu time."
+      ],
+      "bullets": [
+        "Criar, publicar e gerenciar as campanhas, os criativos e as páginas de destino.",
+        "Cumprir as políticas de publicidade e os termos da Meta em tudo o que for anunciado.",
+        "Responder pela legitimidade da oferta, do produto e das informações divulgadas.",
+        "Manter em segurança os acessos da própria equipe, com autenticação em dois fatores.",
+        "Cumprir as condições de comissão, crédito e pagamento previstas em contrato."
+      ],
+      "after": [
+        "Se um anúncio ou uma conta passar por análise ou restrição, o caminho é o processo oficial de análise da Meta. Nenhum formato de acesso muda as regras que valem para as campanhas."
+      ]
+    },
+    {
+      "h2": "Alugar por acesso gerenciado ou comprar ativos: qual a diferença",
+      "paragraphs": [
+        "No aluguel por acesso gerenciado, a estrutura continua administrada pela AD Scale e o custo acompanha o investimento em anúncios, sem mensalidade fixa. Na compra, o ativo passa a ser administrado pelo seu time, que assume a configuração, os acessos e a manutenção.",
+        "Quem prefere ter a própria estrutura pode avaliar a página para [comprar BM Facebook verificada](/bm-verificada) ou a [BM ilimitada para operações de alto volume](/bm-ilimitada). Para entender o conceito antes de decidir, veja o guia [o que é Business Manager](/business-manager)."
+      ]
+    },
+    {
+      "h2": "Aluguel de contas dentro de uma estrutura de contingência",
+      "paragraphs": [
+        "Contas por acesso gerenciado podem ser uma das camadas de uma operação que não quer depender de um único ativo. A página de [estrutura de contingência Meta Ads](/contingencia-meta-ads) explica como mapear ativos, organizar acessos e documentar o plano de retomada. Nenhuma dessas camadas impede análises ou restrições da Meta."
+      ]
+    }
+  ],
+  "faqs": [
+    { "question": "Existe mensalidade?", "answer": "Não cobramos mensalidade fixa pelo aluguel da estrutura. A cobrança é baseada em uma comissão inicial de 5% sobre o valor efetivamente investido em anúncios." },
+    { "question": "Existem taxas extras?", "answer": "A AD Scale não cobra taxas adicionais ocultas. Todas as condições são apresentadas antes do início. Eventuais impostos, custos bancários ou tarifas de terceiros, quando aplicáveis, devem ser informados separadamente." },
+    { "question": "O que são os US$ 240 iniciais?", "answer": "É um crédito operacional utilizado para iniciar a estrutura e abater as primeiras comissões. O valor não é perdido nem cobrado novamente como uma taxa separada." },
+    { "question": "Quando começo a pagar a comissão?", "answer": "A comissão é calculada desde o início, mas descontada do crédito de US$ 240. Novos pagamentos começam somente quando todo o crédito for utilizado." },
+    { "question": "Como o crédito é descontado?", "answer": "A cada período, calculamos a comissão sobre o valor investido em anúncios e abatemos esse valor do saldo disponível." },
+    { "question": "A comissão pode ser menor que 5%?", "answer": "Sim. Dependendo do volume de investimento, metas, histórico e condições comerciais, a taxa poderá ser reduzida e chegar a até 1%." },
+    { "question": "Todos recebem a taxa de 1%?", "answer": "Não. A taxa de 1% não é automática. Ela depende da elegibilidade da operação e deve ser formalizada em uma proposta ou contrato." },
+    { "question": "O que está incluído?", "answer": "A estrutura poderá incluir contas de agência, páginas antigas, onboarding, suporte e acesso ao sistema ou relatório de gestão, conforme o plano contratado." },
+    { "question": "As páginas antigas garantem aprovação?", "answer": "Não. A idade de uma página não garante aprovação de anúncios, desempenho ou ausência de restrições." },
+    { "question": "A conta nunca será restringida?", "answer": "Não. Nenhuma empresa independente pode garantir que uma conta nunca será revisada, restringida ou desativada pela Meta." },
+    { "question": "Como acompanho os valores?", "answer": "A operação é acompanhada por um sistema de gestão, painel, relatório ou canal definido no onboarding, mostrando investimento, comissão e saldo do crédito." },
+    { "question": "Posso solicitar mais contas?", "answer": "Sim, conforme a necessidade, análise, disponibilidade e condições comerciais." },
+    { "question": "Existe contrato?", "answer": "Sim. As condições de acesso, comissão, crédito, cancelamento, suporte e responsabilidades devem ser formalizadas." },
+    { "question": "A AD Scale é parceira oficial da Meta?", "answer": "Não. A AD Scale é uma prestadora independente e não é afiliada, patrocinada ou endossada pela Meta Platforms, Inc." }
+  ]
+}

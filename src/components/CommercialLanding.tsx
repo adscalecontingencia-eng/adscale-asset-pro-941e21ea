@@ -33,7 +33,7 @@ export interface ContentSection {
 }
 
 /** Converte `[rótulo](/rota)` em links internos; o restante fica como texto. */
-const renderInline = (text: string) =>
+export const renderInline = (text: string) =>
   text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
     const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     return m ? (

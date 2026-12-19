@@ -1,6 +1,15 @@
 import { Link } from "react-router-dom";
 import { DISCLAIMER_META } from "./homeData";
 
+// Mesmos links e âncoras do bloco "Estruturas e soluções" da home em scripts/prerender.mjs.
+const solutionLinks = [
+  { href: "/aluguel-de-contas-meta-ads", label: "Aluguel de contas Meta Ads por acesso gerenciado" },
+  { href: "/contingencia-meta-ads", label: "Estrutura de contingência Meta Ads" },
+  { href: "/bm-verificada", label: "Comprar BM Facebook verificada" },
+  { href: "/perfis-facebook", label: "Perfis Facebook para anúncios" },
+  { href: "/bm-ilimitada", label: "BM ilimitada" },
+];
+
 const TechnicalContent = () => (
   <section
     className="section-padding bg-secondary/30 border-y border-border/50"
@@ -102,6 +111,21 @@ const TechnicalContent = () => (
             . Características, limites e disponibilidade variam conforme a estrutura e o momento do
             mercado.
           </p>
+        </div>
+
+        <div>
+          <h3 className="font-display text-xl font-bold text-foreground mb-2">
+            Estruturas e soluções
+          </h3>
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {solutionLinks.map((l) => (
+              <li key={l.href}>
+                <Link to={l.href} className="text-primary hover:underline">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <p className="text-sm">{DISCLAIMER_META}</p>

@@ -1,0 +1,53 @@
+{
+  "h1": "O que é Business Manager no Facebook e Como Estruturar",
+  "sections": [
+    {
+      "h2": "O que é a Business Manager",
+      "paragraphs": [
+        "A Business Manager (BM) — também chamada de Gerenciador de Negócios e, nas telas mais recentes da Meta, de portfólio empresarial — é o ambiente empresarial que reúne em um só lugar os ativos de marketing de uma empresa: páginas, contas de anúncios, pixels, domínios e catálogos. Em vez de cada ativo ficar ligado ao perfil pessoal de alguém, a BM passa a ser a proprietária, e as pessoas recebem acesso por meio de permissões.",
+        "Na prática, ela resolve três questões de organização: separa o uso pessoal do profissional, permite que várias pessoas trabalhem nos mesmos ativos sem compartilhar senha e mantém o controle dos ativos com a empresa quando alguém entra ou sai da equipe."
+      ]
+    },
+    {
+      "h2": "Diferença entre BM, conta de anúncios, página e perfil",
+      "bullets": [
+        "Perfil: é o usuário pessoal do Facebook. É por ele que alguém entra na plataforma e recebe um papel dentro da BM. O perfil não é um ativo da empresa; ele identifica a pessoa que acessa os ativos.",
+        "Business Manager: é a estrutura empresarial que possui ou recebe acesso a páginas, contas de anúncios, pixels e domínios, e que define quem pode fazer o quê.",
+        "Conta de anúncios: é onde as campanhas são criadas e onde ficam a forma de pagamento, o limite de gasto e o histórico de veiculação. Uma BM pode ter mais de uma conta de anúncios.",
+        "Página: é a identidade pública que assina os anúncios e aparece para quem os vê. A página é vinculada à BM e usada pelas contas de anúncios."
+      ],
+      "after": [
+        "São quatro elementos distintos, com funções distintas. Boa parte das dúvidas de operação nasce de confundir um com o outro — por exemplo, tratar o perfil como se fosse a conta de anúncios. O artigo sobre a [relação entre BM, conta, pixel e página](/blog/estrutura-bm-conta-pixel-pagina-relacao) detalha cada vínculo."
+      ]
+    },
+    {
+      "h2": "Como estruturar uma Business Manager",
+      "paragraphs": [
+        "Estruturar a BM é decidir quem administra, quem opera e quais ativos ficam vinculados. Três pontos merecem atenção desde o início."
+      ],
+      "bullets": [
+        "Perfis administradores: mantenha mais de um administrador, cada um com o próprio perfil e com a autenticação em dois fatores ativada. Depender de um único perfil deixa a estrutura inteira sem acesso se esse perfil ficar indisponível. Veja as opções de [perfis Facebook para anúncios](/perfis-facebook).",
+        "Permissões de equipe: dê a cada pessoa apenas o acesso necessário à função — administrar, anunciar ou analisar — e revise os acessos quando alguém muda de função ou deixa o time. O guia de [permissões de equipe na BM](/blog/permissoes-equipe-bm-papeis-acesso-correto) explica os papéis.",
+        "Ativos vinculados: registre quais páginas, contas de anúncios, pixels e domínios pertencem à BM e quais são apenas compartilhados por parceiros. Essa diferença define quem mantém o controle de cada ativo."
+      ],
+      "after": [
+        "Documentar essa organização — quem é administrador, quais ativos existem e como estão ligados — facilita auditorias internas e a retomada do trabalho quando algum acesso precisa ser revisto."
+      ]
+    },
+    {
+      "h2": "Tipos de BM: um resumo",
+      "paragraphs": [
+        "No mercado, as Business Managers costumam ser descritas por características como tempo de existência, status de verificação e limite de gasto das contas de anúncios. São rótulos de mercado, não categorias oficiais da Meta, e nenhum deles altera as políticas que valem para os anúncios."
+      ],
+      "bullets": [
+        "BM nova: estrutura criada recentemente, sem histórico de uso.",
+        "BM antiga: estrutura com tempo de existência e histórico anterior de utilização.",
+        "BM verificada: estrutura que concluiu a verificação de negócio da Meta, requisito de alguns recursos, como parte das integrações oficiais do WhatsApp. Se esse é o seu caso, veja a página para [comprar BM Facebook verificada](/bm-verificada).",
+        "BM ilimitada: termo de mercado para a estrutura cuja conta de anúncios não tem limite de gasto diário pré-definido. Conheça a [BM ilimitada para operações de alto volume](/bm-ilimitada)."
+      ],
+      "after": [
+        "Qualquer tipo de BM continua sujeito às análises e às políticas da Meta e pode ser revisado, restringido ou desativado. O [comparativo entre os tipos de BM](/blog/tipos-de-bm-meta-nova-antiga-verificada-ilimitada) aprofunda cada um."
+      ]
+    }
+  ]
+}

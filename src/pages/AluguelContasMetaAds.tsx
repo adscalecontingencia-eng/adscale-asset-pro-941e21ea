@@ -11,25 +11,15 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
+import ContentSections from "@/components/ContentSections";
+import content from "@/data/aluguelContasMetaAds.json";
 
 const INITIAL_CREDIT_USD = 240;
 
-const faqs: FAQItem[] = [
-  { question: "Existe mensalidade?", answer: "Não cobramos mensalidade fixa pelo aluguel da estrutura. A cobrança é baseada em uma comissão inicial de 5% sobre o valor efetivamente investido em anúncios." },
-  { question: "Existem taxas extras?", answer: "A AD Scale não cobra taxas adicionais ocultas. Todas as condições são apresentadas antes do início. Eventuais impostos, custos bancários ou tarifas de terceiros, quando aplicáveis, devem ser informados separadamente." },
-  { question: "O que são os US$ 240 iniciais?", answer: "É um crédito operacional utilizado para iniciar a estrutura e abater as primeiras comissões. O valor não é perdido nem cobrado novamente como uma taxa separada." },
-  { question: "Quando começo a pagar a comissão?", answer: "A comissão é calculada desde o início, mas descontada do crédito de US$ 240. Novos pagamentos começam somente quando todo o crédito for utilizado." },
-  { question: "Como o crédito é descontado?", answer: "A cada período, calculamos a comissão sobre o valor investido em anúncios e abatemos esse valor do saldo disponível." },
-  { question: "A comissão pode ser menor que 5%?", answer: "Sim. Dependendo do volume de investimento, metas, histórico e condições comerciais, a taxa poderá ser reduzida e chegar a até 1%." },
-  { question: "Todos recebem a taxa de 1%?", answer: "Não. A taxa de 1% não é automática. Ela depende da elegibilidade da operação e deve ser formalizada em uma proposta ou contrato." },
-  { question: "O que está incluído?", answer: "A estrutura poderá incluir contas de agência, páginas antigas, onboarding, suporte e acesso ao sistema ou relatório de gestão, conforme o plano contratado." },
-  { question: "As páginas antigas garantem aprovação?", answer: "Não. A idade de uma página não garante aprovação de anúncios, desempenho ou ausência de restrições." },
-  { question: "A conta nunca será restringida?", answer: "Não. Nenhuma empresa independente pode garantir que uma conta nunca será revisada, restringida ou desativada pela Meta." },
-  { question: "Como acompanho os valores?", answer: "A operação é acompanhada por um sistema de gestão, painel, relatório ou canal definido no onboarding, mostrando investimento, comissão e saldo do crédito." },
-  { question: "Posso solicitar mais contas?", answer: "Sim, conforme a necessidade, análise, disponibilidade e condições comerciais." },
-  { question: "Existe contrato?", answer: "Sim. As condições de acesso, comissão, crédito, cancelamento, suporte e responsabilidades devem ser formalizadas." },
-  { question: "A AD Scale é parceira oficial da Meta?", answer: "Não. A AD Scale é uma prestadora independente e não é afiliada, patrocinada ou endossada pela Meta Platforms, Inc." },
-];
+// Title, description, H1, seções práticas e FAQ vêm de src/data/aluguelContasMetaAds.json —
+// a mesma fonte lida por scripts/prerender.mjs (SPA = HTML inicial).
+const faqs: FAQItem[] = content.faqs;
+const [h1Before, h1After] = content.h1.split(content.h1Highlight);
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -90,8 +80,8 @@ const AluguelContasMetaAds = () => {
   return (
     <div className="min-h-screen bg-background overflow-x-hidden w-full max-w-[100vw]">
       <SEO
-        title="Aluguel de Contas Meta Ads e BM de Agência | Sem Mensalidade"
-        description="Alugue contas de agência Meta Ads e BM sem mensalidade: comissão de 5% sobre investimento, crédito de US$ 240 e taxa reduzida até 1% por metas."
+        title={content.seo.title}
+        description={content.seo.description}
         keywords={[
           "aluguel de contas meta ads",
           "alugar contas de anúncio",
@@ -120,10 +110,10 @@ const AluguelContasMetaAds = () => {
             Contas de agência para operações que precisam escalar
           </p>
           <h1 className="font-display text-4xl md:text-6xl font-bold leading-tight mb-6">
-            Aluguel de Contas Meta Ads <span className="text-gradient">sem mensalidade</span> e com pagamento por investimento
+            {h1Before}<span className="text-gradient">{content.h1Highlight}</span>{h1After}
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
-            Tenha acesso a contas de agência, páginas antigas e estruturas gerenciadas. Você paga uma comissão inicial de 5% sobre o valor investido, sem mensalidade e sem cobranças extras da AD Scale.
+            Acesso gerenciado a contas de agência, páginas antigas e estrutura administrada pela AD Scale. Você paga uma comissão inicial de 5% sobre o valor investido em anúncios, sem mensalidade fixa, e a operação das campanhas continua com o seu time.
           </p>
 
           <div className="flex flex-wrap justify-center gap-2 mb-8 text-sm">
@@ -319,6 +309,9 @@ const AluguelContasMetaAds = () => {
           </div>
         </div>
       </section>
+
+      {/* PASSO A PASSO, RESPONSABILIDADES, ALUGAR x COMPRAR, CONTINGÊNCIA */}
+      <ContentSections sections={content.sections} className="pt-0" />
 
       {/* PREÇOS E CONDIÇÕES */}
       <section className="section-padding bg-card/30">

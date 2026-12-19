@@ -362,12 +362,18 @@ function landingExtrasHtml(slug) {
   return out.join("\n");
 }
 
+// Seções educacionais de landings com `guide` em landings.tsx (mesmo JSON que o React importa).
+const LANDING_GUIDES = {
+  "business-manager": JSON.parse(readFileSync(resolve("src/data/businessManagerGuide.json"), "utf8")),
+};
+
 /** Corpo completo de uma landing comercial, derivado dos dados do React. */
 function landingBodyHtml(slug) {
   const l = landings[slug];
   if (!l) return "";
   const out = [];
   if (l.sub) out.push(`<p>${esc(l.sub)}</p>`);
+  if (LANDING_GUIDES[slug]) out.push(sectionsHtml(LANDING_GUIDES[slug].sections));
   if (l.intro) out.push(`<p>${esc(l.intro)}</p>`);
   for (const item of l.items) {
     out.push(`<h2>${esc(item.title)}</h2>`);
@@ -402,6 +408,10 @@ function landingBodyHtml(slug) {
 // /bm-verificada: title, description, H1, seções e FAQ vêm de src/data/bmVerificada.json,
 // o mesmo arquivo que src/pages/BmVerificada.tsx renderiza.
 const bmVerificada = JSON.parse(readFileSync(resolve("src/data/bmVerificada.json"), "utf8"));
+// /contingencia-meta-ads e /aluguel-de-contas-meta-ads: mesma regra — o JSON é a fonte única
+// que src/pages/ContingenciaMetaAds.tsx e src/pages/AluguelContasMetaAds.tsx renderizam.
+const contingenciaMetaAds = JSON.parse(readFileSync(resolve("src/data/contingenciaMetaAds.json"), "utf8"));
+const aluguelContas = JSON.parse(readFileSync(resolve("src/data/aluguelContasMetaAds.json"), "utf8"));
 const mdInline = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => `<a href="${SITE_URL}${href}">${label}</a>`);
 const sectionsHtml = (sections) =>
   sections
@@ -420,7 +430,7 @@ const MANUAL_BODIES = {
 ${sectionsHtml(bmVerificada.sections)}
 <h2>Estruturas relacionadas</h2>
 <ul>
-  <li>${link("/business-manager", "Business Manager: tipos de BM")}</li>
+  <li>${link("/business-manager", "O que é Business Manager: guia e tipos de BM")}</li>
   <li>${link("/bm-ilimitada", "BM ilimitada")}</li>
   <li>${link("/perfis-facebook", "Perfis Facebook para operações de Meta Ads")}</li>
   <li>${link("/whatsapp-cloud-api", "BM para WhatsApp Cloud API")}</li>
@@ -437,25 +447,17 @@ ${sectionsHtml(bmVerificada.sections)}
 <p>A AD•SCALE é uma empresa independente e não possui vínculo oficial com a Meta.</p>`,
 
   "/contingencia-meta-ads": `
-<p>Contingência em Meta Ads é a prática de manter estrutura redundante pronta para assumir a operação quando um ativo é restrito. Em vez de depender de uma única Business Manager, a operação passa a trabalhar com camadas: perfis, BMs, páginas, domínios e contas de anúncios organizados para que um bloqueio não pare a verba.</p>
-<h2>Por que operações de alto volume precisam de contingência</h2>
-<p>Quanto maior o investimento diário, maior o custo de cada hora parada. Restrições podem ocorrer por política, por análise automática ou por comportamento da conta, e o tempo de resposta da Meta não é previsível. Contingência reduz o tempo de retomada, não a probabilidade de revisão.</p>
-<h2>Camadas de uma estrutura de contingência</h2>
-<ul>
-  <li>Perfis administradores separados por camada, com fingerprint estável.</li>
-  <li>Business Managers em camadas, cada uma com sua função na operação.</li>
-  <li>Páginas e domínios verificados coerentes com a oferta anunciada.</li>
-  <li>Pixel e Conversions API planejados para sobreviver à troca de estrutura.</li>
-  <li>Runbook definido: quem aciona o backup, quando e como medir o downtime.</li>
-</ul>
+<p>${esc(contingenciaMetaAds.subheadline)}</p>
+${sectionsHtml(contingenciaMetaAds.sections)}
 <h2>Estruturas e ativos</h2>
 <ul>
-  <li>${link("/business-manager", "Business Manager")}</li>
-  <li>${link("/bm-verificada", "BM verificada")}</li>
-  <li>${link("/perfis-facebook", "Perfis Facebook")}</li>
+  <li>${link("/perfis-facebook", "Perfis Facebook para anúncios")}</li>
+  <li>${link("/bm-verificada", "Comprar BM Facebook verificada")}</li>
+  <li>${link("/bm-ilimitada", "BM ilimitada")}</li>
+  <li>${link("/aluguel-de-contas-meta-ads", "Aluguel de contas Meta Ads por acesso gerenciado")}</li>
+  <li>${link("/business-manager", "O que é Business Manager")}</li>
   <li>${link("/paginas-facebook", "Páginas Facebook")}</li>
-  <li>${link("/aluguel-de-contas-meta-ads", "Contas de anúncios por acesso gerenciado")}</li>
-  <li>${link("/recuperacao-bm", "Recuperação de BM bloqueada")}</li>
+  <li>${link("/recuperacao-bm", "Recuperação de BM")}</li>
 </ul>
 <h2>Guias sobre contingência</h2>
 <ul>
@@ -463,8 +465,7 @@ ${sectionsHtml(bmVerificada.sections)}
   <li>${link("/blog/estrategia-3-camadas-bm-meta-ads-contingencia", "Estratégia de 3 camadas de BM")}</li>
   <li>${link("/blog/dia-do-bloqueio-runbook-emergencia-meta-ads", "Runbook do dia do bloqueio")}</li>
   <li>${link("/blog/pilar/seguranca-e-bloqueios", "Pilar: segurança e bloqueios")}</li>
-</ul>
-<p>A AD•SCALE fornece infraestrutura e ativos; a gestão das campanhas permanece com o cliente. Empresa independente, sem vínculo oficial com a Meta.</p>`,
+</ul>`,
 
   "/consultoria-meta-ads": `
 <p>Consultoria técnica para operações de Meta Ads de alto volume: leitura da estrutura atual, diagnóstico de riscos e desenho da arquitetura de contingência. A consultoria não substitui a gestão de campanhas — ela organiza a infraestrutura em que as campanhas rodam.</p>
@@ -683,9 +684,15 @@ const staticPages = [
   },
   {
     path: "/contingencia-meta-ads",
-    title: "Contingência Meta Ads | Ativos para Operações de Alto Volume",
-    description: "Estrutura completa de contingência para Meta Ads: BMs verificadas, perfis aged, páginas antigas e suporte estratégico para escalar com segurança.",
-    keywords: ["contingência meta ads", "estrutura facebook ads", "ativos contingência", "operação alto volume meta"],
+    title: contingenciaMetaAds.seo.title,
+    h1: contingenciaMetaAds.h1,
+    description: contingenciaMetaAds.seo.description,
+    keywords: ["contingência meta ads", "estrutura de contingência meta", "ativos de reserva meta ads", "contingência facebook ads"],
+    breadcrumb: [
+      { name: "Início", path: "/" },
+      { name: "Contingência Meta Ads", path: "/contingencia-meta-ads" },
+    ],
+    faqs: contingenciaMetaAds.faqs.map((f) => ({ q: f.question, a: f.answer })),
   },
   {
     path: "/consultoria-meta-ads",
@@ -713,9 +720,14 @@ const staticPages = [
   },
   {
     path: "/business-manager",
-    title: "Business Manager Facebook Ads | AD Scale",
-    description: "Compre Business Manager (BM) para Meta e Facebook Ads: BMs novas, antigas, verificadas e ilimitadas com Trust Score alto e curadoria 1 a 1.",
-    keywords: ["business manager facebook", "comprar business manager", "bm facebook ads", "bm aged", "bm ilimitada"],
+    title: "O que é Business Manager no Facebook? Como Estruturar",
+    h1: LANDING_GUIDES["business-manager"].h1,
+    description: "Entenda o que é o Business Manager (BM) no Facebook, como ele organiza perfis, páginas e contas de anúncios e como estruturar permissões na sua operação.",
+    keywords: ["o que é business manager", "business manager facebook", "como estruturar business manager", "gerenciador de negócios facebook", "tipos de bm"],
+    breadcrumb: [
+      { name: "Início", path: "/" },
+      { name: "Business Manager", path: "/business-manager" },
+    ],
   },
   {
     path: "/bm-ilimitada",
@@ -952,8 +964,14 @@ const staticPages = [
   },
   {
     path: "/aluguel-de-contas-meta-ads",
-    title: "Aluguel de Contas Meta Ads e BM de Agência | Sem Mensalidade",
-    description: "Alugue contas de agência Meta Ads e BM sem mensalidade: comissão de 5% sobre investimento, crédito de US$ 240 e taxa reduzida até 1% por metas.",
+    title: aluguelContas.seo.title,
+    h1: aluguelContas.h1,
+    description: aluguelContas.seo.description,
+    breadcrumb: [
+      { name: "Início", path: "/" },
+      { name: "Aluguel de contas Meta Ads", path: "/aluguel-de-contas-meta-ads" },
+    ],
+    faqs: aluguelContas.faqs.map((f) => ({ q: f.question, a: f.answer })),
     keywords: [
       "aluguel de contas meta ads",
       "alugar contas de anúncio",
@@ -991,6 +1009,7 @@ const staticPages = [
       </ul>
       <h2>Para quem faz sentido alugar em vez de comprar</h2>
       <p>Faz sentido para agências e gestores que rodam verba recorrente, precisam de várias contas em paralelo e preferem custo variável atrelado ao investimento. Quem prefere ser proprietário do ativo deve consultar as opções de ${link("/business-manager", "Business Manager")}, ${link("/bm-verificada", "BM verificada")} e ${link("/bm-ilimitada", "BM ilimitada")}.</p>
+      ${sectionsHtml(aluguelContas.sections)}
       <h2>Limites e responsabilidades</h2>
       <p>Nenhuma estrutura garante aprovação de anúncios, ausência de revisão ou desempenho. Páginas antigas não garantem aprovação. A AD•SCALE é uma prestadora independente, sem vínculo, patrocínio ou endosso da Meta Platforms, Inc. Todas as condições de acesso, comissão, crédito, cancelamento e suporte são formalizadas em contrato.</p>
       <h2>Conteúdo relacionado</h2>
@@ -999,16 +1018,7 @@ const staticPages = [
         <li>${link("/blog/calcular-roi-investimento-contingencia-meta-ads", "Como calcular o ROI do investimento em contingência")}</li>
         <li>${link("/blog/arquitetura-contingencia-meta-ads-operacao-alto-volume", "Arquitetura de contingência para alto volume")}</li>
         <li>${link("/blog/pilar/business-manager", "Pilar: Business Manager no Meta")}</li>
-      </ul>
-      <h2>Perguntas frequentes sobre aluguel de contas Meta Ads</h2>
-      <h3>Existe mensalidade?</h3>
-      <p>Não. A cobrança é a comissão sobre o valor efetivamente investido em anúncios.</p>
-      <h3>O que são os US$ 240 iniciais?</h3>
-      <p>É um crédito operacional para iniciar a estrutura e abater as primeiras comissões. Não é uma taxa separada.</p>
-      <h3>Todos recebem a taxa de 1%?</h3>
-      <p>Não. A taxa reduzida depende de elegibilidade e é formalizada em proposta ou contrato.</p>
-      <h3>A conta nunca será restringida?</h3>
-      <p>Não existe essa garantia. Qualquer conta pode ser revisada, restringida ou desativada pela Meta.</p>`,
+      </ul>`,
   },
   {
     path: "/perfil-facebook-antigo",
@@ -1385,6 +1395,14 @@ copyFileSync(resolve(DIST, "index.html"), resolve(DIST, "404.html"));
     </ul>
     <h2>Como uma estrutura de Meta Ads é organizada</h2>
     <p>Perfil, Business Manager, Página e Conta de Anúncios são ativos distintos com funções distintas. Combos e estruturas reúnem esses elementos quando a operação precisa de um conjunto mais completo. Veja como funciona uma estrutura de <a href="${SITE_URL}/contingencia">contingência</a> e o panorama das <a href="${SITE_URL}/solucoes-meta-ads">soluções para Meta Ads</a>.</p>
+    <h2>Estruturas e soluções</h2>
+    <ul>
+      <li><a href="${SITE_URL}/aluguel-de-contas-meta-ads">Aluguel de contas Meta Ads por acesso gerenciado</a></li>
+      <li><a href="${SITE_URL}/contingencia-meta-ads">Estrutura de contingência Meta Ads</a></li>
+      <li><a href="${SITE_URL}/bm-verificada">Comprar BM Facebook verificada</a></li>
+      <li><a href="${SITE_URL}/perfis-facebook">Perfis Facebook para anúncios</a></li>
+      <li><a href="${SITE_URL}/bm-ilimitada">BM ilimitada</a></li>
+    </ul>
     <h2>Operações de maior volume</h2>
     <p>Quando o investimento diário cresce, a estrutura passa a ser o gargalo. O <a href="${SITE_URL}/guia-facebook-ads-alto-volume">guia de Facebook Ads em alto volume</a> reúne o roteiro operacional dessa faixa, e os <a href="${SITE_URL}/blog">guias do blog</a> aprofundam cada tema por pilar.</p>
     <h2>Como funciona</h2>

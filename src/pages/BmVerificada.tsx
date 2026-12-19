@@ -75,7 +75,7 @@ const BmVerificada = () => (
       { slug: "trust-score-meta-ads-como-funciona", label: "Trust Score Meta Ads: como funciona" },
     ]}
     internalLinks={[
-      { href: "/business-manager", label: "Business Manager: tipos de BM" },
+      { href: "/business-manager", label: "O que é Business Manager: guia e tipos de BM" },
       { href: "/bm-ilimitada", label: "BM ilimitada" },
       { href: "/contingencia-meta-ads", label: "Estrutura de contingência Meta Ads" },
       { href: "/consultoria-meta-ads", label: "Consultoria Meta Ads para alto volume" },

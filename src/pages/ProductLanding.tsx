@@ -14,6 +14,7 @@ import CTASection from "@/components/CTASection";
 import FooterSection from "@/components/FooterSection";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import SEO from "@/components/SEO";
+import ContentSections from "@/components/ContentSections";
 import { blogPosts } from "@/data/blogPosts";
 import { productLandings, type ProductLandingData } from "@/data/landings";
 
@@ -86,6 +87,7 @@ const ProductLanding = ({ slug: slugProp }: Props) => {
         trustItems={data.hero.trustItems}
       />
       <TrustBar />
+      {data.guide && <ContentSections sections={data.guide.sections} />}
       <PainPointsSection />
       <ComparisonSection />
       <AssetsSection

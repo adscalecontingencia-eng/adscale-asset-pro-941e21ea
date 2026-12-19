@@ -12,6 +12,9 @@ O HTML estático **não pode** ter conteúdo escrito à mão paralelo ao do Reac
 | Índice do blog | pilares + posts | inventário completo com links |
 | Landings comerciais | `src/data/landings.tsx` | subheadline, intro, cada ativo como H2 + bullets, cross-links, FAQ, CTA |
 | `/bm-verificada` | `src/data/bmVerificada.json` | title, description, H1, seções e FAQ (visível + JSON-LD FAQPage) lidos do mesmo JSON pelo React e pelo prerender |
+| `/business-manager` | `src/data/landings.tsx` + `src/data/businessManagerGuide.json` | guia educacional: H1 e seções do JSON (campo `guide` da landing), depois tipos de BM, cross-links e FAQ da landing |
+| `/contingencia-meta-ads` | `src/data/contingenciaMetaAds.json` | title, description, H1, seções e FAQ (visível + FAQPage) lidos do mesmo JSON pelo React e pelo prerender |
+| `/aluguel-de-contas-meta-ads` | `src/data/aluguelContasMetaAds.json` | title, description, H1, seções práticas e FAQ (visível + FAQPage) do JSON; o restante do corpo é o equivalente semântico em `scripts/prerender.mjs` |
 | Páginas com layout próprio (React puro) | `MANUAL_BODIES` em `scripts/prerender.mjs` | equivalente **semântico** da página (mesmos H2 e mesma mensagem) |
 
 Regra: só use `MANUAL_BODIES` quando a página não vier de um arquivo de dados.
