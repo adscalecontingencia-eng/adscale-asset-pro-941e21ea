@@ -255,7 +255,7 @@ const bmIlimitada: ProductLandingData = {
   seo: {
     title: "BM Ilimitada Meta Ads e BM de Disparo 2027 | AD Scale",
     description:
-      "BM ilimitada para operações em escala no Meta Ads e BM de disparo. Curadoria individual, entrega assistida e suporte técnico. Consulte disponibilidade.",
+      "BM ilimitada para quem anuncia em volume no Meta Ads e BM de disparo. Escolhidas uma a uma, com entrega acompanhada passo a passo. Fale com a gente.",
     keywords: [
       "bm ilimitada",
       "bm sem limite",
@@ -345,17 +345,17 @@ const bmIlimitada: ProductLandingData = {
       {
         question: "Uma BM ilimitada pode ter o limite reduzido ou entrar em revisão pela Meta?",
         answer:
-          "Sim. O limite de gasto das contas de anúncios é definido e revisado pela Meta e pode mudar. A BM também continua sujeita às políticas e análises da plataforma, como qualquer outra estrutura.",
+          "Pode. Quem define o limite de gasto das contas é a Meta, e ela pode mudar esse limite. A BM também segue as regras e análises da plataforma, como qualquer outra.",
       },
       {
-        question: "Preciso de perfil verificado e página estruturada para operar uma BM ilimitada?",
+        question: "Preciso de perfil verificado e página pronta para usar uma BM ilimitada?",
         answer:
-          "Você precisa de ao menos um perfil administrador para acessar a BM e de uma página para veicular anúncios. Perfil verificado e página com histórico não são exigências universais: são escolhas de organização que dependem da operação. Na consulta, a equipe indica o que faz sentido para o seu cenário.",
+          "Você precisa de pelo menos um perfil administrador para entrar na BM e de uma página para rodar anúncios. Perfil verificado e página com histórico não são obrigatórios: dependem de como você quer se organizar. Na conversa, a gente indica o que faz sentido para o seu caso.",
       },
       {
-        question: "Qual a diferença prática entre BM ilimitada para anúncios e BM de disparo?",
+        question: "Qual a diferença entre BM ilimitada para anúncios e BM de disparo?",
         answer:
-          "BM ilimitada se refere ao limite de gasto das contas de anúncios no Meta Ads. BM de disparo é o termo de mercado para a BM usada com a API oficial do WhatsApp, em que as faixas se referem ao volume de mensagens. São usos diferentes, por isso informe o objetivo na consulta.",
+          "BM ilimitada tem a ver com o limite de gasto das contas de anúncios no Meta Ads. BM de disparo é como o mercado chama a BM usada com a API oficial do WhatsApp, onde as faixas são de volume de mensagens. São usos diferentes, então conte para a gente qual é o seu objetivo.",
       },
     ],
   },
@@ -394,8 +394,8 @@ const bmIlimitada: ProductLandingData = {
         ],
       },
       {
-        h2: "Verificação, páginas e ativos reserva",
-        text: "Verificação de negócio, páginas vinculadas e ativos reserva completam a estrutura em volta da BM ilimitada. Cada um tem uma função diferente e todos seguem as políticas da Meta.",
+        h2: "Verificação, páginas e reservas",
+        text: "Verificação de negócio, páginas e ativos de reserva completam o que fica em volta da BM ilimitada. Cada um tem sua função, e todos seguem as regras da Meta.",
         links: [
           { href: "/bm-verificada", label: "BM verificada para Meta Ads" },
           { href: "/paginas-facebook", label: "páginas Facebook por nicho" },
@@ -414,7 +414,7 @@ const perfisFacebook: ProductLandingData = {
   seo: {
     title: "Comprar Perfil Facebook para Meta Ads 2027 | AD Scale",
     description:
-      "Perfis Facebook com histórico e verificação para administrar BMs e contas de Meta Ads. Entrega com orientação técnica 1 a 1. Consulte disponibilidade.",
+      "Comprar perfil Facebook para Meta Ads: perfis para cuidar das suas BMs e contas de anúncios, com ajuda na hora de configurar. Veja o que está disponível.",
     keywords: [
       "comprar perfil facebook",
       "comprar perfil facebook para anúncios",
@@ -518,19 +518,19 @@ const perfisFacebook: ProductLandingData = {
           "Não no Facebook — perfil é sempre pessoal. Quem é PJ é a Página, a BM e a verificação documental. Para verticais sensíveis, combinamos perfil antigos + verificação documental da BM.",
       },
       {
-        question: "Quantos perfis administradores uma Business Manager precisa ter em 2027?",
+        question: "Quantos administradores uma Business Manager precisa ter em 2027?",
         answer:
-          "Não existe um número obrigatório para todas as operações. A boa prática é ter mais de um administrador, para que a BM não fique inacessível se um perfil for desativado ou entrar em verificação, e dar aos demais usuários apenas as permissões que a função exige.",
+          "Não existe um número obrigatório. O recomendado é ter mais de um, para você não perder o acesso à BM se um perfil for desativado ou cair em verificação. O resto da equipe recebe só o acesso de que precisa.",
       },
       {
-        question: "Posso acessar o perfil comprado do mesmo computador da minha conta pessoal?",
+        question: "Posso usar o perfil comprado no mesmo computador da minha conta pessoal?",
         answer:
-          "O Facebook permite alternar entre perfis no mesmo dispositivo. O ponto de atenção é a organização: mantenha senha, e-mail de recuperação e autenticação em dois fatores separados para cada perfil e defina quem da equipe usa cada acesso. As orientações de uso são passadas na entrega.",
+          "O Facebook deixa alternar entre perfis no mesmo aparelho. O cuidado é com a organização: cada perfil com sua senha, seu e-mail de recuperação e sua autenticação em dois fatores, e combinado claro de quem usa qual. Na entrega, a gente explica como usar.",
       },
       {
-        question: "Qual a diferença entre comprar perfil Facebook e contratar acesso gerenciado?",
+        question: "Qual a diferença entre comprar um perfil Facebook e contratar acesso gerenciado?",
         answer:
-          "Ao comprar o perfil, o acesso é repassado a você, que passa a administrá-lo. No acesso gerenciado, você utiliza contas de anúncios de uma estrutura mantida por terceiros, sem assumir os ativos. São modelos diferentes, e a escolha depende de quanto controle a operação quer ter sobre a estrutura.",
+          "Comprando o perfil, o acesso passa para você e é você quem cuida dele. No acesso gerenciado, você usa contas de anúncios de uma estrutura que outra empresa mantém, sem ficar com os ativos. A escolha depende de quanto controle você quer ter.",
       },
     ],
   },
@@ -762,7 +762,7 @@ const paginasFacebook: ProductLandingData = {
   seo: {
     title: "Comprar Página Facebook para Meta Ads 2027 | AD Scale",
     description:
-      "Páginas Facebook estruturadas por nicho com histórico e engajamento orgânico para campanhas de Meta Ads. Curadoria manual e suporte. Consulte agora.",
+      "Comprar página Facebook para Meta Ads: páginas por nicho, com histórico e público orgânico, escolhidas uma a uma. Fale com a gente pelo WhatsApp.",
     keywords: [
       "comprar fan page",
       "fan page antiga",
@@ -865,19 +865,19 @@ const paginasFacebook: ProductLandingData = {
           "Auditoria manual: padrão de comentários, datas de criação dos seguidores, geolocalização. Página com 100k seguidores fake vale menos que página com 5k orgânicos.",
       },
       {
-        question: "Quantas páginas reservas uma operação de Meta Ads deve manter em 2027?",
+        question: "Quantas páginas reserva uma operação de Meta Ads deve ter em 2027?",
         answer:
-          "Não existe um número fixo. Depende da quantidade de ofertas, do volume de campanhas e de quanto tempo a operação pode ficar parada. O princípio é não concentrar todas as campanhas em uma única página e manter ao menos uma reserva já vinculada à Business Manager.",
+          "Não existe número certo. Depende de quantas ofertas você tem, de quantas campanhas roda e de quanto tempo pode ficar parado. A ideia é não deixar todas as campanhas em uma página só e ter pelo menos uma reserva já ligada à Business Manager.",
       },
       {
-        question: "Como transferir uma página Facebook para a minha Business Manager com segurança?",
+        question: "Como passar uma página Facebook para a minha Business Manager com segurança?",
         answer:
-          "A transferência é feita pelas configurações do negócio: a BM solicita o acesso ou a propriedade da página e um administrador da página aprova. Faça o processo com um perfil administrador com autenticação em dois fatores ativa e confirme, ao final, quem ficou com o controle total. A equipe orienta esse passo na entrega.",
+          "Isso é feito nas configurações do negócio: a BM pede o acesso ou a propriedade da página, e um administrador da página aprova. Use um perfil administrador com autenticação em dois fatores ativa e, no final, confira quem ficou com o controle total. A gente ajuda você nesse passo na entrega.",
       },
       {
-        question: "A qualidade da página interfere na entrega e no custo dos anúncios?",
+        question: "A qualidade da página afeta a entrega e o custo dos anúncios?",
         answer:
-          "Pode interferir. O feedback do público sobre a página e sobre os anúncios é um dos sinais avaliados pela Meta, e avaliações negativas recorrentes podem afetar a entrega. Não existe um número universal para esse efeito: acompanhe o status na área de Qualidade da Conta.",
+          "Pode afetar. A opinião do público sobre a página e sobre os anúncios é um dos sinais que a Meta observa, e avaliações negativas repetidas podem atrapalhar a entrega. Não existe um número que valha para todo mundo: acompanhe o status na área de Qualidade da Conta.",
       },
     ],
   },
@@ -904,7 +904,7 @@ const paginasFacebook: ProductLandingData = {
       },
       {
         h2: "Páginas principais e páginas reserva",
-        text: "Separar páginas principais de páginas reserva faz parte do planejamento da operação, junto das Business Managers que recebem cada página. Todas continuam sujeitas às políticas da Meta.",
+        text: "Separar páginas principais de páginas reserva faz parte do planejamento, junto com as BMs que recebem cada página. Todas seguem as regras da Meta.",
         links: [
           { href: "/contingencia-meta-ads", label: "contingência para Meta Ads" },
           { href: "/bm-ilimitada", label: "BM ilimitada para operações em escala" },

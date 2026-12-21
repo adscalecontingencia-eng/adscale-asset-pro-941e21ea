@@ -1,66 +1,66 @@
 {
-  "updatedLabel": "Guia e estrutura atualizados — dezembro de 2026 / 2027",
+  "updatedLabel": "Atualizado em dezembro de 2026",
   "dateModified": "2026-12-21",
   "sections": [
     {
-      "h2": "Como páginas verificadas e estruturadas ajudam na organização de campanhas em 2027?",
+      "h2": "Como páginas verificadas e bem organizadas ajudam nas suas campanhas em 2027?",
       "paragraphs": [
-        "Resposta direta: a página é a identidade pública do anúncio. É o nome e a foto dela que aparecem no feed e nos Reels, e é nela que ficam os comentários e o feedback do público. Uma página coerente com o nicho e bem organizada facilita a gestão das campanhas; ela não isenta a operação das políticas da Meta."
+        "Resposta direta: a página é a cara do seu anúncio. É o nome e a foto dela que aparecem no feed e nos Reels, e é nela que ficam os comentários do público. Uma página que combina com o nicho e está bem cuidada facilita o dia a dia das campanhas. Ela não livra ninguém das regras da Meta."
       ],
       "bullets": [
-        "Identidade pública: nome, foto e categoria da página acompanham cada anúncio. Coerência entre página, oferta e site evita confusão para quem vê o anúncio.",
-        "Coerência de nicho: uma página por marca ou linha de produto mantém o histórico de conteúdo e o público alinhados com a oferta.",
-        "Comentários e feedback: a página concentra comentários, mensagens e o feedback do público. Acompanhar e responder faz parte da rotina da operação.",
-        "Principais e reservas: separar páginas principais de páginas reserva faz parte da [estrutura de contingência Meta Ads](/contingencia-meta-ads), para que uma restrição em uma página não pare todas as campanhas."
+        "A cara do anúncio: nome, foto e categoria da página aparecem em cada anúncio. Quando página, oferta e site combinam, quem vê o anúncio não fica confuso.",
+        "Um assunto por página: uma página por marca ou linha de produto mantém o conteúdo e o público alinhados com a oferta.",
+        "Comentários e avaliações: é na página que chegam comentários, mensagens e a opinião do público. Acompanhar e responder faz parte da rotina.",
+        "Principais e reservas: separar páginas principais de páginas reserva faz parte da [estrutura de contingência Meta Ads](/contingencia-meta-ads), para uma restrição em uma página não parar todas as campanhas."
       ],
       "after": [
-        "Páginas verificadas ou com histórico continuam sujeitas a análise, restrição e remoção pela Meta, como qualquer outra."
+        "Páginas verificadas ou com histórico também podem ser analisadas, restringidas ou removidas pela Meta, como qualquer outra."
       ]
     },
     {
       "h2": "Qual tipo de página Facebook escolher para a sua operação?",
       "paragraphs": [
-        "A escolha depende do estágio da marca e do tema da oferta. Disponibilidade e características são confirmadas na consulta."
+        "Depende do momento da sua marca e do tema da sua oferta. O que está disponível, a gente confirma com você na conversa."
       ],
       "table": {
         "headers": [
           "Tipo de página",
-          "Características",
-          "Uso recomendado",
-          "Ponto de atenção"
+          "Como ela é",
+          "Quando usar",
+          "Fique de olho"
         ],
         "rows": [
           [
             "Página recém-criada",
-            "Sem histórico de publicações nem de público",
-            "Marca nova ou projeto que vai construir presença do zero",
-            "Exige tempo para formar conteúdo e público próprios"
+            "Sem publicações antigas e sem público",
+            "Marca nova ou projeto que vai começar do zero",
+            "Leva tempo para juntar conteúdo e público"
           ],
           [
             "Página com histórico e nicho",
-            "Publicações anteriores e público orgânico de um tema definido",
-            "Ofertas alinhadas ao tema da página",
-            "Alterações de nome passam por análise da Meta e precisam ser coerentes com o tema"
+            "Já tem publicações e público orgânico de um tema definido",
+            "Ofertas que combinam com o tema da página",
+            "Trocar o nome passa por análise da Meta e precisa fazer sentido com o tema"
           ],
           [
             "Página verificada",
-            "Selo de verificação concedido pela Meta",
+            "Tem o selo de verificação dado pela Meta",
             "Marcas que precisam de identificação oficial",
-            "Disponibilidade limitada; o selo não altera as políticas de anúncios"
+            "Poucas disponíveis; o selo não muda as regras de anúncios"
           ]
         ]
       }
     },
     {
-      "h2": "Como conectar páginas, perfis e Business Manager sem misturar ativos",
+      "h2": "Como ligar páginas, perfis e Business Manager sem misturar tudo",
       "paragraphs": [
-        "Cada ativo tem uma função: a página representa a marca, o perfil dá acesso e a Business Manager organiza tudo. Misturar ativos de clientes ou projetos diferentes na mesma estrutura dificulta o controle."
+        "Cada um tem seu papel: a página representa a marca, o perfil dá o acesso e a Business Manager organiza tudo. Quando clientes ou projetos diferentes ficam misturados na mesma BM, fica difícil controlar."
       ],
       "bullets": [
-        "Vincule a página a uma única Business Manager proprietária, como uma [BM verificada](/bm-verificada), e conceda acesso de parceiro quando outra estrutura precisar usá-la.",
-        "Dê acesso à página pela BM, e não diretamente, usando [perfis Facebook](/perfis-facebook) com papéis definidos.",
-        "Em operações de maior volume, distribua páginas e contas de anúncios entre estruturas, incluindo a [BM ilimitada](/bm-ilimitada).",
-        "Mantenha páginas reserva já vinculadas, seguindo a [estrutura de contingência Meta Ads](/contingencia-meta-ads)."
+        "Deixe a página em uma única Business Manager dona dela, como uma [BM verificada](/bm-verificada). Se outra BM precisar usar, dê acesso de parceiro.",
+        "Dê acesso à página pela BM, e não direto nela, usando [perfis Facebook](/perfis-facebook) com funções definidas.",
+        "Se você anuncia em volume, distribua páginas e contas de anúncios entre mais de uma BM, incluindo a [BM ilimitada](/bm-ilimitada).",
+        "Deixe páginas reserva já ligadas à BM, seguindo a [estrutura de contingência Meta Ads](/contingencia-meta-ads)."
       ]
     }
   ]

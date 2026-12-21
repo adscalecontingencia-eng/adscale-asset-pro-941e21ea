@@ -40,7 +40,7 @@ for (const path of ["/perfis-facebook", "/perfil-facebook-antigo", "/perfil-aged
 }
 
 // 1. Intenção por página: title/H1 não podem invadir a intenção alheia
-const perfisTitle = /title: "([^"]*Perfil Facebook[^"]*)",\s*\n\s*description:\s*\n\s*"Perfis Facebook com histórico e verificação/.exec(landings)?.[1] ?? "";
+const perfisTitle = /title: "([^"]*Perfil Facebook[^"]*)",\s*\n\s*description:\s*\n\s*"Comprar perfil Facebook para Meta Ads: perfis para cuidar/.exec(landings)?.[1] ?? "";
 if (/antig|aged/i.test(perfisTitle)) {
   errors.push(`/perfis-facebook não deve mirar "antigo"/"aged" no title: "${perfisTitle}"`);
 }

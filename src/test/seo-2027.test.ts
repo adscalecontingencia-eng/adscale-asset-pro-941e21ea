@@ -12,17 +12,17 @@ const EXPECTED: Record<string, { title: string; description: string }> = {
   "perfis-facebook": {
     title: "Comprar Perfil Facebook para Meta Ads 2027 | AD Scale",
     description:
-      "Perfis Facebook com histórico e verificação para administrar BMs e contas de Meta Ads. Entrega com orientação técnica 1 a 1. Consulte disponibilidade.",
+      "Comprar perfil Facebook para Meta Ads: perfis para cuidar das suas BMs e contas de anúncios, com ajuda na hora de configurar. Veja o que está disponível.",
   },
   "bm-ilimitada": {
     title: "BM Ilimitada Meta Ads e BM de Disparo 2027 | AD Scale",
     description:
-      "BM ilimitada para operações em escala no Meta Ads e BM de disparo. Curadoria individual, entrega assistida e suporte técnico. Consulte disponibilidade.",
+      "BM ilimitada para quem anuncia em volume no Meta Ads e BM de disparo. Escolhidas uma a uma, com entrega acompanhada passo a passo. Fale com a gente.",
   },
   "paginas-facebook": {
     title: "Comprar Página Facebook para Meta Ads 2027 | AD Scale",
     description:
-      "Páginas Facebook estruturadas por nicho com histórico e engajamento orgânico para campanhas de Meta Ads. Curadoria manual e suporte. Consulte agora.",
+      "Comprar página Facebook para Meta Ads: páginas por nicho, com histórico e público orgânico, escolhidas uma a uma. Fale com a gente pelo WhatsApp.",
   },
 };
 
@@ -39,7 +39,7 @@ const REQUIRED_LINKS: Record<string, string[]> = {
   "paginas-facebook": ["/bm-verificada", "/perfis-facebook", "/bm-ilimitada", "/contingencia-meta-ads"],
 };
 
-const UPDATED_LABEL = "Guia e estrutura atualizados — dezembro de 2026 / 2027";
+const UPDATED_LABEL = "Atualizado em dezembro de 2026";
 const DATE_MODIFIED = "2026-12-21";
 
 const FORBIDDEN = [
@@ -66,7 +66,7 @@ describe("SEO 2027 — /bm-verificada", () => {
   it("usa o título e a descrição exatos", () => {
     expect(bmVerificada.seo.title).toBe("Comprar BM Facebook Verificada 2027 | Meta Ads | AD Scale");
     expect(bmVerificada.seo.description).toBe(
-      "Comprar BM Facebook verificada para Meta Ads e WhatsApp Cloud API. Curadoria manual, handover 1 a 1 e suporte consultivo. Consulte disponibilidade.",
+      "Comprar BM Facebook verificada para Meta Ads e WhatsApp Cloud API. A gente explica tudo e acompanha a entrega pelo WhatsApp. Veja o que está disponível.",
     );
   });
 
@@ -77,14 +77,14 @@ describe("SEO 2027 — /bm-verificada", () => {
 
   it("abre com a resposta direta e a tabela comparativa de 4 colunas e 5 linhas", () => {
     const first = bmVerificada.sections[0];
-    expect(first.h2).toBe("Qual a diferença prática entre BM verificada e BM comum para anunciar em 2027?");
-    expect(first.table?.headers).toEqual(["Critério", "BM Comum (nova)", "BM Verificada", "BM Ilimitada"]);
+    expect(first.h2).toBe("BM verificada ou BM comum: qual a diferença na hora de anunciar em 2027?");
+    expect(first.table?.headers).toEqual(["O que comparar", "BM comum (nova)", "BM verificada", "BM ilimitada"]);
     expect(first.table?.rows.map((r) => r[0])).toEqual([
       "Verificação de negócio",
-      "Uso em WhatsApp Cloud API",
-      "Organização para agências/times",
-      "Sujeita às políticas da Meta",
-      "Indicação principal",
+      "Uso com WhatsApp Cloud API",
+      "Para agências e equipes",
+      "Segue as regras da Meta?",
+      "Para quem faz sentido",
     ]);
   });
 

@@ -745,7 +745,7 @@ const staticPages = [
   {
     path: "/bm-ilimitada",
     title: "BM Ilimitada Meta Ads e BM de Disparo 2027 | AD Scale",
-    description: "BM ilimitada para operações em escala no Meta Ads e BM de disparo. Curadoria individual, entrega assistida e suporte técnico. Consulte disponibilidade.",
+    description: "BM ilimitada para quem anuncia em volume no Meta Ads e BM de disparo. Escolhidas uma a uma, com entrega acompanhada passo a passo. Fale com a gente.",
     dateModified: LANDING_GUIDES["bm-ilimitada"].dateModified,
     keywords: ["bm ilimitada", "bm sem limite", "bm desbloqueada", "bm com limite alto", "bm 250 dólares"],
   },
@@ -753,7 +753,7 @@ const staticPages = [
     path: "/perfis-facebook",
     title: "Comprar Perfil Facebook para Meta Ads 2027 | AD Scale",
     h1: "Comprar Perfil Facebook para Anúncios",
-    description: "Perfis Facebook com histórico e verificação para administrar BMs e contas de Meta Ads. Entrega com orientação técnica 1 a 1. Consulte disponibilidade.",
+    description: "Comprar perfil Facebook para Meta Ads: perfis para cuidar das suas BMs e contas de anúncios, com ajuda na hora de configurar. Veja o que está disponível.",
     dateModified: LANDING_GUIDES["perfis-facebook"].dateModified,
     keywords: ["comprar perfil facebook", "comprar perfil facebook para anúncios", "perfil facebook para anúncios", "perfis facebook", "perfil facebook meta ads", "perfil administrador"],
   },
@@ -766,7 +766,7 @@ const staticPages = [
   {
     path: "/paginas-facebook",
     title: "Comprar Página Facebook para Meta Ads 2027 | AD Scale",
-    description: "Páginas Facebook estruturadas por nicho com histórico e engajamento orgânico para campanhas de Meta Ads. Curadoria manual e suporte. Consulte agora.",
+    description: "Comprar página Facebook para Meta Ads: páginas por nicho, com histórico e público orgânico, escolhidas uma a uma. Fale com a gente pelo WhatsApp.",
     dateModified: LANDING_GUIDES["paginas-facebook"].dateModified,
     keywords: ["comprar fan page", "fan page antiga", "página facebook ads", "página com seguidores", "fan page verificada"],
   },

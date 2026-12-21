@@ -1,71 +1,71 @@
 {
-  "updatedLabel": "Guia e estrutura atualizados — dezembro de 2026 / 2027",
+  "updatedLabel": "Atualizado em dezembro de 2026",
   "dateModified": "2026-12-21",
   "sections": [
     {
-      "h2": "O que avaliar antes de contratar uma BM ilimitada para Meta Ads em 2027?",
+      "h2": "O que olhar antes de contratar uma BM ilimitada para Meta Ads em 2027?",
       "paragraphs": [
-        "Resposta direta: avalie cinco pontos antes de contratar: a verificação de negócio, o limite de gasto diário efetivo das contas vinculadas, o perfil administrador, a organização de domínio, Pixel e CAPI e o que acontece se a Meta revisar a estrutura.",
-        "BM ilimitada é um termo de mercado para a estrutura cujas contas de anúncios não têm limite de gasto diário pré-definido. Quem define e revisa esse limite é a Meta, por isso o que vale é o que aparece no painel no momento da entrega."
+        "Resposta direta: olhe cinco coisas. Se o negócio está verificado, qual é o limite de gasto que aparece em cada conta, quem vai ser o administrador, como ficam domínio, Pixel e CAPI, e o que acontece se a Meta revisar a BM.",
+        "BM ilimitada é como o mercado chama a BM com contas de anúncios sem limite de gasto diário pré-definido. Quem define e revê esse limite é a Meta. Por isso, o que vale é o que aparece no painel no dia da entrega."
       ],
       "bullets": [
-        "Status da verificação de negócio: confira nas configurações da BM se a verificação está concluída. Verificação e limite de gasto são características diferentes; entenda a [BM verificada](/bm-verificada).",
-        "Limite de gasto diário efetivo: peça a confirmação do limite exibido em cada conta de anúncios vinculada, e não apenas a descrição da BM.",
-        "Qualidade do perfil administrador: a BM é acessada por perfis. Defina quais [perfis Facebook](/perfis-facebook) serão administradores, com autenticação em dois fatores e mais de um acesso.",
-        "Domínio, Pixel e CAPI: verifique a quem pertencem o domínio e o Pixel e como a Conversions API será configurada na nova estrutura.",
-        "Políticas de revisão da Meta: o limite pode ser alterado e a BM pode entrar em revisão. Pergunte, antes de contratar, quais são as condições de suporte e de reposição."
+        "Verificação de negócio: veja nas configurações da BM se ela está concluída. Verificação e limite de gasto são coisas diferentes; entenda a [BM verificada](/bm-verificada).",
+        "Limite de gasto na prática: peça para ver o limite que aparece em cada conta de anúncios, e não só a descrição da BM.",
+        "Quem administra: a BM é acessada por perfis. Escolha quais [perfis Facebook](/perfis-facebook) vão ser administradores, com autenticação em dois fatores e mais de um acesso.",
+        "Domínio, Pixel e CAPI: confirme de quem são o domínio e o Pixel e como a API de Conversões vai ser configurada na BM nova.",
+        "Revisões da Meta: o limite pode mudar e a BM pode entrar em revisão. Pergunte antes de fechar como funcionam o suporte e a reposição."
       ],
       "after": [
-        "Limites, prazos e condições variam conforme a disponibilidade e são informados na consulta."
+        "Limites, prazos e condições mudam conforme o que está disponível. A gente passa tudo na conversa."
       ]
     },
     {
-      "h2": "BM ilimitada vs BM verificada vs Acesso gerenciado: qual escolher?",
+      "h2": "BM ilimitada, BM verificada ou acesso gerenciado: qual escolher?",
       "paragraphs": [
-        "As três opções resolvem necessidades diferentes e podem ser combinadas na mesma operação."
+        "Cada uma resolve uma necessidade diferente, e dá para usar mais de uma ao mesmo tempo."
       ],
       "table": {
         "headers": [
-          "Estrutura",
-          "Foco principal",
-          "Perfil de operação indicado",
-          "O que confirmar antes da contratação"
+          "Opção",
+          "Para que serve",
+          "Para quem faz sentido",
+          "O que confirmar antes de fechar"
         ],
         "rows": [
           [
-            "BM Verificada",
-            "Identificação empresarial concluída junto à Meta",
-            "Operações que usam integrações oficiais ou precisam do status de negócio verificado",
-            "Status da verificação e ativos que acompanham a estrutura"
+            "BM verificada",
+            "Empresa já identificada pela Meta",
+            "Quem usa integrações oficiais ou precisa do negócio verificado",
+            "Se a verificação está ativa e o que vem junto com a BM"
           ],
           [
-            "BM Ilimitada",
+            "BM ilimitada",
             "Contas de anúncios sem limite de gasto diário pré-definido",
-            "Operações em escala, com investimento recorrente e time próprio de gestão",
-            "Limite exibido em cada conta, status da verificação e condições de suporte"
+            "Quem anuncia em volume, investe com frequência e tem equipe própria",
+            "O limite que aparece em cada conta, a verificação e como funciona o suporte"
           ],
           [
-            "Aluguel / Acesso gerenciado",
-            "Uso de contas de anúncios mantidas por terceiros",
-            "Quem prefere custo variável e não quer assumir os ativos",
+            "Aluguel / acesso gerenciado",
+            "Usar contas de anúncios mantidas por outra empresa",
+            "Quem prefere pagar conforme o uso e não quer ficar com os ativos",
             "Regras de uso, comissão sobre o investimento e forma de pagamento"
           ]
         ]
       },
       "after": [
-        "Para o terceiro modelo, veja o [aluguel de contas Meta Ads](/aluguel-de-contas-meta-ads)."
+        "Quer entender a terceira opção? Veja o [aluguel de contas Meta Ads](/aluguel-de-contas-meta-ads)."
       ]
     },
     {
-      "h2": "Como combinar a BM ilimitada com o restante da operação",
+      "h2": "Como encaixar a BM ilimitada no resto da sua operação",
       "paragraphs": [
-        "A BM é uma parte da estrutura. A organização depende de como ela se conecta aos outros ativos."
+        "A BM é só uma parte. O que deixa tudo organizado é como ela se liga aos outros ativos."
       ],
       "bullets": [
-        "Verificação: quando a operação também precisa do status de negócio verificado, a [BM Facebook verificada](/bm-verificada) entra na mesma estrutura ou como reserva.",
-        "Administradores: [perfis Facebook para operações de Meta Ads](/perfis-facebook), com papéis separados entre quem administra e quem opera.",
-        "Identidade pública: [páginas Facebook](/paginas-facebook) coerentes com o nicho de cada oferta, vinculadas à BM.",
-        "Reservas: uma [estrutura de contingência Meta Ads](/contingencia-meta-ads) define quais ativos assumem se a BM principal entrar em revisão."
+        "Verificação: se você também precisa do negócio verificado, a [BM Facebook verificada](/bm-verificada) entra junto ou fica como reserva.",
+        "Administradores: [perfis Facebook para operações de Meta Ads](/perfis-facebook), separando quem administra de quem só opera.",
+        "A cara do anúncio: [páginas Facebook](/paginas-facebook) que combinam com o nicho de cada oferta, ligadas à BM.",
+        "Reservas: uma [estrutura de contingência Meta Ads](/contingencia-meta-ads) deixa combinado quais ativos entram se a BM principal cair em revisão."
       ]
     }
   ]
