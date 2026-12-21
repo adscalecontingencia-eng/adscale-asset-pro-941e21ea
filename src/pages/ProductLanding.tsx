@@ -64,6 +64,17 @@ const ProductLanding = ({ slug: slugProp }: Props) => {
           },
         ],
       },
+      ...(data.seo.dateModified
+        ? [
+            {
+              "@type": "WebPage",
+              url: `https://www.adscalecontingencia.com${data.seo.canonical}`,
+              name: data.seo.title,
+              description: data.seo.description,
+              dateModified: data.seo.dateModified,
+            },
+          ]
+        : []),
     ],
   };
 
@@ -87,7 +98,7 @@ const ProductLanding = ({ slug: slugProp }: Props) => {
         trustItems={data.hero.trustItems}
       />
       <TrustBar />
-      {data.guide && <ContentSections sections={data.guide.sections} />}
+      {data.guide && <ContentSections sections={data.guide.sections} updatedLabel={data.guide.updatedLabel} />}
       <PainPointsSection />
       <ComparisonSection />
       <AssetsSection

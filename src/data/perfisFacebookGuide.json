@@ -1,0 +1,79 @@
+{
+  "updatedLabel": "Guia e estrutura atualizados — dezembro de 2026 / 2027",
+  "dateModified": "2026-12-21",
+  "sections": [
+    {
+      "h2": "Quando faz sentido usar perfil verificado ou com histórico em vez de estrutura própria em 2027?",
+      "paragraphs": [
+        "Resposta direta: faz sentido quando a operação não pode depender de um único perfil pessoal para administrar Business Managers, páginas e contas de anúncios. Gestores e agências usam perfis adicionais para separar papéis e manter mais de um acesso administrativo ativo.",
+        "Se você anuncia para um único negócio, com o seu próprio perfil e sem equipe, a estrutura própria costuma ser suficiente. A necessidade aparece quando há vários clientes, vários usuários ou um investimento que não pode parar por causa de uma revisão de identidade."
+      ],
+      "bullets": [
+        "Separação de papéis: o perfil administrador controla permissões e ativos da BM; o perfil operador cria e edita campanhas com acesso limitado. Concentrar as duas funções em um só perfil concentra também o risco.",
+        "Redundância de acesso: manter mais de um administrador na Business Manager evita que a estrutura fique inacessível se um perfil for desativado ou entrar em verificação.",
+        "Continuidade operacional: quando o perfil pessoal entra em revisão, outro administrador já configurado mantém o acesso à BM enquanto a análise acontece.",
+        "Limite realista: perfis com histórico ou verificação continuam sujeitos às políticas e às análises da Meta. Eles organizam o acesso; não impedem revisões."
+      ],
+      "after": [
+        "A escolha depende da função que o perfil vai exercer, como mostra o comparativo abaixo."
+      ]
+    },
+    {
+      "h2": "Comparativo de perfis Facebook para operações de Meta Ads",
+      "paragraphs": [
+        "Cada tipo de perfil cumpre uma função diferente dentro da estrutura. Disponibilidade e características são confirmadas na consulta."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de perfil",
+          "Função na operação",
+          "Quando usar",
+          "Cuidados essenciais"
+        ],
+        "rows": [
+          [
+            "Perfil pessoal próprio",
+            "Administrador principal do negócio",
+            "Operação própria, com um negócio e poucos usuários",
+            "Ativar a autenticação em dois fatores e não ser o único administrador da BM"
+          ],
+          [
+            "Perfil Facebook com histórico",
+            "Administrador ou operador adicional na Business Manager",
+            "Agências e times que precisam separar acessos por cliente ou função",
+            "Manter dados de acesso e de recuperação atualizados e uso coerente com a função"
+          ],
+          [
+            "Perfil verificado",
+            "Administrador com confirmação de identidade concluída junto à Meta",
+            "Quando a operação prefere um administrador que já passou pela confirmação de identidade",
+            "Conferir o status na entrega; a verificação não dispensa as políticas da Meta"
+          ],
+          [
+            "Perfil reserva de contingência",
+            "Administrador secundário, já adicionado à BM",
+            "Operações que não podem perder o acesso administrativo",
+            "Adicionar antes de precisar e revisar as permissões periodicamente"
+          ]
+        ]
+      },
+      "after": [
+        "Para perfis com histórico anterior de uso, veja a página de [perfil Facebook antigo](/perfil-facebook-antigo)."
+      ]
+    },
+    {
+      "h2": "Como integrar o perfil à estrutura completa de Meta Ads",
+      "paragraphs": [
+        "O perfil é o ponto de entrada da estrutura: é ele que recebe permissões e acessa os demais ativos. A sequência mais comum é perfil → Business Manager → página → conta de anúncios."
+      ],
+      "bullets": [
+        "Business Manager: o perfil é adicionado como administrador ou funcionário de uma [BM verificada](/bm-verificada) ou, em operações de maior volume, de uma [BM ilimitada](/bm-ilimitada).",
+        "Páginas: as [páginas Facebook](/paginas-facebook) ficam vinculadas à BM, e o perfil recebe acesso a elas pela própria estrutura empresarial.",
+        "Reservas: perfis secundários entram no desenho da [estrutura de contingência Meta Ads](/contingencia-meta-ads), para que o acesso não dependa de um único usuário."
+      ],
+      "after": [
+        "A AD Scale fornece os perfis e orienta a entrega; a gestão das campanhas permanece com o seu time."
+      ]
+    }
+  ]
+}

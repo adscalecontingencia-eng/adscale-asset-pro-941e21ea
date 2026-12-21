@@ -24,14 +24,6 @@ export interface UseCase {
   segment: string;
 }
 
-export interface ContentSection {
-  h2: string;
-  paragraphs?: string[];
-  bullets?: string[];
-  /** Parágrafos exibidos depois da lista. */
-  after?: string[];
-}
-
 /** Converte `[rótulo](/rota)` em links internos; o restante fica como texto. */
 export const renderInline = (text: string) =>
   text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part, i) => {
@@ -44,6 +36,50 @@ export const renderInline = (text: string) =>
       part
     );
   });
+
+export interface ContentSection {
+  h2: string;
+  paragraphs?: string[];
+  bullets?: string[];
+  /** Tabela comparativa exibida depois da lista. */
+  table?: { headers: string[]; rows: string[][] };
+  /** Parágrafos exibidos depois da lista. */
+  after?: string[];
+}
+
+/** Tabela comparativa de uma seção; rola na horizontal em telas estreitas. */
+export const SectionTable = ({ table }: { table: NonNullable<ContentSection["table"]> }) => (
+  <div className="overflow-x-auto rounded-lg border border-border/50">
+    <table className="w-full min-w-[640px] text-sm text-left border-collapse">
+      <thead className="bg-card/80 text-foreground">
+        <tr>
+          {table.headers.map((h) => (
+            <th key={h} scope="col" className="px-4 py-3 font-semibold border-b border-border/50">
+              {h}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {table.rows.map((row) => (
+          <tr key={row[0]} className="border-b border-border/30 last:border-b-0 align-top">
+            {row.map((cell, i) =>
+              i === 0 ? (
+                <th key={i} scope="row" className="px-4 py-3 font-semibold text-foreground">
+                  {renderInline(cell)}
+                </th>
+              ) : (
+                <td key={i} className="px-4 py-3 text-muted-foreground">
+                  {renderInline(cell)}
+                </td>
+              ),
+            )}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+);
 
 export interface CommercialLandingProps {
   seo: {
@@ -65,6 +101,10 @@ export interface CommercialLandingProps {
   testimonials?: Testimonial[];
   useCases?: UseCase[];
   ctaPrimary?: string;
+  /** Selo discreto de atualização exibido abaixo do H1. */
+  updatedLabel?: string;
+  /** Data ISO da última alteração real de conteúdo (JSON-LD WebPage.dateModified). */
+  dateModified?: string;
 }
 
 const CommercialLanding = ({
@@ -81,6 +121,8 @@ const CommercialLanding = ({
   testimonials,
   useCases,
   ctaPrimary = "Falar com o time no WhatsApp",
+  updatedLabel,
+  dateModified,
 }: CommercialLandingProps) => {
   const jsonLd = {
     "@context": "https://schema.org",
@@ -100,6 +142,17 @@ const CommercialLanding = ({
           acceptedAnswer: { "@type": "Answer", text: f.answer },
         })),
       },
+      ...(dateModified
+        ? [
+            {
+              "@type": "WebPage",
+              url: `https://www.adscalecontingencia.com${seo.canonical}`,
+              name: seo.title,
+              description: seo.description,
+              dateModified,
+            },
+          ]
+        : []),
     ],
   };
 
@@ -129,6 +182,7 @@ const CommercialLanding = ({
               <Star className="w-3 h-3" /> {eyebrow}
             </span>
             <h1 className="font-display text-4xl md:text-5xl font-bold leading-tight">{h1}</h1>
+            {updatedLabel && <p className="text-xs text-muted-foreground">{updatedLabel}</p>}
             <p className="text-lg text-muted-foreground leading-relaxed">{subheadline}</p>
 
             <ul className="grid sm:grid-cols-2 gap-2 mt-4">
@@ -190,6 +244,7 @@ const CommercialLanding = ({
                       ))}
                     </ul>
                   )}
+                  {s.table && <SectionTable table={s.table} />}
                   {s.after?.map((p) => <p key={p}>{renderInline(p)}</p>)}
                 </div>
               </div>

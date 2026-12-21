@@ -1,10 +1,20 @@
 import { Check } from "lucide-react";
-import { renderInline, type ContentSection } from "@/components/CommercialLanding";
+import { renderInline, SectionTable, type ContentSection } from "@/components/CommercialLanding";
 
 /** Seções de conteúdo (H2 + parágrafos + lista) vindas dos JSONs lidos também pelo prerender. */
-const ContentSections = ({ sections, className = "" }: { sections: ContentSection[]; className?: string }) => (
+const ContentSections = ({
+  sections,
+  className = "",
+  updatedLabel,
+}: {
+  sections: ContentSection[];
+  className?: string;
+  /** Selo discreto de atualização exibido no topo do guia. */
+  updatedLabel?: string;
+}) => (
   <section className={`section-padding ${className}`}>
     <div className="container max-w-3xl space-y-12">
+      {updatedLabel && <p className="text-xs text-muted-foreground -mb-6">{updatedLabel}</p>}
       {sections.map((s) => (
         <div key={s.h2}>
           <h2 className="font-display text-2xl md:text-3xl font-bold mb-4">{s.h2}</h2>
@@ -20,6 +30,7 @@ const ContentSections = ({ sections, className = "" }: { sections: ContentSectio
                 ))}
               </ul>
             )}
+            {s.table && <SectionTable table={s.table} />}
             {s.after?.map((p) => <p key={p}>{renderInline(p)}</p>)}
           </div>
         </div>

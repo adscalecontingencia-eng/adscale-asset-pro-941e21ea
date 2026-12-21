@@ -309,7 +309,7 @@ const LANDING_FAQ_SCHEMA = new Set(["perfis-facebook", "bm-ilimitada", "paginas-
 
 const RELATED_LANDINGS = {
   "business-manager": ["/bm-verificada", "/bm-ilimitada", "/perfis-facebook", "/paginas-facebook", "/aluguel-de-contas-meta-ads", "/pixel-capi"],
-  "bm-ilimitada": ["/business-manager", "/bm-verificada", "/aquecimento-contas", "/aluguel-de-contas-meta-ads", "/pixel-capi"],
+  "bm-ilimitada": ["/business-manager", "/bm-verificada", "/perfis-facebook", "/paginas-facebook", "/aquecimento-contas", "/aluguel-de-contas-meta-ads", "/pixel-capi"],
   "perfis-facebook": ["/perfil-facebook-antigo", "/perfil-aged", "/business-manager", "/paginas-facebook"],
   "perfil-aged": ["/perfis-facebook", "/perfil-facebook-antigo", "/paginas-facebook", "/business-manager"],
   "paginas-facebook": ["/perfis-facebook", "/business-manager", "/bm-verificada", "/perfil-aged"],
@@ -365,6 +365,9 @@ function landingExtrasHtml(slug) {
 // Seções educacionais de landings com `guide` em landings.tsx (mesmo JSON que o React importa).
 const LANDING_GUIDES = {
   "business-manager": JSON.parse(readFileSync(resolve("src/data/businessManagerGuide.json"), "utf8")),
+  "perfis-facebook": JSON.parse(readFileSync(resolve("src/data/perfisFacebookGuide.json"), "utf8")),
+  "bm-ilimitada": JSON.parse(readFileSync(resolve("src/data/bmIlimitadaGuide.json"), "utf8")),
+  "paginas-facebook": JSON.parse(readFileSync(resolve("src/data/paginasFacebookGuide.json"), "utf8")),
 };
 
 /** Corpo completo de uma landing comercial, derivado dos dados do React. */
@@ -373,6 +376,7 @@ function landingBodyHtml(slug) {
   if (!l) return "";
   const out = [];
   if (l.sub) out.push(`<p>${esc(l.sub)}</p>`);
+  if (LANDING_GUIDES[slug]?.updatedLabel) out.push(`<p>${esc(LANDING_GUIDES[slug].updatedLabel)}</p>`);
   if (LANDING_GUIDES[slug]) out.push(sectionsHtml(LANDING_GUIDES[slug].sections));
   if (l.intro) out.push(`<p>${esc(l.intro)}</p>`);
   for (const item of l.items) {
@@ -420,12 +424,18 @@ const sectionsHtml = (sections) =>
         `<h2>${esc(sec.h2)}</h2>` +
         (sec.paragraphs || []).map((x) => `<p>${mdInline(x)}</p>`).join("") +
         (sec.bullets?.length ? `<ul>${sec.bullets.map((x) => `<li>${mdInline(x)}</li>`).join("")}</ul>` : "") +
+        (sec.table
+          ? `<table><thead><tr>${sec.table.headers.map((x) => `<th>${mdInline(x)}</th>`).join("")}</tr></thead><tbody>${sec.table.rows
+              .map((r) => `<tr>${r.map((x) => `<td>${mdInline(x)}</td>`).join("")}</tr>`)
+              .join("")}</tbody></table>`
+          : "") +
         (sec.after || []).map((x) => `<p>${mdInline(x)}</p>`).join(""),
     )
     .join("\n");
 
 const MANUAL_BODIES = {
   "/bm-verificada": `
+<p>${esc(bmVerificada.updatedLabel)}</p>
 <p>${esc(bmVerificada.subheadline)}</p>
 ${sectionsHtml(bmVerificada.sections)}
 <h2>Estruturas relacionadas</h2>
@@ -433,6 +443,8 @@ ${sectionsHtml(bmVerificada.sections)}
   <li>${link("/business-manager", "O que é Business Manager: guia e tipos de BM")}</li>
   <li>${link("/bm-ilimitada", "BM ilimitada")}</li>
   <li>${link("/perfis-facebook", "Perfis Facebook para operações de Meta Ads")}</li>
+  <li>${link("/paginas-facebook", "Páginas Facebook para campanhas")}</li>
+  <li>${link("/contingencia-meta-ads", "Estrutura de contingência Meta Ads")}</li>
   <li>${link("/whatsapp-cloud-api", "BM para WhatsApp Cloud API")}</li>
   <li>${link("/dominios-verificados", "Domínios verificados")}</li>
   <li>${link("/recuperacao-bm", "Recuperação de BM bloqueada")}</li>
@@ -675,6 +687,7 @@ const staticPages = [
     title: bmVerificada.seo.title,
     h1: bmVerificada.h1,
     description: bmVerificada.seo.description,
+    dateModified: bmVerificada.dateModified,
     keywords: ["comprar bm facebook verificada", "bm facebook verificada", "comprar bm verificada", "bm verificada facebook", "bm verificada meta"],
     breadcrumb: [
       { name: "Início", path: "/" },
@@ -731,28 +744,18 @@ const staticPages = [
   },
   {
     path: "/bm-ilimitada",
-    title: "BM Ilimitada Facebook Ads e BM de Disparo | AD Scale",
-    description: "BM Ilimitada para Meta Ads e BM de disparo: estrutura com perfil verificado, domínio verificado e curadoria 1 a 1. Consulte disponibilidade.",
+    title: "BM Ilimitada Meta Ads e BM de Disparo 2027 | AD Scale",
+    description: "BM ilimitada para operações em escala no Meta Ads e BM de disparo. Curadoria individual, entrega assistida e suporte técnico. Consulte disponibilidade.",
+    dateModified: LANDING_GUIDES["bm-ilimitada"].dateModified,
     keywords: ["bm ilimitada", "bm sem limite", "bm desbloqueada", "bm com limite alto", "bm 250 dólares"],
   },
   {
     path: "/perfis-facebook",
-    title: "Comprar Conta e Perfil Facebook para Ads | AD Scale",
+    title: "Comprar Perfil Facebook para Meta Ads 2027 | AD Scale",
     h1: "Comprar Perfil Facebook para Anúncios",
-    description: "Comprar conta Facebook e perfis para anúncios: perfis antigos e aged para compor sua estrutura de Meta Ads. Consulte disponibilidade na AD Scale.",
+    description: "Perfis Facebook com histórico e verificação para administrar BMs e contas de Meta Ads. Entrega com orientação técnica 1 a 1. Consulte disponibilidade.",
+    dateModified: LANDING_GUIDES["perfis-facebook"].dateModified,
     keywords: ["comprar perfil facebook", "comprar perfil facebook para anúncios", "perfil facebook para anúncios", "perfis facebook", "perfil facebook meta ads", "perfil administrador"],
-    bodyHtml: `
-      <p>Perfis Facebook para compor estruturas profissionais de Meta Ads, Business Managers, páginas e contas de anúncios. Consulte as opções disponíveis conforme a necessidade da sua operação. Todos os ativos permanecem sujeitos às políticas e análises da plataforma.</p>
-      <h2>Perfil Facebook antigo</h2>
-      <p>Perfis com histórico anterior de existência e utilização. Veja as <a href="${SITE_URL}/perfil-facebook-antigo">opções de perfis Facebook antigos</a>.</p>
-      <h2>Perfil Aged Facebook</h2>
-      <p>Aged é o termo técnico de mercado para perfis com histórico. Consulte o <a href="${SITE_URL}/perfil-aged">guia sobre perfil aged</a>.</p>
-      <h2>Perfil Facebook e Business Manager</h2>
-      <p>O perfil recebe permissões dentro da estrutura empresarial. Entenda como funciona uma <a href="${SITE_URL}/business-manager">Business Manager</a>, as <a href="${SITE_URL}/bm-verificada">opções de BM verificada</a> e a <a href="${SITE_URL}/bm-ilimitada">estrutura de BM ilimitada</a>.</p>
-      <h2>Perfil Facebook e Conta de Anúncios</h2>
-      <p>São ativos diferentes: o perfil é o usuário com permissões; a conta de anúncios é onde campanhas e investimentos são gerenciados.</p>
-      <h2>Como funciona uma estrutura completa de Meta Ads?</h2>
-      <p>Perfil → Business Manager → Página → Conta de anúncios → Campanhas. A estrutura pode variar conforme a operação.</p>`,
   },
   {
     path: "/perfil-aged",
@@ -762,8 +765,9 @@ const staticPages = [
   },
   {
     path: "/paginas-facebook",
-    title: "Comprar Fan Page Facebook | Páginas Antigas Aged",
-    description: "Fan Pages antigas e verificadas para Meta Ads: páginas com idade, engajamento real, seguidores orgânicos e nicho coerente para a sua oferta.",
+    title: "Comprar Página Facebook para Meta Ads 2027 | AD Scale",
+    description: "Páginas Facebook estruturadas por nicho com histórico e engajamento orgânico para campanhas de Meta Ads. Curadoria manual e suporte. Consulte agora.",
+    dateModified: LANDING_GUIDES["paginas-facebook"].dateModified,
     keywords: ["comprar fan page", "fan page antiga", "página facebook ads", "página com seguidores", "fan page verificada"],
   },
   {
@@ -1152,7 +1156,7 @@ function breadcrumbLd(items) {
   };
 }
 
-function webPageLd({ canonical, title, description }) {
+function webPageLd({ canonical, title, description, dateModified }) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -1163,6 +1167,7 @@ function webPageLd({ canonical, title, description }) {
     inLanguage: "pt-BR",
     isPartOf: { "@id": `${SITE_URL}/#website` },
     publisher: ORG_REF,
+    ...(dateModified ? { dateModified } : {}),
   };
 }
 
@@ -1281,7 +1286,7 @@ for (const page of staticPages) {
     { name: page.title.split("|")[0].trim(), path: page.path },
   ];
   const breadcrumbs = breadcrumbLd(crumbItems);
-  const graph = [webPageLd({ canonical, title: page.title, description: page.description }), breadcrumbs];
+  const graph = [webPageLd({ canonical, title: page.title, description: page.description, dateModified: page.dateModified }), breadcrumbs];
   // FAQ já presente no corpo (landings.tsx) → só o schema; page.faqs → schema + bloco visível.
   const landingFaqs = LANDING_FAQ_SCHEMA.has(page.path.slice(1)) ? landings[page.path.slice(1)]?.faqs : null;
   const schemaFaqs = page.faqs?.length ? page.faqs : landingFaqs;

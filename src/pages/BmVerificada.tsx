@@ -43,6 +43,8 @@ const BmVerificada = () => (
     h1={content.h1}
     subheadline={content.subheadline}
     sections={content.sections}
+    updatedLabel={content.updatedLabel}
+    dateModified={content.dateModified}
     bullets={[
       "BM Facebook verificada, com verificação de negócio concluída",
       "BM API oficial habilitada para integrações e disparo API oficial",
@@ -80,6 +82,7 @@ const BmVerificada = () => (
       { href: "/contingencia-meta-ads", label: "Estrutura de contingência Meta Ads" },
       { href: "/consultoria-meta-ads", label: "Consultoria Meta Ads para alto volume" },
       { href: "/perfis-facebook", label: "Perfis Facebook para operações de Meta Ads" },
+      { href: "/paginas-facebook", label: "Páginas Facebook para campanhas" },
       { href: "/perfil-facebook-antigo", label: "Perfil Facebook antigo com histórico" },
     ]}
     testimonials={[

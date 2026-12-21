@@ -1,0 +1,72 @@
+{
+  "updatedLabel": "Guia e estrutura atualizados — dezembro de 2026 / 2027",
+  "dateModified": "2026-12-21",
+  "sections": [
+    {
+      "h2": "O que avaliar antes de contratar uma BM ilimitada para Meta Ads em 2027?",
+      "paragraphs": [
+        "Resposta direta: avalie cinco pontos antes de contratar: a verificação de negócio, o limite de gasto diário efetivo das contas vinculadas, o perfil administrador, a organização de domínio, Pixel e CAPI e o que acontece se a Meta revisar a estrutura.",
+        "BM ilimitada é um termo de mercado para a estrutura cujas contas de anúncios não têm limite de gasto diário pré-definido. Quem define e revisa esse limite é a Meta, por isso o que vale é o que aparece no painel no momento da entrega."
+      ],
+      "bullets": [
+        "Status da verificação de negócio: confira nas configurações da BM se a verificação está concluída. Verificação e limite de gasto são características diferentes; entenda a [BM verificada](/bm-verificada).",
+        "Limite de gasto diário efetivo: peça a confirmação do limite exibido em cada conta de anúncios vinculada, e não apenas a descrição da BM.",
+        "Qualidade do perfil administrador: a BM é acessada por perfis. Defina quais [perfis Facebook](/perfis-facebook) serão administradores, com autenticação em dois fatores e mais de um acesso.",
+        "Domínio, Pixel e CAPI: verifique a quem pertencem o domínio e o Pixel e como a Conversions API será configurada na nova estrutura.",
+        "Políticas de revisão da Meta: o limite pode ser alterado e a BM pode entrar em revisão. Pergunte, antes de contratar, quais são as condições de suporte e de reposição."
+      ],
+      "after": [
+        "Limites, prazos e condições variam conforme a disponibilidade e são informados na consulta."
+      ]
+    },
+    {
+      "h2": "BM ilimitada vs BM verificada vs Acesso gerenciado: qual escolher?",
+      "paragraphs": [
+        "As três opções resolvem necessidades diferentes e podem ser combinadas na mesma operação."
+      ],
+      "table": {
+        "headers": [
+          "Estrutura",
+          "Foco principal",
+          "Perfil de operação indicado",
+          "O que confirmar antes da contratação"
+        ],
+        "rows": [
+          [
+            "BM Verificada",
+            "Identificação empresarial concluída junto à Meta",
+            "Operações que usam integrações oficiais ou precisam do status de negócio verificado",
+            "Status da verificação e ativos que acompanham a estrutura"
+          ],
+          [
+            "BM Ilimitada",
+            "Contas de anúncios sem limite de gasto diário pré-definido",
+            "Operações em escala, com investimento recorrente e time próprio de gestão",
+            "Limite exibido em cada conta, status da verificação e condições de suporte"
+          ],
+          [
+            "Aluguel / Acesso gerenciado",
+            "Uso de contas de anúncios mantidas por terceiros",
+            "Quem prefere custo variável e não quer assumir os ativos",
+            "Regras de uso, comissão sobre o investimento e forma de pagamento"
+          ]
+        ]
+      },
+      "after": [
+        "Para o terceiro modelo, veja o [aluguel de contas Meta Ads](/aluguel-de-contas-meta-ads)."
+      ]
+    },
+    {
+      "h2": "Como combinar a BM ilimitada com o restante da operação",
+      "paragraphs": [
+        "A BM é uma parte da estrutura. A organização depende de como ela se conecta aos outros ativos."
+      ],
+      "bullets": [
+        "Verificação: quando a operação também precisa do status de negócio verificado, a [BM Facebook verificada](/bm-verificada) entra na mesma estrutura ou como reserva.",
+        "Administradores: [perfis Facebook para operações de Meta Ads](/perfis-facebook), com papéis separados entre quem administra e quem opera.",
+        "Identidade pública: [páginas Facebook](/paginas-facebook) coerentes com o nicho de cada oferta, vinculadas à BM.",
+        "Reservas: uma [estrutura de contingência Meta Ads](/contingencia-meta-ads) define quais ativos assumem se a BM principal entrar em revisão."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "updatedLabel": "Guia e estrutura atualizados — dezembro de 2026 / 2027",
+  "dateModified": "2026-12-21",
+  "sections": [
+    {
+      "h2": "Como páginas verificadas e estruturadas ajudam na organização de campanhas em 2027?",
+      "paragraphs": [
+        "Resposta direta: a página é a identidade pública do anúncio. É o nome e a foto dela que aparecem no feed e nos Reels, e é nela que ficam os comentários e o feedback do público. Uma página coerente com o nicho e bem organizada facilita a gestão das campanhas; ela não isenta a operação das políticas da Meta."
+      ],
+      "bullets": [
+        "Identidade pública: nome, foto e categoria da página acompanham cada anúncio. Coerência entre página, oferta e site evita confusão para quem vê o anúncio.",
+        "Coerência de nicho: uma página por marca ou linha de produto mantém o histórico de conteúdo e o público alinhados com a oferta.",
+        "Comentários e feedback: a página concentra comentários, mensagens e o feedback do público. Acompanhar e responder faz parte da rotina da operação.",
+        "Principais e reservas: separar páginas principais de páginas reserva faz parte da [estrutura de contingência Meta Ads](/contingencia-meta-ads), para que uma restrição em uma página não pare todas as campanhas."
+      ],
+      "after": [
+        "Páginas verificadas ou com histórico continuam sujeitas a análise, restrição e remoção pela Meta, como qualquer outra."
+      ]
+    },
+    {
+      "h2": "Qual tipo de página Facebook escolher para a sua operação?",
+      "paragraphs": [
+        "A escolha depende do estágio da marca e do tema da oferta. Disponibilidade e características são confirmadas na consulta."
+      ],
+      "table": {
+        "headers": [
+          "Tipo de página",
+          "Características",
+          "Uso recomendado",
+          "Ponto de atenção"
+        ],
+        "rows": [
+          [
+            "Página recém-criada",
+            "Sem histórico de publicações nem de público",
+            "Marca nova ou projeto que vai construir presença do zero",
+            "Exige tempo para formar conteúdo e público próprios"
+          ],
+          [
+            "Página com histórico e nicho",
+            "Publicações anteriores e público orgânico de um tema definido",
+            "Ofertas alinhadas ao tema da página",
+            "Alterações de nome passam por análise da Meta e precisam ser coerentes com o tema"
+          ],
+          [
+            "Página verificada",
+            "Selo de verificação concedido pela Meta",
+            "Marcas que precisam de identificação oficial",
+            "Disponibilidade limitada; o selo não altera as políticas de anúncios"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Como conectar páginas, perfis e Business Manager sem misturar ativos",
+      "paragraphs": [
+        "Cada ativo tem uma função: a página representa a marca, o perfil dá acesso e a Business Manager organiza tudo. Misturar ativos de clientes ou projetos diferentes na mesma estrutura dificulta o controle."
+      ],
+      "bullets": [
+        "Vincule a página a uma única Business Manager proprietária, como uma [BM verificada](/bm-verificada), e conceda acesso de parceiro quando outra estrutura precisar usá-la.",
+        "Dê acesso à página pela BM, e não diretamente, usando [perfis Facebook](/perfis-facebook) com papéis definidos.",
+        "Em operações de maior volume, distribua páginas e contas de anúncios entre estruturas, incluindo a [BM ilimitada](/bm-ilimitada).",
+        "Mantenha páginas reserva já vinculadas, seguindo a [estrutura de contingência Meta Ads](/contingencia-meta-ads)."
+      ]
+    }
+  ]
+}

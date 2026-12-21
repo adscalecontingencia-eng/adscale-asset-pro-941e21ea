@@ -17,6 +17,9 @@ import type { AssetItem } from "@/components/AssetsSection";
 import type { FAQItem } from "@/components/FAQSection";
 import type { ContentSection } from "@/components/CommercialLanding";
 import businessManagerGuide from "@/data/businessManagerGuide.json";
+import perfisFacebookGuide from "@/data/perfisFacebookGuide.json";
+import bmIlimitadaGuide from "@/data/bmIlimitadaGuide.json";
+import paginasFacebookGuide from "@/data/paginasFacebookGuide.json";
 
 export interface ProductLandingData {
   slug: string;
@@ -25,6 +28,8 @@ export interface ProductLandingData {
     description: string; // ≤155 chars
     keywords: string[];
     canonical: string;
+    /** Data ISO da última alteração real de conteúdo (JSON-LD WebPage.dateModified). */
+    dateModified?: string;
   };
   hero: {
     eyebrow: string;
@@ -36,7 +41,7 @@ export interface ProductLandingData {
     trustItems?: { value: string; label: string }[];
   };
   /** Seções educacionais (H2 + texto) exibidas logo após o topo; mesma fonte do prerender. */
-  guide?: { h1: string; sections: ContentSection[] };
+  guide?: { h1?: string; updatedLabel?: string; dateModified?: string; sections: ContentSection[] };
   assets: {
     badge: string;
     heading: ReactNode;
@@ -248,9 +253,9 @@ const businessManager: ProductLandingData = {
 const bmIlimitada: ProductLandingData = {
   slug: "bm-ilimitada",
   seo: {
-    title: "BM Ilimitada Facebook Ads e BM de Disparo | AD Scale",
+    title: "BM Ilimitada Meta Ads e BM de Disparo 2027 | AD Scale",
     description:
-      "BM Ilimitada para Meta Ads e BM de disparo: estrutura com perfil verificado, domínio verificado e curadoria 1 a 1. Consulte disponibilidade.",
+      "BM ilimitada para operações em escala no Meta Ads e BM de disparo. Curadoria individual, entrega assistida e suporte técnico. Consulte disponibilidade.",
     keywords: [
       "bm ilimitada",
       "bm sem limite",
@@ -260,7 +265,9 @@ const bmIlimitada: ProductLandingData = {
       "business manager ilimitada",
     ],
     canonical: "/bm-ilimitada",
+    dateModified: bmIlimitadaGuide.dateModified,
   },
+  guide: bmIlimitadaGuide,
   hero: {
     eyebrow: "ESCALE SEM TRAVAR NO CAP DE GASTO",
     badgeText: "BM Ilimitada · Cap alto · Verificadas",
@@ -335,6 +342,21 @@ const bmIlimitada: ProductLandingData = {
         answer:
           "Depende da combinação (perfil verificado + BM antigos + domínio verificado), do nicho e do tier de gasto desejado. Cotação 1 a 1 no WhatsApp.",
       },
+      {
+        question: "Uma BM ilimitada pode ter o limite reduzido ou entrar em revisão pela Meta?",
+        answer:
+          "Sim. O limite de gasto das contas de anúncios é definido e revisado pela Meta e pode mudar. A BM também continua sujeita às políticas e análises da plataforma, como qualquer outra estrutura.",
+      },
+      {
+        question: "Preciso de perfil verificado e página estruturada para operar uma BM ilimitada?",
+        answer:
+          "Você precisa de ao menos um perfil administrador para acessar a BM e de uma página para veicular anúncios. Perfil verificado e página com histórico não são exigências universais: são escolhas de organização que dependem da operação. Na consulta, a equipe indica o que faz sentido para o seu cenário.",
+      },
+      {
+        question: "Qual a diferença prática entre BM ilimitada para anúncios e BM de disparo?",
+        answer:
+          "BM ilimitada se refere ao limite de gasto das contas de anúncios no Meta Ads. BM de disparo é o termo de mercado para a BM usada com a API oficial do WhatsApp, em que as faixas se referem ao volume de mensagens. São usos diferentes, por isso informe o objetivo na consulta.",
+      },
     ],
   },
   cta: {
@@ -371,6 +393,15 @@ const bmIlimitada: ProductLandingData = {
           { href: "/perfil-facebook-antigo", label: "perfil com histórico" },
         ],
       },
+      {
+        h2: "Verificação, páginas e ativos reserva",
+        text: "Verificação de negócio, páginas vinculadas e ativos reserva completam a estrutura em volta da BM ilimitada. Cada um tem uma função diferente e todos seguem as políticas da Meta.",
+        links: [
+          { href: "/bm-verificada", label: "BM verificada para Meta Ads" },
+          { href: "/paginas-facebook", label: "páginas Facebook por nicho" },
+          { href: "/contingencia-meta-ads", label: "estrutura de contingência Meta Ads" },
+        ],
+      },
     ],
   },
 };
@@ -381,9 +412,9 @@ const bmIlimitada: ProductLandingData = {
 const perfisFacebook: ProductLandingData = {
   slug: "perfis-facebook",
   seo: {
-    title: "Comprar Conta e Perfil Facebook para Ads | AD Scale",
+    title: "Comprar Perfil Facebook para Meta Ads 2027 | AD Scale",
     description:
-      "Comprar conta Facebook e perfis para anúncios: perfis antigos e aged para compor sua estrutura de Meta Ads. Consulte disponibilidade na AD Scale.",
+      "Perfis Facebook com histórico e verificação para administrar BMs e contas de Meta Ads. Entrega com orientação técnica 1 a 1. Consulte disponibilidade.",
     keywords: [
       "comprar perfil facebook",
       "comprar perfil facebook para anúncios",
@@ -395,7 +426,9 @@ const perfisFacebook: ProductLandingData = {
       "perfis para meta ads",
     ],
     canonical: "/perfis-facebook",
+    dateModified: perfisFacebookGuide.dateModified,
   },
+  guide: perfisFacebookGuide,
   hero: {
     eyebrow: "PERFIS FACEBOOK PARA ESTRUTURAS DE META ADS",
     badgeText: "Perfis para anúncios, BM e contas de anúncio",
@@ -484,6 +517,21 @@ const perfisFacebook: ProductLandingData = {
         answer:
           "Não no Facebook — perfil é sempre pessoal. Quem é PJ é a Página, a BM e a verificação documental. Para verticais sensíveis, combinamos perfil antigos + verificação documental da BM.",
       },
+      {
+        question: "Quantos perfis administradores uma Business Manager precisa ter em 2027?",
+        answer:
+          "Não existe um número obrigatório para todas as operações. A boa prática é ter mais de um administrador, para que a BM não fique inacessível se um perfil for desativado ou entrar em verificação, e dar aos demais usuários apenas as permissões que a função exige.",
+      },
+      {
+        question: "Posso acessar o perfil comprado do mesmo computador da minha conta pessoal?",
+        answer:
+          "O Facebook permite alternar entre perfis no mesmo dispositivo. O ponto de atenção é a organização: mantenha senha, e-mail de recuperação e autenticação em dois fatores separados para cada perfil e defina quem da equipe usa cada acesso. As orientações de uso são passadas na entrega.",
+      },
+      {
+        question: "Qual a diferença entre comprar perfil Facebook e contratar acesso gerenciado?",
+        answer:
+          "Ao comprar o perfil, o acesso é repassado a você, que passa a administrá-lo. No acesso gerenciado, você utiliza contas de anúncios de uma estrutura mantida por terceiros, sem assumir os ativos. São modelos diferentes, e a escolha depende de quanto controle a operação quer ter sobre a estrutura.",
+      },
     ],
   },
   cta: {
@@ -538,7 +586,10 @@ const perfisFacebook: ProductLandingData = {
       {
         h2: "Como funciona uma estrutura completa de Meta Ads?",
         text: "Perfil → Business Manager → Página → Conta de anúncios → Campanhas. A representação é simplificada e estruturas reais podem variar conforme a configuração da operação.",
-        links: [{ href: "/contingencia-meta-ads", label: "estrutura de contingência Meta Ads" }],
+        links: [
+          { href: "/contingencia-meta-ads", label: "estrutura de contingência Meta Ads" },
+          { href: "/paginas-facebook", label: "páginas Facebook para campanhas" },
+        ],
       },
     ],
   },
@@ -709,9 +760,9 @@ const perfilAged: ProductLandingData = {
 const paginasFacebook: ProductLandingData = {
   slug: "paginas-facebook",
   seo: {
-    title: "Comprar Fan Page Facebook | Páginas Antigas Antigos",
+    title: "Comprar Página Facebook para Meta Ads 2027 | AD Scale",
     description:
-      "Fan Pages antigas e verificadas para Meta Ads: páginas com idade, engajamento real, seguidores orgânicos e nicho coerente para a sua oferta.",
+      "Páginas Facebook estruturadas por nicho com histórico e engajamento orgânico para campanhas de Meta Ads. Curadoria manual e suporte. Consulte agora.",
     keywords: [
       "comprar fan page",
       "fan page antiga",
@@ -722,7 +773,9 @@ const paginasFacebook: ProductLandingData = {
       "comprar página facebook",
     ],
     canonical: "/paginas-facebook",
+    dateModified: paginasFacebookGuide.dateModified,
   },
+  guide: paginasFacebookGuide,
   hero: {
     eyebrow: "FAN PAGES PRONTAS PARA RODAR ANÚNCIO",
     badgeText: "Páginas antigos · Engajamento real · Verificáveis",
@@ -811,6 +864,21 @@ const paginasFacebook: ProductLandingData = {
         answer:
           "Auditoria manual: padrão de comentários, datas de criação dos seguidores, geolocalização. Página com 100k seguidores fake vale menos que página com 5k orgânicos.",
       },
+      {
+        question: "Quantas páginas reservas uma operação de Meta Ads deve manter em 2027?",
+        answer:
+          "Não existe um número fixo. Depende da quantidade de ofertas, do volume de campanhas e de quanto tempo a operação pode ficar parada. O princípio é não concentrar todas as campanhas em uma única página e manter ao menos uma reserva já vinculada à Business Manager.",
+      },
+      {
+        question: "Como transferir uma página Facebook para a minha Business Manager com segurança?",
+        answer:
+          "A transferência é feita pelas configurações do negócio: a BM solicita o acesso ou a propriedade da página e um administrador da página aprova. Faça o processo com um perfil administrador com autenticação em dois fatores ativa e confirme, ao final, quem ficou com o controle total. A equipe orienta esse passo na entrega.",
+      },
+      {
+        question: "A qualidade da página interfere na entrega e no custo dos anúncios?",
+        answer:
+          "Pode interferir. O feedback do público sobre a página e sobre os anúncios é um dos sinais avaliados pela Meta, e avaliações negativas recorrentes podem afetar a entrega. Não existe um número universal para esse efeito: acompanhe o status na área de Qualidade da Conta.",
+      },
     ],
   },
   cta: {
@@ -831,6 +899,15 @@ const paginasFacebook: ProductLandingData = {
         links: [
           { href: "/perfis-facebook", label: "perfis Facebook para administrar ativos" },
           { href: "/business-manager", label: "estrutura de Business Manager" },
+          { href: "/bm-verificada", label: "BM verificada" },
+        ],
+      },
+      {
+        h2: "Páginas principais e páginas reserva",
+        text: "Separar páginas principais de páginas reserva faz parte do planejamento da operação, junto das Business Managers que recebem cada página. Todas continuam sujeitas às políticas da Meta.",
+        links: [
+          { href: "/contingencia-meta-ads", label: "contingência para Meta Ads" },
+          { href: "/bm-ilimitada", label: "BM ilimitada para operações em escala" },
         ],
       },
       {

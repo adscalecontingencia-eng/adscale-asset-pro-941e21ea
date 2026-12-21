@@ -1,12 +1,71 @@
 {
   "seo": {
-    "title": "Comprar BM Facebook Verificada | Meta Ads | AD Scale",
-    "description": "BM Facebook verificada para operações de Meta Ads e WhatsApp API. Entenda o que a verificação oferece e consulte disponibilidade com a AD Scale."
+    "title": "Comprar BM Facebook Verificada 2027 | Meta Ads | AD Scale",
+    "description": "Comprar BM Facebook verificada para Meta Ads e WhatsApp Cloud API. Curadoria manual, handover 1 a 1 e suporte consultivo. Consulte disponibilidade."
   },
+  "updatedLabel": "Guia e estrutura atualizados — dezembro de 2026 / 2027",
+  "dateModified": "2026-12-21",
   "eyebrow": "BM Facebook Verificada · Meta Ads · WhatsApp API",
   "h1": "Comprar BM Facebook verificada para Meta Ads e WhatsApp API",
   "subheadline": "Business Manager com verificação de negócio concluída junto à Meta, para operações de Meta Ads e integrações oficiais do WhatsApp. Entenda o que a verificação oferece, para quem ela é indicada e como funcionam entrega, acesso e suporte. Disponibilidade e características são confirmadas caso a caso.",
   "sections": [
+    {
+      "h2": "Qual a diferença prática entre BM verificada e BM comum para anunciar em 2027?",
+      "paragraphs": [
+        "Resposta direta: a BM verificada concluiu a verificação de negócio da Meta e, por isso, já cumpre um requisito de identificação empresarial pedido por parte dos recursos da plataforma. A BM comum (nova) ainda não passou por essa etapa. Para criar campanhas, as duas funcionam da mesma forma e seguem as mesmas políticas de publicidade.",
+        "No cenário de 2026/2027, a diferença aparece menos no anúncio em si e mais na organização da operação: governança de ativos, identificação da empresa, integrações oficiais e separação de contas por cliente ou projeto."
+      ],
+      "bullets": [
+        "Governança de ativos: a BM concentra páginas, contas de anúncios, pixels e domínios, com papéis definidos para cada usuário. Isso vale para qualquer BM; a verificada chega com a etapa de identificação já resolvida.",
+        "Identificação empresarial: o status de negócio verificado fica registrado nas configurações da BM e pode ser conferido antes da entrega.",
+        "WhatsApp Cloud API: a verificação de negócio é pedida em parte das etapas das integrações oficiais. Veja as opções de [BM para WhatsApp Cloud API](/whatsapp-cloud-api).",
+        "Organização multi-conta: agências e times usam a mesma estrutura para separar contas de anúncios, [páginas Facebook](/paginas-facebook) e [perfis Facebook](/perfis-facebook) administradores por cliente.",
+        "Políticas da Meta: a verificação não elimina revisões, restrições ou desativações. Por isso ela costuma ser planejada junto de uma [estrutura de contingência Meta Ads](/contingencia-meta-ads)."
+      ],
+      "table": {
+        "headers": [
+          "Critério",
+          "BM Comum (nova)",
+          "BM Verificada",
+          "BM Ilimitada"
+        ],
+        "rows": [
+          [
+            "Verificação de negócio",
+            "Não concluída",
+            "Concluída e visível nas configurações",
+            "Varia conforme a estrutura; confirme na consulta"
+          ],
+          [
+            "Uso em WhatsApp Cloud API",
+            "Limitado nas etapas que pedem verificação",
+            "Atende ao requisito de verificação pedido em parte das etapas",
+            "Depende de a estrutura também ser verificada"
+          ],
+          [
+            "Organização para agências/times",
+            "Permite papéis e múltiplos ativos",
+            "Permite papéis e múltiplos ativos, com a identificação empresarial resolvida",
+            "Permite papéis e múltiplos ativos, com foco em contas de maior volume"
+          ],
+          [
+            "Sujeita às políticas da Meta",
+            "Sim",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Indicação principal",
+            "Operações iniciando a estrutura",
+            "Operações que precisam do status de negócio verificado",
+            "Operações em escala que precisam de contas sem limite de gasto diário pré-definido"
+          ]
+        ]
+      },
+      "after": [
+        "A [BM ilimitada](/bm-ilimitada) é uma característica diferente da verificação: diz respeito ao limite de gasto da conta de anúncios, que continua sendo definido e revisado pela Meta."
+      ]
+    },
     {
       "h2": "O que é uma BM Facebook verificada",
       "paragraphs": [
@@ -33,7 +92,7 @@
     {
       "h2": "Para quem a BM verificada é indicada",
       "paragraphs": [
-        "A verificação faz sentido quando o status de negócio verificado é uma necessidade real da operação, e não apenas um item a mais na lista."
+        "A verificação faz sentido quando o status de negócio verificado é uma necessidade concreta da operação, e não apenas um item a mais na lista."
       ],
       "bullets": [
         "Operações que vão usar integrações oficiais do WhatsApp e precisam de uma BM com verificação concluída. Veja as opções de [BM para WhatsApp Cloud API](/whatsapp-cloud-api).",
@@ -110,6 +169,18 @@
     {
       "question": "A AD Scale tem vínculo oficial com a Meta?",
       "answer": "Não. A AD Scale é uma empresa independente e não possui vínculo oficial com a Meta."
+    },
+    {
+      "question": "Como conferir se a verificação de negócio da BM está ativa antes de anunciar?",
+      "answer": "O status aparece nas configurações do negócio, na área de segurança da Business Manager. Confira esse status no momento da entrega, com o perfil administrador que vai operar a estrutura, antes de vincular páginas e contas de anúncios. O caminho exato no painel pode mudar conforme atualizações da Meta."
+    },
+    {
+      "question": "Quantos perfis administradores devo vincular a uma BM verificada em 2027?",
+      "answer": "Não existe um número fixo. A boa prática é manter mais de um administrador, todos com autenticação em dois fatores, para que o acesso não dependa de um único perfil, e dar aos demais usuários apenas as permissões que a função exige."
+    },
+    {
+      "question": "BM verificada substitui a necessidade de estrutura de contingência no Meta Ads?",
+      "answer": "Não. A verificação identifica a empresa, mas a BM continua sujeita às análises da Meta. A contingência é a organização de ativos reserva, como perfis, páginas e outras BMs, para dar continuidade à operação se um ativo entrar em revisão."
     }
   ]
 }
