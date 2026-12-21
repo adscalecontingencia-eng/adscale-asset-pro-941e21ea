@@ -46,28 +46,28 @@ const BmVerificada = () => (
     updatedLabel={content.updatedLabel}
     dateModified={content.dateModified}
     bullets={[
-      "BM Facebook verificada, com verificação de negócio concluída",
-      "BM API oficial habilitada para integrações e disparo API oficial",
+      "BM Facebook verificada, com a verificação de negócio já feita",
+      "BM API oficial, para integrações e disparo pela API oficial",
       "Faixas de BM de disparo: BM 250 disparos e BM 2k disparo",
       "Domínio verificado, Pixel e Conversions API (CAPI) prontos",
-      "Governança de ativos para múltiplos perfis e contas de anúncio",
-      "Handover técnico 1 a 1 com reposição priorizada",
+      "Organize quem acessa cada conta e página da sua equipe",
+      "Entrega acompanhada passo a passo, com prioridade na reposição",
     ]}
     benefits={[
       {
-        title: "Curadoria manual",
+        title: "Escolhidas uma a uma",
         description:
-          "Cada BM é avaliada individualmente: idade, histórico de gasto, status de verificação e saúde dos ativos vinculados.",
+          "A gente avalia cada BM antes de entregar: tempo de uso, histórico de gasto, status da verificação e como estão as páginas e contas ligadas a ela.",
       },
       {
-        title: "Pronta para escala",
+        title: "Pronta para crescer",
         description:
-          "Estrutura preparada para suportar gestores, contas de anúncio adicionais, pixels e domínios verificados.",
+          "Tem espaço para a sua equipe, mais contas de anúncios, pixels e domínios verificados.",
       },
       {
-        title: "Reposição rápida",
+        title: "Reposição com prioridade",
         description:
-          "Estoque rotativo com reposição priorizada para clientes recorrentes e operações em escala.",
+          "Estoque que se renova, com prioridade na reposição para quem já é cliente e para quem anuncia em volume.",
       },
     ]}
     faqs={content.faqs}

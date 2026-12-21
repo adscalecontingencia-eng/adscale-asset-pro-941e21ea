@@ -269,46 +269,46 @@ const bmIlimitada: ProductLandingData = {
   },
   guide: bmIlimitadaGuide,
   hero: {
-    eyebrow: "ESCALE SEM TRAVAR NO CAP DE GASTO",
-    badgeText: "BM Ilimitada · Cap alto · Verificadas",
+    eyebrow: "PARA QUEM ANUNCIA EM VOLUME NO META ADS",
+    badgeText: "BM ilimitada · Para volume · Verificadas",
     trustItems: [
-      { value: "Sem cap", label: "de gasto" },
-      { value: "10k+", label: "USD/dia" },
-      { value: "Verificado", label: "Profile + BM" },
+      { value: "Sem limite", label: "diário pré-definido" },
+      { value: "Volume", label: "para quem anuncia muito" },
+      { value: "Verificado", label: "Perfil + BM" },
     ],
   },
   assets: {
     badge: "🛡️ COMBINAÇÕES PARA BM ILIMITADA",
     heading: (
       <>
-        BM ilimitada não é um ativo, é uma <span className="text-gradient">estrutura.</span>
+        BM ilimitada não é uma peça só, é um <span className="text-gradient">conjunto.</span>
       </>
     ),
     intro:
-      "O que destrava o limite de gasto é a soma de perfil verificado + BM com histórico + vinculação certa. Trabalhamos a combinação inteira.",
+      "A BM ilimitada funciona junto com outras peças: perfil administrador, BM com histórico e tudo ligado do jeito certo. A gente cuida do conjunto com você.",
     items: [
-      mk(Layers, "UNLIMITED", "BM Ilimitada", "Cap de gasto desbloqueado pela Meta — 1k, 10k ou 100k+ USD/dia conforme combinação.", [
-        "Sem trava de cap",
-        "Histórico financeiro robusto",
-        "Pronta para escalar pesado",
+      mk(Layers, "UNLIMITED", "BM Ilimitada", "Contas de anúncios sem limite de gasto diário pré-definido. Quem define e pode rever o limite é a Meta.", [
+        "Sem limite diário pré-definido",
+        "Com histórico de gastos",
+        "Para quem anuncia em volume",
       ]),
-      mk(BadgeCheck, "VERIFIED", "Perfil Verificado", "Perfil pessoal verificado é pré-requisito para destravar BM ilimitada na maioria das verticais.", [
+      mk(BadgeCheck, "VERIFIED", "Perfil Verificado", "Perfil pessoal verificado para administrar a BM. Muita gente usa junto com a BM ilimitada.", [
         "Selo de verificação ativo",
-        "Antigos",
-        "Vinculação 1 a 1",
+        "Com histórico",
+        "Ligado à BM com acompanhamento",
       ]),
-      mk(Building2, "ANTIGOS", "BM Antigos base", "BM com anos de histórico de gastos limpos serve como camada-mãe da estrutura ilimitada.", [
-        "Histórico de gastos comprovado",
-        "Sem strike",
-        "Estável em auditoria",
+      mk(Building2, "ANTIGOS", "BM antiga de base", "BM com anos de histórico de gastos, usada como base do conjunto.", [
+        "Histórico de gastos conferido",
+        "Sem pendências na entrega",
+        "Conferida antes da entrega",
       ]),
-      mk(Globe, "DOMAIN", "Domínio verificado", "Domínio verificado no Meta dentro do mesmo Business para garantir entrega estável de CAPI e atribuição limpa.", [
-        "Verificação Meta ativa",
-        "CAPI estável",
-        "Atribuição confiável",
+      mk(Globe, "DOMAIN", "Domínio verificado", "Domínio verificado na Meta dentro da mesma BM, para o Pixel e a API de Conversões (CAPI) ficarem organizados no mesmo lugar.", [
+        "Verificação ativa na Meta",
+        "CAPI configurada",
+        "Tudo na mesma BM",
       ]),
     ],
-    footerLine: "BM ilimitada de verdade só existe quando a estrutura inteira está coerente.",
+    footerLine: "BM ilimitada funciona melhor quando todo o conjunto combina.",
   },
   faq: {
     heading: (
@@ -318,29 +318,29 @@ const bmIlimitada: ProductLandingData = {
     ),
     items: [
       {
-        question: "BM ilimitada significa gastar quanto eu quiser, no dia 1?",
+        question: "BM ilimitada significa gastar quanto eu quiser já no primeiro dia?",
         answer:
-          "Não. Significa que o cap de gasto não está pré-travado pela Meta. Mesmo assim, warm-up estruturado é obrigatório — escalar do zero pra 10k USD/dia em 24h queima qualquer ativo.",
+          "Não. Significa que as contas não vêm com um limite diário pré-definido pela Meta. Mesmo assim, é preciso aumentar o investimento aos poucos. Subir do zero para um valor muito alto de um dia para o outro costuma chamar revisão.",
       },
       {
         question: "Qual a diferença entre BM 250, BM 1k, BM 10k e BM ilimitada?",
         answer:
-          "São degraus do cap de gasto da Meta. 250 e 1k são caps iniciais; 10k já exige verificação documental robusta; ilimitada não tem cap pré-definido. Cada degrau exige um nível diferente de Trust Score e histórico.",
+          "São degraus do limite de gasto da Meta. 250 e 1k são limites iniciais; 10k já pede uma verificação de documentos mais completa; a ilimitada não tem limite pré-definido. Cada degrau pede mais histórico e mais confiança da Meta na conta.",
       },
       {
         question: "BM ilimitada é arriscada?",
         answer:
-          "Como qualquer BM, depende do uso. Criativo dentro de policy, vinculação correta e warm-up bem feito mantém o ativo de pé. Operação afobada queima qualquer estrutura.",
+          "Como qualquer BM, depende do uso. Anúncios dentro das regras, tudo ligado do jeito certo e investimento subindo aos poucos ajudam. Fazer tudo com pressa aumenta o risco em qualquer BM.",
       },
       {
         question: "Vocês entregam BM ilimitada para qualquer nicho?",
         answer:
-          "Não. Em verticais agressivas (apostas, nutra pesado, cripto) a curadoria é mais rigorosa e o ativo é separado. Os detalhes a gente alinha no briefing.",
+          "Não. Em nichos mais sensíveis (apostas, suplementos, cripto), a gente avalia com mais cuidado e separa o que vai ser usado. Os detalhes a gente combina na conversa.",
       },
       {
         question: "Quanto custa uma BM ilimitada?",
         answer:
-          "Depende da combinação (perfil verificado + BM antigos + domínio verificado), do nicho e do tier de gasto desejado. Cotação 1 a 1 no WhatsApp.",
+          "Depende da combinação (perfil verificado, BM antiga e domínio verificado), do nicho e de quanto você pretende investir. A gente passa os valores na conversa, pelo WhatsApp.",
       },
       {
         question: "Uma BM ilimitada pode ter o limite reduzido ou entrar em revisão pela Meta?",
@@ -362,10 +362,10 @@ const bmIlimitada: ProductLandingData = {
   cta: {
     heading: (
       <>
-        Pare de escalar travado em <span className="text-gradient italic">cap de gasto.</span>
+        Precisa anunciar em volume? <span className="text-gradient italic">Fale com a gente.</span>
       </>
     ),
-    description: "BM ilimitada com perfil verificado, domínio configurado e curadoria 1 a 1. Para operações que precisam rodar volume sem amarras.",
+    description: "BM ilimitada com perfil verificado e domínio configurado, escolhidos um a um. Para quem precisa anunciar em volume com tudo organizado.",
     ctaLabel: "QUERO BM ILIMITADA",
   },
   featuredGuideSlugs: [
@@ -374,11 +374,11 @@ const bmIlimitada: ProductLandingData = {
     "trust-score-meta-ads-como-medir-aumentar",
   ],
   crossLinks: {
-    heading: "A BM é uma parte da estrutura",
+    heading: "A BM é só uma parte do conjunto",
     blocks: [
       {
         h2: "Entenda como funciona uma BM antes de escalar",
-        text: "Antes de aumentar volume, vale entender como a Business Manager organiza contas, permissões e limites. O pilar educacional reúne esse material.",
+        text: "Antes de aumentar o volume, vale entender como a Business Manager organiza contas, acessos e limites. Nosso guia reúne esse conteúdo.",
         links: [
           { href: "/blog/pilar/business-manager", label: "entenda como funciona uma BM" },
           { href: "/blog/pilar/escala-e-performance", label: "escala e performance no Meta Ads" },
@@ -387,7 +387,7 @@ const bmIlimitada: ProductLandingData = {
       },
       {
         h2: "Perfil administrador e organização de acessos",
-        text: "A Business Manager é apenas uma parte da estrutura. O perfil administrador também exerce papel importante na organização dos acessos e ativos.",
+        text: "A Business Manager é só uma parte. O perfil administrador também pesa na hora de organizar quem acessa cada conta e página.",
         links: [
           { href: "/perfis-facebook", label: "perfis Facebook para operações de Meta Ads" },
           { href: "/perfil-facebook-antigo", label: "perfil com histórico" },
@@ -430,7 +430,7 @@ const perfisFacebook: ProductLandingData = {
   },
   guide: perfisFacebookGuide,
   hero: {
-    eyebrow: "PERFIS FACEBOOK PARA ESTRUTURAS DE META ADS",
+    eyebrow: "PERFIS FACEBOOK PARA ANUNCIAR NO META ADS",
     badgeText: "Perfis para anúncios, BM e contas de anúncio",
     headline: (
       <>
@@ -443,8 +443,8 @@ const perfisFacebook: ProductLandingData = {
       </>
     ),
     subheadline:
-      "Perfis para compor estruturas profissionais de Meta Ads, Business Managers, páginas e contas de anúncios. Todos os ativos permanecem sujeitos às políticas e análises da plataforma.",
-    subheadlineMobile: "Perfis para compor estruturas de Meta Ads, Business Managers, páginas e contas de anúncios.",
+      "Perfis para você montar a sua operação de Meta Ads e cuidar de Business Managers, páginas e contas de anúncios. Todos seguem as regras e análises da Meta.",
+    subheadlineMobile: "Perfis para cuidar das suas Business Managers, páginas e contas de anúncios no Meta Ads.",
 
     trustItems: [
       { value: "Antigos", label: "2+ anos" },
@@ -460,30 +460,30 @@ const perfisFacebook: ProductLandingData = {
       </>
     ),
     intro:
-      "Cada perfil é validado em fingerprint, atividade orgânica e histórico de login antes de chegar em você. Sem perfil de catálogo.",
+      "A gente confere cada perfil antes de entregar: atividade, histórico de login e dados de acesso. Você não recebe um perfil qualquer de prateleira.",
     items: [
-      mk(UserCircle2, "ANTIGOS", "Perfil Antigos (2+ anos)", "Perfis com 2 a 5+ anos de ativantigos, login orgânico, amigos e timeline coerente.", [
-        "Timeline real e ativa",
+      mk(UserCircle2, "ANTIGOS", "Perfil antigo (2+ anos)", "Perfis com 2 a 5+ anos de uso, com login, amigos e linha do tempo coerentes.", [
+        "Linha do tempo ativa",
         "Amigos e fotos orgânicos",
-        "Histórico de login limpo",
+        "Histórico de login sem pendências",
       ]),
-      mk(BadgeCheck, "VERIFIED", "Perfil Verificado", "Perfil com selo de verificação ativo — pré-requisito para BM ilimitada e operações pesadas.", [
-        "Verificação ativa no Meta",
-        "Resistência a review",
-        "Combinável com BM ilimitada",
+      mk(BadgeCheck, "VERIFIED", "Perfil Verificado", "Perfil com selo de verificação ativo, para quem prefere um administrador já verificado.", [
+        "Verificação ativa na Meta",
+        "Status conferido na entrega",
+        "Pode ser usado com a BM ilimitada",
       ]),
-      mk(Flame, "FARMED", "Perfil Farmado fresh", "Perfis criados e farmados pelo nosso time — ativantigos, navegação humana e fingerprint limpo.", [
-        "Farm humano, não bot",
-        "Fingerprint exclusivo",
+      mk(Flame, "FARMED", "Perfil novo preparado", "Perfis criados e cuidados pela nossa equipe, com uso feito por pessoas no dia a dia.", [
+        "Preparado por pessoas, não por robôs",
+        "Acesso só seu",
         "Pronto para BM nova",
       ]),
-      mk(Layers, "MULTI", "Perfil para multi-conta", "Perfis preparados para operação multi-conta sem disparar fingerprint cruzado entre BMs.", [
-        "Sem cruzamento de fingerprint",
-        "Estável em operação paralela",
-        "Setup de proxy orientado",
+      mk(Layers, "MULTI", "Perfil para várias BMs", "Perfis para quem cuida de mais de uma BM e quer um acesso separado para cada uma.", [
+        "Um perfil para cada BM",
+        "Acessos separados por pessoa",
+        "Ajuda para organizar os acessos",
       ]),
     ],
-    footerLine: "BM cai sem perfil sólido. Perfil sólido não se improvisa.",
+    footerLine: "A BM depende do perfil que cuida dela. Vale escolher com calma.",
   },
   faq: {
     heading: (
@@ -493,29 +493,29 @@ const perfisFacebook: ProductLandingData = {
     ),
     items: [
       {
-        question: "Qual a diferença entre perfil antigos, farmado e verificado?",
+        question: "Qual a diferença entre perfil antigo, preparado e verificado?",
         answer:
-          "Antigos: anos de uso real e timeline orgânica. Farmado: foi cuidado por humano (não bot) com navegação e atividade reais. Verificado: tem selo oficial do Meta. Um perfil pode ser todos os três ao mesmo tempo.",
+          "Antigo: tem anos de uso e linha do tempo orgânica. Preparado: foi cuidado por pessoas da nossa equipe, com uso de verdade no dia a dia. Verificado: tem o selo oficial da Meta. Um mesmo perfil pode ser os três.",
       },
       {
-        question: "Vocês entregam perfil 'BM ready' ou só o perfil cru?",
+        question: "O perfil já vem pronto para entrar na BM?",
         answer:
-          "BM ready: já com 2FA, e-mail dedicado, autenticador, recuperação configurada e orientação de login (proxy, fingerprint). É o que evita queda nas primeiras 72h.",
+          "Vem. Ele chega com autenticação em dois fatores, e-mail próprio e recuperação de acesso configurados. A gente também explica como fazer o primeiro login com cuidado.",
       },
       {
-        question: "Posso operar várias BMs com o mesmo perfil?",
+        question: "Posso cuidar de várias BMs com o mesmo perfil?",
         answer:
-          "Tecnicamente sim, mas é receita pra fingerprint cruzado. Em operação séria, cada perfil sustenta uma BM principal — e a contingência tem perfis paralelos.",
+          "Dá, mas aí tudo fica dependendo de um perfil só. O mais organizado é cada perfil cuidar de uma BM principal e deixar outros perfis de reserva na contingência.",
       },
       {
-        question: "Como funciona o handover do perfil?",
+        question: "Como funciona a entrega do perfil?",
         answer:
-          "Walkthrough ao vivo: você assume login, troca senha, ativa 2FA no seu dispositivo e a gente valida fingerprint junto. Nas primeiras 72h, suporte técnico ativo.",
+          "A entrega é acompanhada passo a passo, ao vivo: você entra no perfil, troca a senha e ativa a autenticação em dois fatores no seu aparelho, com a gente junto. Nas primeiras 72h, o suporte fica de prontidão no WhatsApp.",
       },
       {
         question: "Existe perfil PJ?",
         answer:
-          "Não no Facebook — perfil é sempre pessoal. Quem é PJ é a Página, a BM e a verificação documental. Para verticais sensíveis, combinamos perfil antigos + verificação documental da BM.",
+          "No Facebook, não: perfil é sempre de pessoa física. Quem é de empresa é a página, a BM e a verificação de negócio. Para nichos mais sensíveis, a gente combina um perfil antigo com uma BM verificada.",
       },
       {
         question: "Quantos administradores uma Business Manager precisa ter em 2027?",
@@ -540,7 +540,7 @@ const perfisFacebook: ProductLandingData = {
         Sua BM só dura <span className="text-gradient italic">o que o perfil aguenta.</span>
       </>
     ),
-    description: "Perfis para compor estruturas de Meta Ads — entregues com walkthrough técnico e suporte de 72h.",
+    description: "Perfis para a sua operação de Meta Ads, com entrega acompanhada passo a passo e suporte nas primeiras 72h.",
     ctaLabel: "Ver opções disponíveis",
   },
   featuredGuideSlugs: [
@@ -553,7 +553,7 @@ const perfisFacebook: ProductLandingData = {
     blocks: [
       {
         h2: "Guias sobre perfis e páginas Facebook",
-        text: "O pilar de perfis e páginas reúne o conteúdo educacional sobre histórico de perfil, administração de ativos e o papel da página dentro da estrutura.",
+        text: "Nosso guia de perfis e páginas explica o histórico do perfil, como cuidar de contas e páginas e o papel da página na operação.",
         links: [
           { href: "/blog/pilar/perfis-e-paginas", label: "conteúdo sobre perfis e páginas" },
           { href: "/blog/perfil-aged-facebook-por-que-administrador-importa", label: "por que o perfil administrador importa" },
@@ -562,17 +562,17 @@ const perfisFacebook: ProductLandingData = {
       },
       {
         h2: "Perfil Facebook antigo",
-        text: "Perfis com histórico anterior de existência e utilização, usados para compor estruturas profissionais de Meta Ads. A adequação depende da estrutura e da necessidade da operação.",
+        text: "Perfis que já existem e são usados há mais tempo, para quem monta uma operação profissional de Meta Ads. Se ele serve para você depende de como a sua operação está organizada.",
         links: [{ href: "/perfil-facebook-antigo", label: "entenda os perfis antigos" }],
       },
       {
         h2: "Perfil Aged Facebook",
-        text: "“Aged” é o termo técnico que o mercado usa para o mesmo tipo de perfil com histórico. A página específica explica características, faixas de idade e uso.",
+        text: "“Aged” é o nome em inglês que o mercado usa para o mesmo tipo de perfil com histórico. A página dele explica as características, as faixas de tempo e o uso.",
         links: [{ href: "/perfil-aged", label: "guia sobre perfil aged" }],
       },
       {
         h2: "Perfil Facebook e Business Manager",
-        text: "O perfil pode receber permissões para acessar ativos empresariais organizados dentro de uma Business Manager: páginas, contas de anúncio, pixels e catálogos.",
+        text: "O perfil pode receber acesso ao que a empresa organiza dentro de uma Business Manager: páginas, contas de anúncios, pixels e catálogos.",
         links: [
           { href: "/business-manager", label: "estrutura de Business Manager" },
           { href: "/bm-verificada", label: "entenda como funciona uma Business Manager verificada" },
@@ -581,11 +581,11 @@ const perfisFacebook: ProductLandingData = {
       },
       {
         h2: "Perfil Facebook e Conta de Anúncios",
-        text: "Não são o mesmo ativo. O perfil representa o usuário com permissões de acesso; a conta de anúncios é onde campanhas e investimento são efetivamente gerenciados, normalmente dentro de uma BM.",
+        text: "Não são a mesma coisa. O perfil é a pessoa que tem acesso; a conta de anúncios é onde ficam as campanhas e o investimento, normalmente dentro de uma BM.",
       },
       {
         h2: "Como funciona uma estrutura completa de Meta Ads?",
-        text: "Perfil → Business Manager → Página → Conta de anúncios → Campanhas. A representação é simplificada e estruturas reais podem variar conforme a configuração da operação.",
+        text: "Perfil → Business Manager → Página → Conta de anúncios → Campanhas. Esse é um desenho simplificado; na prática, pode mudar conforme a sua operação.",
         links: [
           { href: "/contingencia-meta-ads", label: "estrutura de contingência Meta Ads" },
           { href: "/paginas-facebook", label: "páginas Facebook para campanhas" },
@@ -778,59 +778,59 @@ const paginasFacebook: ProductLandingData = {
   guide: paginasFacebookGuide,
   hero: {
     eyebrow: "FAN PAGES PRONTAS PARA RODAR ANÚNCIO",
-    badgeText: "Páginas antigos · Engajamento real · Verificáveis",
+    badgeText: "Páginas antigas · Engajamento real · Verificáveis",
     headline: (
       <>
-        Fan Pages <span className="text-gradient">antigos</span>, com engajamento real e nicho coerente.
+        Fan Pages <span className="text-gradient">antigas</span>, com engajamento real e nicho coerente.
       </>
     ),
     headlineMobile: (
       <>
-        Fan Pages <span className="text-gradient">antigos</span> e por nicho.
+        Fan Pages <span className="text-gradient">antigas</span> e por nicho.
       </>
     ),
     subheadline:
-      "Páginas Facebook com anos de idade, seguidores orgânicos e engajamento real. Reduz risco de derrubada por denúncia, alimenta lookalikes melhores e dá cara séria ao criativo.",
+      "Páginas Facebook com anos de uso, seguidores orgânicos e engajamento de verdade. Elas dão uma cara séria aos seus anúncios e combinam com o público do seu nicho.",
     subheadlineMobile:
-      "Páginas com idade, seguidores orgânicos e engajamento real. Reduz risco e melhora lookalike.",
+      "Páginas com anos de uso, seguidores orgânicos e engajamento de verdade para os seus anúncios.",
     trustItems: [
-      { value: "Antigos", label: "do ativo" },
+      { value: "Antigas", label: "com anos de uso" },
       { value: "Real", label: "Engajamento orgânico" },
-      { value: "Nicho", label: "Match com oferta" },
+      { value: "Nicho", label: "Combina com a oferta" },
     ],
   },
   assets: {
     badge: "🛡️ TIPOS DE PÁGINA",
     heading: (
       <>
-        Página não é detalhe. <span className="text-gradient">É a cara da sua oferta no leilão.</span>
+        Página não é detalhe. <span className="text-gradient">É a cara da sua oferta no anúncio.</span>
       </>
     ),
     intro:
-      "Página fraca derruba CTR, CPM e Trust Score. Trabalhamos quatro categorias para cada momento da operação.",
+      "A página aparece em todo anúncio, então ela pesa na impressão que o público tem da sua oferta. Temos quatro tipos, um para cada momento da sua operação.",
     items: [
-      mk(FileText, "ANTIGOS", "Página Antiga (2+ anos)", "Páginas com 2 a 8+ anos de criação, posts orgânicos e seguidores reais.", [
-        "Idade comprovada",
+      mk(FileText, "ANTIGOS", "Página Antiga (2+ anos)", "Páginas com 2 a 8+ anos de criação, publicações orgânicas e seguidores de verdade.", [
+        "Tempo de criação conferido",
         "Seguidores orgânicos",
-        "Histórico de posts",
+        "Histórico de publicações",
       ]),
-      mk(BadgeCheck, "VERIFIED", "Página Verificada (selo)", "Páginas com selo azul oficial — credibilidade máxima na timeline e proteção contra denúncias.", [
+      mk(BadgeCheck, "VERIFIED", "Página Verificada (selo)", "Páginas com o selo azul oficial, que ajuda o público a reconhecer a marca.", [
         "Selo azul ativo",
-        "Resistência a denúncia",
-        "Boost natural de CTR",
+        "Identificação oficial da Meta",
+        "Marca fácil de reconhecer",
       ]),
-      mk(Layers, "NICHE", "Página por Nicho", "Páginas com público e engajamento alinhados ao seu nicho — fitness, finanças, beleza, infoprodutos.", [
-        "Público pré-segmentado",
-        "Lookalike de qualidade",
-        "Match com criativo",
+      mk(Layers, "NICHE", "Página por Nicho", "Páginas com público e engajamento do seu nicho: fitness, finanças, beleza, infoprodutos.", [
+        "Público do seu nicho",
+        "Tema alinhado com a oferta",
+        "Combina com o seu anúncio",
       ]),
-      mk(Flame, "ENGAGED", "Página com Engajamento Alto", "Páginas com base ativa de seguidores que comentam, curtem e compartilham — sustenta posts impulsionados.", [
-        "Engajamento orgânico vivo",
-        "Boa para social proof",
-        "Performance em impulsionamento",
+      mk(Flame, "ENGAGED", "Página com Engajamento Alto", "Páginas com seguidores ativos, que comentam, curtem e compartilham.", [
+        "Engajamento orgânico ativo",
+        "Boa para prova social",
+        "Boa para impulsionar publicações",
       ]),
     ],
-    footerLine: "Sua oferta merece uma página à altura. Curadoria por nicho.",
+    footerLine: "Sua oferta merece uma página à altura. A gente escolhe uma a uma, por nicho.",
   },
   faq: {
     heading: (
@@ -842,27 +842,27 @@ const paginasFacebook: ProductLandingData = {
       {
         question: "Vocês têm página do meu nicho específico?",
         answer:
-          "Trabalhamos com curadoria por nicho — fitness, finanças, beleza, infoprodutos, ecommerce, apostas, nutra. Manda no WhatsApp o nicho da sua oferta e a gente verifica disponibilidade.",
+          "A gente escolhe páginas por nicho: fitness, finanças, beleza, infoprodutos, e-commerce, apostas, suplementos. Mande o nicho da sua oferta no WhatsApp e a gente vê o que está disponível.",
       },
       {
         question: "Página verificada (selo azul) ainda existe pra comprar?",
         answer:
-          "Sim, mas é estoque limitado e curadoria caso a caso. Página com selo azul ativo é o que dá maior credibilidade e mais resistência a denúncia.",
+          "Existe, mas são poucas, e a gente avalia caso a caso. O selo azul ajuda o público a reconhecer a marca; ele não muda as regras da Meta.",
       },
       {
-        question: "Posso renomear a página depois que comprar?",
+        question: "Posso mudar o nome da página depois de comprar?",
         answer:
-          "Pode, com técnica certa. Renomear errado dispara revisão. No handover orientamos cadência segura de mudança de nome, foto e descrição.",
+          "Pode, mas com calma. Trocar o nome passa por análise da Meta, e mudar tudo de uma vez pode chamar revisão. Na entrega, a gente explica como mudar nome, foto e descrição aos poucos.",
       },
       {
         question: "Página antiga garante que o anúncio não vai cair?",
         answer:
-          "Não. Página é uma camada — junto com BM, perfil e criativo. Mas reduz drasticamente o risco de derrubada por denúncia e melhora CTR no leilão.",
+          "Não. A página é só uma parte, junto com a BM, o perfil e o anúncio. Uma página com histórico ajuda a organizar a operação e a apresentar melhor a marca, mas segue as regras da Meta como qualquer outra.",
       },
       {
         question: "Como vocês validam que os seguidores não são bot?",
         answer:
-          "Auditoria manual: padrão de comentários, datas de criação dos seguidores, geolocalização. Página com 100k seguidores fake vale menos que página com 5k orgânicos.",
+          "A gente confere na mão: como são os comentários, quando os seguidores foram criados e de onde eles são. Uma página com muitos seguidores falsos vale menos do que uma página menor com público orgânico.",
       },
       {
         question: "Quantas páginas reserva uma operação de Meta Ads deve ter em 2027?",
@@ -887,15 +887,15 @@ const paginasFacebook: ProductLandingData = {
         Página fraca queima criativo bom. <span className="text-gradient italic">Equilibre a balança.</span>
       </>
     ),
-    description: "Páginas antigos, verificadas e por nicho, com auditoria de engajamento e handover técnico.",
+    description: "Páginas antigas, verificadas e por nicho. A gente confere o engajamento e acompanha a entrega passo a passo.",
     ctaLabel: "QUERO MINHA FAN PAGE",
   },
   crossLinks: {
-    heading: "Páginas Facebook dentro da estrutura",
+    heading: "Onde a página entra na sua operação",
     blocks: [
       {
         h2: "Página, perfil e Business Manager",
-        text: "A página é vinculada a uma Business Manager e administrada por um perfil. Cada ativo tem função distinta dentro da operação.",
+        text: "A página fica ligada a uma Business Manager e é cuidada por um perfil. Cada um tem um papel diferente na operação.",
         links: [
           { href: "/perfis-facebook", label: "perfis Facebook para administrar ativos" },
           { href: "/business-manager", label: "estrutura de Business Manager" },
@@ -912,7 +912,7 @@ const paginasFacebook: ProductLandingData = {
       },
       {
         h2: "Conteúdo sobre páginas Facebook",
-        text: "O pilar de perfis e páginas reúne os guias sobre impacto da página antiga na performance e sobre páginas restritas.",
+        text: "Nosso guia de perfis e páginas reúne os conteúdos sobre o efeito da página antiga nos resultados e sobre páginas restritas.",
         links: [
           { href: "/blog/pilar/perfis-e-paginas", label: "conteúdo sobre perfis e páginas" },
           { href: "/blog/pagina-antiga-facebook-impacto-na-performance", label: "impacto da página antiga na performance" },
