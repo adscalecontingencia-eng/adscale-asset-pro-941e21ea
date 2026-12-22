@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
+import { csvCell } from "@/lib/csv";
 import { useNavigate } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
@@ -417,10 +418,6 @@ const AdminDashboard = () => {
       "device",
       "top_gsc_queries",
     ];
-    const escape = (v: unknown) => {
-      const s = v == null ? "" : String(v);
-      return /[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-    };
     const rows = filteredClicks.map((c) => {
       const page = c.landing_page || c.route || "";
       const top = (gscQueries[page] ?? [])
@@ -444,7 +441,7 @@ const AdminDashboard = () => {
         c.referrer,
         c.device,
         top,
-      ].map(escape).join(",");
+      ].map(csvCell).join(",");
     });
     const csv = "\ufeff" + [headers.join(","), ...rows].join("\n");
     const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });

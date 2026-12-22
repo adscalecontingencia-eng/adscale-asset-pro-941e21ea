@@ -39,32 +39,7 @@ const AdminLogin = () => {
       return;
     }
 
-    // First-time setup: if credentials don't exist yet, register them.
-    if (loginError.message.toLowerCase().includes("invalid")) {
-      const { error: signupError } = await supabase.auth.signUp({
-        email,
-        password,
-        options: { emailRedirectTo: `${window.location.origin}/admin` },
-      });
-      if (signupError) {
-        toast.error(signupError.message);
-        setLoading(false);
-        return;
-      }
-      // auto_confirm is on, so try login again
-      const { error: retryError } = await supabase.auth.signInWithPassword({
-        email,
-        password,
-      });
-      if (retryError) {
-        toast.error(retryError.message);
-      } else {
-        toast.success("Conta de admin ativada.");
-        navigate("/admin", { replace: true });
-      }
-    } else {
-      toast.error(loginError.message);
-    }
+    toast.error("E-mail ou senha incorretos.");
     setLoading(false);
   };
 
