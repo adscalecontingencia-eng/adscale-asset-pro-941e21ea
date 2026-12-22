@@ -24,6 +24,7 @@ export type Database = {
           impressions: number
           position: number
         }
+        ComputedFields: never
         Insert: {
           clicks?: number
           created_at?: string
@@ -54,6 +55,7 @@ export type Database = {
           snapshot_date: string
           state: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -89,6 +91,7 @@ export type Database = {
           status: string | null
           top_query: string | null
         }
+        ComputedFields: never
         Insert: {
           clicks?: number
           created_at?: string
@@ -137,6 +140,7 @@ export type Database = {
           score: number | null
           snapshot_date: string
         }
+        ComputedFields: never
         Insert: {
           clicks?: number
           country?: string | null
@@ -192,6 +196,7 @@ export type Database = {
           utm_source: string | null
           utm_term: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device?: string | null
@@ -246,6 +251,7 @@ export type Database = {
           status: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           created_at?: string
@@ -289,6 +295,7 @@ export type Database = {
           page: string
           type: string
         }
+        ComputedFields: never
         Insert: {
           after_json?: Json | null
           applied_at?: string
@@ -318,6 +325,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -357,6 +365,7 @@ export type Database = {
           utm_source: string | null
           utm_term: string | null
         }
+        ComputedFields: never
         Insert: {
           asset_category?: string | null
           channel?: string | null
