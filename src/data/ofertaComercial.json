@@ -1,0 +1,14 @@
+{
+  "slugs": ["bm-verificada", "perfis-facebook", "bm-ilimitada", "paginas-facebook"],
+  "h2": "Estruturas a partir de R$ 60,00",
+  "text": "R$ 60,00 é o ponto de partida das estruturas da AD Scale. O valor de cada uma varia conforme a configuração, a disponibilidade e o volume. Consulte pelo WhatsApp antes de fechar.",
+  "listTitle": "O que acontece na entrega:",
+  "bullets": [
+    "Confirmação do que vem na estrutura antes da entrega",
+    "Entrega de acesso acompanhada passo a passo",
+    "Orientação para trocar a senha e ativar a autenticação em dois fatores",
+    "Suporte pelo mesmo WhatsApp"
+  ],
+  "link": { "href": "/garantia-e-reposicao", "label": "Ver garantia, entrega e reposição" },
+  "whatsappLabel": "Consultar no WhatsApp"
+}

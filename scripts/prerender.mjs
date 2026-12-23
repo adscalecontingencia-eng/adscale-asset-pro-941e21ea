@@ -370,6 +370,21 @@ const LANDING_GUIDES = {
   "paginas-facebook": JSON.parse(readFileSync(resolve("src/data/paginasFacebookGuide.json"), "utf8")),
 };
 
+// Dados da empresa, faixa de preço e página de garantia: os mesmos JSONs que o React renderiza.
+const empresa = JSON.parse(readFileSync(resolve("src/data/empresa.json"), "utf8"));
+const oferta = JSON.parse(readFileSync(resolve("src/data/ofertaComercial.json"), "utf8"));
+const garantia = JSON.parse(readFileSync(resolve("src/data/garantiaReposicao.json"), "utf8"));
+const WHATSAPP_HREF = `https://wa.me/${readFileSync(resolve("src/lib/whatsapp.ts"), "utf8").match(/WHATSAPP_NUMBER = "(\d+)"/)[1]}`;
+const whatsappLink = (label) => `<a href="${WHATSAPP_HREF}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+const OFERTA_SLUGS = new Set(oferta.slugs);
+const ofertaHtml = `<h2>${esc(oferta.h2)}</h2>
+<p>${esc(oferta.text)}</p>
+<p>${esc(oferta.listTitle)}</p>
+<ul>${oferta.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>
+<p>${link(oferta.link.href, oferta.link.label)} · ${whatsappLink(oferta.whatsappLabel)}</p>`;
+const EMPRESA_FOOTER_HTML = `<p>${esc(empresa.linha)}</p>
+        <nav aria-label="Institucional">${empresa.links.map((l) => link(l.href, l.label)).join(" · ")}</nav>`;
+
 /** Corpo completo de uma landing comercial, derivado dos dados do React. */
 function landingBodyHtml(slug) {
   const l = landings[slug];
@@ -377,6 +392,7 @@ function landingBodyHtml(slug) {
   const out = [];
   if (l.sub) out.push(`<p>${esc(l.sub)}</p>`);
   if (LANDING_GUIDES[slug]?.updatedLabel) out.push(`<p>${esc(LANDING_GUIDES[slug].updatedLabel)}</p>`);
+  if (OFERTA_SLUGS.has(slug)) out.push(ofertaHtml);
   if (LANDING_GUIDES[slug]) out.push(sectionsHtml(LANDING_GUIDES[slug].sections));
   if (l.intro) out.push(`<p>${esc(l.intro)}</p>`);
   for (const item of l.items) {
@@ -437,7 +453,14 @@ const MANUAL_BODIES = {
   "/bm-verificada": `
 <p>${esc(bmVerificada.updatedLabel)}</p>
 <p>${esc(bmVerificada.subheadline)}</p>
+${ofertaHtml}
 ${sectionsHtml(bmVerificada.sections)}
+<h2>${esc(bmVerificada.testimonialsHeading)}</h2>
+${bmVerificada.testimonials.map((t) => `<blockquote><p>“${esc(t.quote)}”</p><p>${esc(t.name)} — ${esc(t.role)} · ${esc(t.operation)}</p></blockquote>`).join("\n")}
+<p>${esc(bmVerificada.testimonialsNotice)}</p>
+<p>${esc(bmVerificada.useCasesBadge)}</p>
+<h2>${esc(bmVerificada.useCasesHeading)}</h2>
+${bmVerificada.useCases.map((c) => `<h3>${esc(c.title)}</h3><p>${esc(c.segment)}</p><p>Cenário: ${esc(c.scenario)}</p><p>Ação: ${esc(c.action)}</p><p>${esc(c.result)}</p>`).join("\n")}
 <h2>Estruturas relacionadas</h2>
 <ul>
   <li>${link("/business-manager", "O que é Business Manager: guia e tipos de BM")}</li>
@@ -504,6 +527,13 @@ ${sectionsHtml(contingenciaMetaAds.sections)}
 </ul>
 <p>A AD•SCALE é uma empresa independente e não possui vínculo oficial com a Meta.</p>`,
 
+  "/garantia-e-reposicao": `
+${sectionsHtml(garantia.sections)}
+<ul>
+${garantia.links.map((l) => `  <li>${link(l.href, l.label)}</li>`).join("\n")}
+</ul>
+<p>${whatsappLink(garantia.whatsappLabel)}</p>`,
+
   "/sobre": `
 <p>A AD•SCALE é uma empresa independente que fornece infraestrutura e ativos para operações profissionais de Meta Ads: perfis Facebook, Business Managers, páginas, contas de anúncios por acesso gerenciado e estruturas de contingência.</p>
 <h2>No que a AD•SCALE acredita</h2>
@@ -531,7 +561,8 @@ ${sectionsHtml(contingenciaMetaAds.sections)}
 <h3>A AD•SCALE tem vínculo com a Meta?</h3>
 <p>Não. Somos uma empresa independente, sem vínculo, patrocínio ou endosso da Meta Platforms, Inc. Todos os ativos permanecem sujeitos às políticas e análises da plataforma.</p>
 <h3>Como falo com a equipe?</h3>
-<p>O atendimento é feito por WhatsApp, a partir de qualquer página do site. Descreva a operação — verba, nicho e histórico — para receber uma leitura realista das opções disponíveis no momento.</p>`,
+<p>O atendimento é feito por WhatsApp, a partir de qualquer página do site. Descreva a operação — verba, nicho e histórico — para receber uma leitura realista das opções disponíveis no momento.</p>
+<p>${esc(empresa.linha)}</p>`,
 
   "/autor/pedro-lucas": `
 <p>Pedro Lucas é fundador da AD•SCALE e escreve os conteúdos técnicos do blog sobre Business Manager, contingência em Meta Ads, bloqueios e escala de operações de alto volume.</p>
@@ -718,6 +749,18 @@ const staticPages = [
     title: "Sobre a AD Scale | Especialistas em Contingência Meta Ads",
     description: "Conheça a AD Scale, fornecedora de ativos verificados e contingência para operações profissionais de Meta Ads.",
     keywords: ["ad scale", "sobre ad scale", "fornecedor bm verificada"],
+  },
+  {
+    path: garantia.path,
+    title: garantia.seo.title,
+    h1: garantia.h1,
+    description: garantia.seo.description,
+    dateModified: garantia.dateModified,
+    keywords: ["garantia ad scale", "entrega ad scale", "reposição ad scale"],
+    breadcrumb: [
+      { name: "Início", path: "/" },
+      { name: garantia.h1, path: garantia.path },
+    ],
   },
   {
     path: "/autor/pedro-lucas",
@@ -1132,6 +1175,7 @@ function injectMeta(template, { title, h1, description, canonical, ogImage, keyw
       <p>${safeDesc}</p>
       ${articleHtml}
       <footer style="padding:48px 16px;text-align:center;margin-top:48px;border-top:1px solid #e2e8f0">
+        ${EMPRESA_FOOTER_HTML}
         ${INSTAGRAM_LINK_HTML.trim()}
       </footer>
     </div>`;

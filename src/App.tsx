@@ -24,6 +24,7 @@ import SolucoesMetaAds from "./pages/SolucoesMetaAds.tsx";
 import AtivosAds from "./pages/AtivosAds.tsx";
 import PoliticaPrivacidade from "./pages/PoliticaPrivacidade.tsx";
 import TermosDeUso from "./pages/TermosDeUso.tsx";
+import GarantiaReposicao from "./pages/GarantiaReposicao.tsx";
 import AluguelContasMetaAds from "./pages/AluguelContasMetaAds.tsx";
 import PerfilFacebookAntigo from "./pages/PerfilFacebookAntigo.tsx";
 import WhatsappCloudApi from "./pages/WhatsappCloudApi.tsx";
@@ -59,6 +60,7 @@ const App = () => (
           <Route path="/estrutura-ads" element={<Navigate to="/ativos-ads" replace />} />
           <Route path="/politica-de-privacidade" element={<PoliticaPrivacidade />} />
           <Route path="/termos-de-uso" element={<TermosDeUso />} />
+          <Route path="/garantia-e-reposicao" element={<GarantiaReposicao />} />
           <Route path="/aluguel-de-contas-meta-ads" element={<AluguelContasMetaAds />} />
           <Route path="/perfil-facebook-antigo" element={<PerfilFacebookAntigo />} />
           <Route path="/whatsapp-cloud-api" element={<WhatsappCloudApi />} />

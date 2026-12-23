@@ -40,7 +40,7 @@ const REQUIRED_LINKS: Record<string, string[]> = {
 };
 
 const UPDATED_LABEL = "Atualizado em dezembro de 2026";
-const DATE_MODIFIED = "2026-12-21";
+const DATE_MODIFIED = "2026-12-23";
 
 const FORBIDDEN = [
   "antiban",
@@ -52,6 +52,7 @@ const FORBIDDEN = [
   "burle",
   "contorne",
   "zero bloqueios",
+  "sem trava",
   "conta indestrutível",
   "idade real",
   "envelhecid",

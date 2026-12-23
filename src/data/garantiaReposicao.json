@@ -1,0 +1,55 @@
+{
+  "path": "/garantia-e-reposicao",
+  "seo": {
+    "title": "Garantia, Entrega e Reposição | AD Scale",
+    "description": "Veja como funcionam a entrega, a conferência no recebimento, o suporte e a reposição das estruturas da AD Scale."
+  },
+  "dateModified": "2026-12-23",
+  "h1": "Garantia, Entrega e Reposição",
+  "sections": [
+    {
+      "h2": "Como funciona a entrega",
+      "paragraphs": [
+        "O atendimento é individual, pelo WhatsApp. Você conta como é a sua operação e a gente vê o que está disponível naquele momento.",
+        "Antes da entrega, mostramos o que vem na estrutura. O acesso vai para o perfil que você indicar, e a gente orienta a troca de senha e a ativação da autenticação em dois fatores no seu aparelho."
+      ]
+    },
+    {
+      "h2": "Confira no recebimento",
+      "bullets": [
+        "Se o que você recebeu é o que foi combinado na conversa.",
+        "Se o acesso funciona no perfil indicado.",
+        "O status da verificação, quando a estrutura for uma BM verificada.",
+        "Se as páginas, contas de anúncios, pixels ou domínios combinados estão vinculados."
+      ],
+      "after": [
+        "Encontrou alguma diferença ou problema de acesso? Fale com a gente no mesmo WhatsApp, contando o que aconteceu e enviando o print da tela (nunca envie senhas nem códigos)."
+      ]
+    },
+    {
+      "h2": "Suporte e reposição",
+      "paragraphs": [
+        "As dúvidas sobre a estrutura entregue são tiradas no mesmo WhatsApp da compra.",
+        "A reposição é avaliada caso a caso, considerando o uso correto da estrutura. As condições de suporte e de reposição são informadas na conversa, antes de você fechar.",
+        "Prazos, valores e condições dependem do que está disponível."
+      ]
+    },
+    {
+      "h2": "O que não é garantido",
+      "paragraphs": [
+        "Nenhuma estrutura elimina as regras ou as revisões da Meta. Qualquer ativo pode passar por revisão, restrição ou desativação. A AD Scale não garante aprovação de anúncios, limite de gasto nem resultado de campanha.",
+        "A AD Scale é uma empresa independente, sem vínculo oficial com a Meta."
+      ]
+    }
+  ],
+  "links": [
+    { "href": "/termos-de-uso", "label": "Termos de Uso" },
+    { "href": "/politica-de-privacidade", "label": "Política de Privacidade" },
+    { "href": "/sobre", "label": "Sobre a AD Scale" },
+    { "href": "/bm-verificada", "label": "BM verificada" },
+    { "href": "/perfis-facebook", "label": "Perfis Facebook" },
+    { "href": "/bm-ilimitada", "label": "BM ilimitada" },
+    { "href": "/paginas-facebook", "label": "Páginas Facebook" }
+  ],
+  "whatsappLabel": "Falar no WhatsApp"
+}

@@ -2,6 +2,8 @@ import Logo from "./Logo";
 import SeoKeywords from "./SeoKeywords";
 import { WHATSAPP_URL } from "@/lib/whatsapp";
 import { Instagram } from "lucide-react";
+import { Link } from "react-router-dom";
+import empresa from "@/data/empresa.json";
 
 const navLinks = [
   { href: "/blog", label: "Blog" },
@@ -78,7 +80,19 @@ const FooterSection = () => {
           </div>
         </div>
 
-        <div className="border-t border-border/50 pt-6 pb-6">
+        <div className="border-t border-border/50 pt-6 pb-6 space-y-3">
+          <nav aria-label="Institucional" className="flex flex-wrap justify-center gap-x-5 gap-y-2">
+            {empresa.links.map((l) => (
+              <Link
+                key={l.href}
+                to={l.href}
+                className="text-muted-foreground text-sm hover:text-primary transition-colors"
+              >
+                {l.label}
+              </Link>
+            ))}
+          </nav>
+          <p className="text-muted-foreground text-xs text-center">{empresa.linha}</p>
           <p className="text-muted-foreground text-sm text-center">
             © {new Date().getFullYear()} AD Scale — Premium Contingency Assets.
             Todos os direitos reservados.

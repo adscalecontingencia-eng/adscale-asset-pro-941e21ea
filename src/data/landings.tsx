@@ -1152,7 +1152,7 @@ const whatsappCloudApi: ProductLandingData = {
       {
         question: "Como subir o tier da WABA de 1k para 10k ou 100k?",
         answer:
-          "Quality Rating verde + volume crescente + zero bloqueios. A Meta sobe automaticamente quando os critérios são atendidos. BM verificada acelera muito o processo.",
+          "Depende do Quality Rating e do volume de envios. A Meta avalia e define quando o limite muda.",
       },
       {
         question: "Vocês entregam WABA já verificada ou só a BM?",

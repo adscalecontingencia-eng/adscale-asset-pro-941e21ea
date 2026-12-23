@@ -1,0 +1,11 @@
+{
+  "linha": "SCALE LIMITADA · AD SCALE · CNPJ 68.929.144/0001-60 · Desterro do Melo - MG",
+  "legalName": "SCALE LIMITADA",
+  "taxID": "68.929.144/0001-60",
+  "links": [
+    { "href": "/sobre", "label": "Sobre a AD Scale" },
+    { "href": "/garantia-e-reposicao", "label": "Garantia, entrega e reposição" },
+    { "href": "/termos-de-uso", "label": "Termos de Uso" },
+    { "href": "/politica-de-privacidade", "label": "Política de Privacidade" }
+  ]
+}

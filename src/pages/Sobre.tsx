@@ -7,6 +7,7 @@ import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { WHATSAPP_URL } from "@/lib/whatsapp";
 import pedroPhoto from "@/assets/pedro-lucas-fundador.jpg";
+import empresa from "@/data/empresa.json";
 
 const Sobre = () => {
   const jsonLd = {
@@ -179,6 +180,8 @@ const Sobre = () => {
               </Link>
             </div>
           </section>
+
+          <p className="mt-10 text-center text-sm text-muted-foreground">{empresa.linha}</p>
         </div>
       </main>
 

@@ -5,15 +5,16 @@ import FooterSection from "@/components/FooterSection";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import SEO from "@/components/SEO";
 import { WHATSAPP_URL } from "@/lib/whatsapp";
+import OfertaComercial from "@/components/OfertaComercial";
 
 export interface Testimonial {
   name: string;
   role: string;
   operation: string;
   quote: string;
-  metric: string;
-  metricLabel: string;
-  volume: string;
+  metric?: string;
+  metricLabel?: string;
+  volume?: string;
 }
 
 export interface UseCase {
@@ -100,6 +101,14 @@ export interface CommercialLandingProps {
   internalLinks: { href: string; label: string }[];
   testimonials?: Testimonial[];
   useCases?: UseCase[];
+  /** Título e aviso da seção de depoimentos. */
+  testimonialsHeading?: string;
+  testimonialsNotice?: string;
+  /** Selo e título da seção de casos. */
+  useCasesBadge?: string;
+  useCasesHeading?: string;
+  /** Exibe a faixa de preço (src/data/ofertaComercial.json) logo abaixo do topo. */
+  showOffer?: boolean;
   ctaPrimary?: string;
   /** Selo discreto de atualização exibido abaixo do H1. */
   updatedLabel?: string;
@@ -120,6 +129,11 @@ const CommercialLanding = ({
   internalLinks,
   testimonials,
   useCases,
+  testimonialsHeading = "Relatos de operadores que escalam com AD Scale",
+  testimonialsNotice = "* Nomes abreviados por privacidade. Os depoimentos refletem operações específicas e não representam resultado típico ou garantido. Resultados individuais variam conforme nicho, oferta, criativo e gestão.",
+  useCasesBadge = "Casos de uso reais",
+  useCasesHeading = "Como operações resolveram problemas críticos",
+  showOffer = false,
   ctaPrimary = "Falar com o time no WhatsApp",
   updatedLabel,
   dateModified,
@@ -214,6 +228,8 @@ const CommercialLanding = ({
           </div>
         </section>
 
+        {showOffer && <OfertaComercial className="mt-14 !max-w-5xl" />}
+
         <section className="container max-w-5xl px-4 mt-20">
           <h2 className="font-display text-2xl md:text-3xl font-bold mb-8">Por que operações sérias escolhem a AD Scale</h2>
           <div className="grid md:grid-cols-3 gap-5">
@@ -257,7 +273,7 @@ const CommercialLanding = ({
             <div className="flex flex-col gap-2 mb-8">
               <span className="text-sm text-primary font-semibold">Depoimentos · Resultados individuais variam</span>
               <h2 id="depoimentos-heading" className="font-display text-2xl md:text-3xl font-bold">
-                Relatos de operadores que escalam com AD Scale
+                {testimonialsHeading}
               </h2>
             </div>
             <div className="grid md:grid-cols-3 gap-5">
@@ -273,17 +289,19 @@ const CommercialLanding = ({
                     </div>
                     <p className="font-semibold text-foreground text-sm">{t.name}</p>
                     <p className="text-xs text-muted-foreground">{t.role} · {t.operation}</p>
-                    <div className="mt-3 flex items-baseline gap-2">
-                      <span className="font-display text-lg font-bold text-primary">{t.metric}</span>
-                      <span className="text-xs text-muted-foreground">{t.metricLabel}</span>
-                    </div>
-                    <p className="text-xs text-muted-foreground mt-1">Volume: {t.volume}</p>
+                    {t.metric && (
+                      <div className="mt-3 flex items-baseline gap-2">
+                        <span className="font-display text-lg font-bold text-primary">{t.metric}</span>
+                        <span className="text-xs text-muted-foreground">{t.metricLabel}</span>
+                      </div>
+                    )}
+                    {t.volume && <p className="text-xs text-muted-foreground mt-1">Volume: {t.volume}</p>}
                   </div>
                 </article>
               ))}
             </div>
             <p className="text-xs text-muted-foreground mt-6 max-w-3xl">
-              * Nomes abreviados por privacidade. Os depoimentos refletem operações específicas e não representam resultado típico ou garantido. Resultados individuais variam conforme nicho, oferta, criativo e gestão.
+              {testimonialsNotice}
             </p>
           </section>
         )}
@@ -292,9 +310,9 @@ const CommercialLanding = ({
         {useCases && useCases.length > 0 && (
           <section className="container max-w-6xl px-4 mt-20" aria-labelledby="casos-heading">
             <div className="flex flex-col gap-2 mb-8">
-              <span className="text-sm text-primary font-semibold">Casos de uso reais</span>
+              <span className="text-sm text-primary font-semibold">{useCasesBadge}</span>
               <h2 id="casos-heading" className="font-display text-2xl md:text-3xl font-bold">
-                Como operações resolveram problemas críticos
+                {useCasesHeading}
               </h2>
             </div>
             <div className="grid md:grid-cols-2 gap-5">

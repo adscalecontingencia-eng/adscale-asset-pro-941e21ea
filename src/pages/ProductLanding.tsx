@@ -15,6 +15,7 @@ import FooterSection from "@/components/FooterSection";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import SEO from "@/components/SEO";
 import ContentSections from "@/components/ContentSections";
+import OfertaComercial, { ofertaSlugs } from "@/components/OfertaComercial";
 import { blogPosts } from "@/data/blogPosts";
 import { productLandings, type ProductLandingData } from "@/data/landings";
 
@@ -98,6 +99,7 @@ const ProductLanding = ({ slug: slugProp }: Props) => {
         trustItems={data.hero.trustItems}
       />
       <TrustBar />
+      {ofertaSlugs.includes(slug) && <OfertaComercial className="pt-16" />}
       {data.guide && <ContentSections sections={data.guide.sections} updatedLabel={data.guide.updatedLabel} />}
       <PainPointsSection />
       <ComparisonSection />

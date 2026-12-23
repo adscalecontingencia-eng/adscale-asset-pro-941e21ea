@@ -4,7 +4,7 @@
     "description": "Comprar BM Facebook verificada para Meta Ads e WhatsApp Cloud API. A gente explica tudo e acompanha a entrega pelo WhatsApp. Veja o que está disponível."
   },
   "updatedLabel": "Atualizado em dezembro de 2026",
-  "dateModified": "2026-12-21",
+  "dateModified": "2026-12-23",
   "eyebrow": "BM Facebook Verificada · Meta Ads · WhatsApp API",
   "h1": "Comprar BM Facebook verificada para Meta Ads e WhatsApp API",
   "subheadline": "Business Manager com a verificação de negócio já feita na Meta, para quem anuncia no Meta Ads e usa as integrações oficiais do WhatsApp. Veja o que a verificação oferece, para quem ela serve e como funcionam a entrega, o acesso e o suporte. O que está disponível, a gente confirma caso a caso.",
@@ -181,6 +181,46 @@
     {
       "question": "Com uma BM verificada, ainda preciso de contingência no Meta Ads?",
       "answer": "Precisa. A verificação identifica a empresa, mas a BM continua passando pelas análises da Meta. Contingência é deixar perfis, páginas e outras BMs de reserva já prontos, para você ter por onde continuar se um deles entrar em revisão."
+    }
+  ],
+  "testimonialsHeading": "Relatos de clientes da AD Scale",
+  "testimonialsNotice": "Nomes abreviados por privacidade. Os depoimentos refletem operações específicas e não representam resultado típico ou garantido.",
+  "testimonials": [
+    {
+      "name": "Rafael S.",
+      "role": "Gestor de Tráfego",
+      "operation": "E-commerce de moda",
+      "quote": "Migramos toda a operação para BMs verificadas da AD Scale."
+    },
+    {
+      "name": "Camila P.",
+      "role": "Head de Performance",
+      "operation": "Infoproduto high-ticket",
+      "quote": "A BM veio com domínio verificado e CAPI funcionando."
+    },
+    {
+      "name": "Diego A.",
+      "role": "Sócio de Agência",
+      "operation": "Múltiplos clientes",
+      "quote": "Para agência, BM verificada de qualidade é caixa-preta no mercado."
+    }
+  ],
+  "useCasesBadge": "Exemplos de uso",
+  "useCasesHeading": "Situações em que a organização ajuda",
+  "useCases": [
+    {
+      "segment": "E-commerce",
+      "title": "Loja que precisa organizar a BM e o domínio",
+      "scenario": "Operação em uma BM antiga, sem verificação, precisa organizar domínio, Pixel e acessos antes de uma data importante.",
+      "action": "Conversa sobre o que está disponível, escolha de uma BM verificada e organização de domínio, Pixel/CAPI e acessos.",
+      "result": "A equipe passa a saber quem acessa cada ativo e onde cada coisa está. As regras e revisões da Meta continuam valendo."
+    },
+    {
+      "segment": "Infoproduto",
+      "title": "Lançamento com BM principal e reservas",
+      "scenario": "Curso com janela curta de vendas e a equipe não quer depender de um único ativo.",
+      "action": "Planejamento de uma BM verificada principal e de estruturas reservas, com acessos separados.",
+      "result": "A operação fica documentada, com um plano de retomada. Isso não impede revisões ou restrições da Meta."
     }
   ]
 }

@@ -1,7 +1,7 @@
 import CommercialLanding from "@/components/CommercialLanding";
 import content from "@/data/bmVerificada.json";
 
-// Title, description, H1, seções e FAQ vêm de src/data/bmVerificada.json — a mesma
+// Title, description, H1, seções, FAQ, depoimentos e casos vêm de src/data/bmVerificada.json — a mesma
 // fonte lida por scripts/prerender.mjs (SPA = HTML inicial).
 
 const BmVerificada = () => (
@@ -85,51 +85,13 @@ const BmVerificada = () => (
       { href: "/paginas-facebook", label: "Páginas Facebook para campanhas" },
       { href: "/perfil-facebook-antigo", label: "Perfil Facebook antigo com histórico" },
     ]}
-    testimonials={[
-      {
-        name: "Rafael S.",
-        role: "Gestor de Tráfego",
-        operation: "E-commerce de moda",
-        quote: "Migramos toda a operação para BMs verificadas da AD Scale. Saímos de bloqueios semanais para 60+ dias rodando estável no Facebook Ads.",
-        metric: "60+",
-        metricLabel: "dias de operação estável",
-        volume: "R$ 90k/dia",
-      },
-      {
-        name: "Camila P.",
-        role: "Head de Performance",
-        operation: "Infoproduto high-ticket",
-        quote: "A BM veio com selo azul, domínio verificado e CAPI funcionando do primeiro dia. Subimos R$ 15k em 24h sem nenhum sinal de revisão.",
-        metric: "R$ 15k",
-        metricLabel: "no primeiro dia",
-        volume: "R$ 120k/dia",
-      },
-      {
-        name: "Diego A.",
-        role: "Sócio de Agência",
-        operation: "Múltiplos clientes",
-        quote: "Para agência, BM verificada de qualidade é caixa-preta no mercado. Aqui temos handover técnico real e reposição quando precisamos.",
-        metric: "8",
-        metricLabel: "BMs ativas em paralelo",
-        volume: "R$ 320k/dia",
-      },
-    ]}
-    useCases={[
-      {
-        segment: "E-commerce",
-        title: "Loja de cosméticos parou de perder Black Friday",
-        scenario: "Operação rodando R$ 80k/dia em BM antiga não verificada começou a sofrer revisão de domínio na semana da Black Friday.",
-        action: "Migração emergencial para BM Verificada com domínio re-verificado e Pixel/CAPI espelhados em 6 horas.",
-        result: "Campanha voltou ao ar antes da virada de sexta-feira, com pico de R$ 140k em vendas no dia.",
-      },
-      {
-        segment: "Infoproduto",
-        title: "Lançamento de R$ 1M sem instabilidade",
-        scenario: "Lançamento de curso com janela de 7 dias e meta de R$ 1M em vendas — qualquer bloqueio comprometeria o ROI.",
-        action: "Estrutura com BM Verificada principal + 2 BMs reservas verificadas, todas com selo azul e histórico de gasto coerente.",
-        result: "Lançamento entregou R$ 1,3M sem interrupção da operação nos 7 dias e CAC 22% abaixo do projetado.",
-      },
-    ]}
+    testimonials={content.testimonials}
+    testimonialsHeading={content.testimonialsHeading}
+    testimonialsNotice={content.testimonialsNotice}
+    useCases={content.useCases}
+    useCasesBadge={content.useCasesBadge}
+    useCasesHeading={content.useCasesHeading}
+    showOffer
     ctaPrimary="Quero uma BM Verificada"
   />
 );
