@@ -1,5 +1,6 @@
 import CommercialLanding from "@/components/CommercialLanding";
 import content from "@/data/bmVerificada.json";
+import { RelatedLinksP1 } from "@/components/LinksP1";
 
 // Title, description, H1, seções, FAQ, depoimentos e casos vêm de src/data/bmVerificada.json — a mesma
 // fonte lida por scripts/prerender.mjs (SPA = HTML inicial).
@@ -51,7 +52,7 @@ const BmVerificada = () => (
       "Faixas de BM de disparo: BM 250 disparos e BM 2k disparo",
       "Domínio verificado, Pixel e Conversions API (CAPI) prontos",
       "Organize quem acessa cada conta e página da sua equipe",
-      "Entrega acompanhada passo a passo, com prioridade na reposição",
+      "Entrega acompanhada passo a passo",
     ]}
     benefits={[
       {
@@ -65,9 +66,9 @@ const BmVerificada = () => (
           "Tem espaço para a sua equipe, mais contas de anúncios, pixels e domínios verificados.",
       },
       {
-        title: "Reposição com prioridade",
+        title: "Garantia e reposição",
         description:
-          "Estoque que se renova, com prioridade na reposição para quem já é cliente e para quem anuncia em volume.",
+          "Cada caso é avaliado individualmente, e as condições são informadas antes de fechar.",
       },
     ]}
     faqs={content.faqs}
@@ -91,6 +92,7 @@ const BmVerificada = () => (
     useCases={content.useCases}
     useCasesBadge={content.useCasesBadge}
     useCasesHeading={content.useCasesHeading}
+    afterFaq={<RelatedLinksP1 slug="bm-verificada" className="mt-20" />}
     showOffer
     ctaPrimary="Quero uma BM Verificada"
   />

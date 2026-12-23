@@ -8,6 +8,7 @@ import SEO from "@/components/SEO";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedPosts from "@/components/RelatedPosts";
 import MidArticleCTA from "@/components/MidArticleCTA";
+import { PostLinkP1 } from "@/components/LinksP1";
 import ShareButtons from "@/components/ShareButtons";
 import NewsletterCTA from "@/components/NewsletterCTA";
 import TableOfContents, { extractTocFromMarkdown } from "@/components/TableOfContents";
@@ -556,6 +557,7 @@ const BlogPost = () => {
                 />
 
                 {blocks.slice(mid)}
+                <PostLinkP1 slug={post.slug} />
               </div>
             );
           })()}

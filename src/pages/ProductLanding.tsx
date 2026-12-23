@@ -7,7 +7,6 @@ import ComparisonSection from "@/components/ComparisonSection";
 import AssetsSection from "@/components/AssetsSection";
 import WhatsAppApiSection from "@/components/WhatsAppApiSection";
 import QualitySection from "@/components/QualitySection";
-import TestimonialsSection from "@/components/TestimonialsSection";
 import ProcessSection from "@/components/ProcessSection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
@@ -16,6 +15,7 @@ import WhatsAppFloat from "@/components/WhatsAppFloat";
 import SEO from "@/components/SEO";
 import ContentSections from "@/components/ContentSections";
 import OfertaComercial, { ofertaSlugs } from "@/components/OfertaComercial";
+import { ContextualP1, RelatedLinksP1 } from "@/components/LinksP1";
 import { blogPosts } from "@/data/blogPosts";
 import { productLandings, type ProductLandingData } from "@/data/landings";
 
@@ -99,6 +99,7 @@ const ProductLanding = ({ slug: slugProp }: Props) => {
         trustItems={data.hero.trustItems}
       />
       <TrustBar />
+      <ContextualP1 id={slug} className="pt-12" />
       {ofertaSlugs.includes(slug) && <OfertaComercial className="pt-16" />}
       {data.guide && <ContentSections sections={data.guide.sections} updatedLabel={data.guide.updatedLabel} />}
       <PainPointsSection />
@@ -112,7 +113,6 @@ const ProductLanding = ({ slug: slugProp }: Props) => {
       />
       <WhatsAppApiSection />
       <QualitySection />
-      <TestimonialsSection />
       <ProcessSection />
 
       {featuredGuides.length > 0 && (
@@ -172,6 +172,8 @@ const ProductLanding = ({ slug: slugProp }: Props) => {
           </div>
         </section>
       )}
+
+      <RelatedLinksP1 slug={slug} className="pb-16" />
 
       <FAQSection heading={data.faq.heading} faqs={data.faq.items} />
 

@@ -385,12 +385,24 @@ const ofertaHtml = `<h2>${esc(oferta.h2)}</h2>
 const EMPRESA_FOOTER_HTML = `<p>${esc(empresa.linha)}</p>
         <nav aria-label="Institucional">${empresa.links.map((l) => link(l.href, l.label)).join(" · ")}</nav>`;
 
+// Links internos do pacote P1: mesmo JSON que src/components/LinksP1.tsx renderiza.
+const linksP1 = JSON.parse(readFileSync(resolve("src/data/linksP1.json"), "utf8"));
+const p1Inline = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => `<a href="${SITE_URL}${href}">${label}</a>`);
+const p1List = (items) => `<ul>${items.map((x) => `<li>${link(x.href, x.label)}</li>`).join("")}</ul>`;
+function relatedP1Html(slug) {
+  const d = linksP1.pages[slug];
+  if (!d) return "";
+  return `<h2>Guias e conteúdos relacionados</h2>\n${p1List(d.guides)}\n<h3>Páginas relacionadas</h3>\n${p1List(d.pages)}`;
+}
+const contextualP1Html = (id) => (linksP1.contextual[id] ? `<p>${p1Inline(linksP1.contextual[id])}</p>` : "");
+
 /** Corpo completo de uma landing comercial, derivado dos dados do React. */
 function landingBodyHtml(slug) {
   const l = landings[slug];
   if (!l) return "";
   const out = [];
   if (l.sub) out.push(`<p>${esc(l.sub)}</p>`);
+  if (linksP1.contextual[slug]) out.push(contextualP1Html(slug));
   if (LANDING_GUIDES[slug]?.updatedLabel) out.push(`<p>${esc(LANDING_GUIDES[slug].updatedLabel)}</p>`);
   if (OFERTA_SLUGS.has(slug)) out.push(ofertaHtml);
   if (LANDING_GUIDES[slug]) out.push(sectionsHtml(LANDING_GUIDES[slug].sections));
@@ -412,6 +424,7 @@ function landingBodyHtml(slug) {
   }
   const pillarLink = pillarLinkForLanding(slug);
   if (pillarLink) out.push(pillarLink);
+  if (linksP1.pages[slug]) out.push(relatedP1Html(slug));
   if (l.faqs.length) {
     out.push("<h2>Perguntas frequentes</h2>");
     for (const f of l.faqs) out.push(`<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`);
@@ -479,6 +492,7 @@ ${bmVerificada.useCases.map((c) => `<h3>${esc(c.title)}</h3><p>${esc(c.segment)}
   <li>${link("/blog/como-escolher-fornecedor-bm-verificada", "Como escolher fornecedor de BM verificada")}</li>
   <li>${link("/blog/pilar/business-manager", "Pilar: Business Manager no Meta")}</li>
 </ul>
+${relatedP1Html("bm-verificada")}
 <p>A AD•SCALE é uma empresa independente e não possui vínculo oficial com a Meta.</p>`,
 
   "/contingencia-meta-ads": `
@@ -536,6 +550,11 @@ ${garantia.links.map((l) => `  <li>${link(l.href, l.label)}</li>`).join("\n")}
 
   "/sobre": `
 <p>A AD•SCALE é uma empresa independente que fornece infraestrutura e ativos para operações profissionais de Meta Ads: perfis Facebook, Business Managers, páginas, contas de anúncios por acesso gerenciado e estruturas de contingência.</p>
+<ul>
+  <li>Infraestrutura — Perfis, BMs, páginas e contas para Meta Ads</li>
+  <li>Organização — Permissões e acessos documentados</li>
+  <li>Acompanhamento — Suporte pelo WhatsApp</li>
+</ul>
 <h2>No que a AD•SCALE acredita</h2>
 <p>Operação séria de tráfego não depende de sorte com a plataforma. Depende de estrutura organizada, redundância planejada e expectativa realista sobre o que a Meta permite. Por isso trabalhamos com curadoria de ativos e orientação, e não com promessas de imunidade.</p>
 <h2>Como trabalhamos</h2>
@@ -1393,7 +1412,7 @@ for (const post of posts) {
     ogType: "article",
     publishedAt: post.publishedAt,
     jsonLd,
-    bodyHtml: `${mdToHtml(post.content)}\n${postClusterNavHtml(post)}`,
+    bodyHtml: `${mdToHtml(post.content)}\n${linksP1.posts[post.slug] ? `<p>${p1Inline(linksP1.posts[post.slug])}</p>\n` : ""}${postClusterNavHtml(post)}`,
   });
   writeRoute(`/blog/${post.slug}`, html);
   count++;
@@ -1442,6 +1461,7 @@ copyFileSync(resolve(DIST, "index.html"), resolve(DIST, "404.html"));
       <li><a href="${SITE_URL}/whatsapp-cloud-api">BM para API Oficial</a> — estruturas voltadas a integrações oficiais do WhatsApp.</li>
       <li><a href="${SITE_URL}/perfil-facebook-antigo">Perfil Facebook antigo</a> e <a href="${SITE_URL}/perfil-aged">perfil aged</a> — perfis com histórico anterior na plataforma.</li>
     </ul>
+    ${contextualP1Html("home")}
     <h2>Como uma estrutura de Meta Ads é organizada</h2>
     <p>Perfil, Business Manager, Página e Conta de Anúncios são ativos distintos com funções distintas. Combos e estruturas reúnem esses elementos quando a operação precisa de um conjunto mais completo. Veja como funciona uma estrutura de <a href="${SITE_URL}/contingencia">contingência</a> e o panorama das <a href="${SITE_URL}/solucoes-meta-ads">soluções para Meta Ads</a>.</p>
     <h2>Estruturas e soluções</h2>

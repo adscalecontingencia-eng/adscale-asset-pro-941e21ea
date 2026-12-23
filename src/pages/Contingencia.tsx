@@ -6,7 +6,6 @@ import PainPointsSection from "@/components/PainPointsSection";
 import ComparisonSection from "@/components/ComparisonSection";
 import AssetsSection from "@/components/AssetsSection";
 import QualitySection from "@/components/QualitySection";
-import TestimonialsSection from "@/components/TestimonialsSection";
 import ProcessSection from "@/components/ProcessSection";
 import FAQSection from "@/components/FAQSection";
 import CTASection from "@/components/CTASection";
@@ -140,7 +139,6 @@ const Contingencia = () => {
       </section>
 
       <ProcessSection />
-      <TestimonialsSection />
 
       {/* Nota de responsabilidade */}
       <section className="section-padding" aria-labelledby="transparencia-heading">

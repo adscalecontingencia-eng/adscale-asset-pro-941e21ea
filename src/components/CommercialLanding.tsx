@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, ShieldCheck, Zap, Star, Quote, TrendingUp } from "lucide-react";
 import Navbar from "@/components/Navbar";
@@ -107,6 +108,8 @@ export interface CommercialLandingProps {
   /** Selo e título da seção de casos. */
   useCasesBadge?: string;
   useCasesHeading?: string;
+  /** Conteúdo extra exibido logo depois das perguntas frequentes. */
+  afterFaq?: ReactNode;
   /** Exibe a faixa de preço (src/data/ofertaComercial.json) logo abaixo do topo. */
   showOffer?: boolean;
   ctaPrimary?: string;
@@ -133,6 +136,7 @@ const CommercialLanding = ({
   testimonialsNotice = "* Nomes abreviados por privacidade. Os depoimentos refletem operações específicas e não representam resultado típico ou garantido. Resultados individuais variam conforme nicho, oferta, criativo e gestão.",
   useCasesBadge = "Casos de uso reais",
   useCasesHeading = "Como operações resolveram problemas críticos",
+  afterFaq,
   showOffer = false,
   ctaPrimary = "Falar com o time no WhatsApp",
   updatedLabel,
@@ -358,6 +362,8 @@ const CommercialLanding = ({
             ))}
           </div>
         </section>
+
+        {afterFaq}
 
         <section className="container max-w-5xl px-4 mt-20">
           <div className="grid md:grid-cols-2 gap-6">

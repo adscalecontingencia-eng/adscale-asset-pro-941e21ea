@@ -11,6 +11,7 @@ import StructureDiagram from "@/components/home/StructureDiagram";
 import HowItWorks from "@/components/home/HowItWorks";
 import WhyAdScale from "@/components/home/WhyAdScale";
 import TechnicalContent from "@/components/home/TechnicalContent";
+import { ContextualP1 } from "@/components/LinksP1";
 import { DISCLAIMER_META, homeFaqs } from "@/components/home/homeData";
 import { blogPosts } from "@/data/blogPosts";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -128,6 +129,7 @@ const Index = () => {
       <main>
         <HomeHero />
         <CategoriesSection />
+        <ContextualP1 id="home" className="pb-12" />
         <AssetFinder />
         <ConversionBlock
           heading="Precisa de ajuda para escolher a estrutura certa?"

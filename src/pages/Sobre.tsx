@@ -112,21 +112,21 @@ const Sobre = () => {
                 dias no Facebook Ads.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Hoje atendo gestores e agências que precisam de previsibilidade: ativos com Trust Score alto, suporte
-                de handover técnico e processo de auditoria para reduzir downtime ao mínimo possível.
+                Hoje atendo gestores e agências que precisam organizar a infraestrutura de Meta Ads, com orientação
+                na entrega e suporte pelo WhatsApp.
               </p>
             </div>
           </section>
 
           <section className="grid md:grid-cols-3 gap-4 mb-16">
             {[
-              { num: "500+", label: "Ativos entregues" },
-              { num: "60+ dias", label: "Estabilidade média pós-handover" },
-              { num: "1 a 1", label: "Curadoria e suporte técnico" },
-            ].map((stat) => (
-              <div key={stat.label} className="text-center p-6 rounded-xl border border-border/50 bg-card/40">
-                <div className="font-display text-3xl font-bold text-gradient mb-1">{stat.num}</div>
-                <div className="text-sm text-muted-foreground">{stat.label}</div>
+              { title: "Infraestrutura", text: "Perfis, BMs, páginas e contas para Meta Ads" },
+              { title: "Organização", text: "Permissões e acessos documentados" },
+              { title: "Acompanhamento", text: "Suporte pelo WhatsApp" },
+            ].map((card) => (
+              <div key={card.title} className="text-center p-6 rounded-xl border border-border/50 bg-card/40">
+                <div className="font-display text-2xl font-bold text-gradient mb-1">{card.title}</div>
+                <div className="text-sm text-muted-foreground">{card.text}</div>
               </div>
             ))}
           </section>
@@ -144,7 +144,7 @@ const Sobre = () => {
                   body: "Por isso curamos cada ativo com histórico real, fingerprint estável e warm-up técnico.",
                 },
                 {
-                  title: "Handover técnico vale mais que o ativo",
+                  title: "Orientação na entrega vale mais que o ativo",
                   body: "Entregamos com briefing, configuração de domínio, pixel/CAPI e recomendações de uso.",
                 },
                 {
